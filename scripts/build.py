@@ -22,6 +22,9 @@ TEXT = {
         "star": "⭐ **Star this repo** to keep it handy and see new skills as they are added.",
         "find": "Find a skill",
         "col": ("Category", "Skills"),
+        "most": "Most starred",
+        "most_text": "New here? Start with these. The order is a snapshot, the badges are live.",
+        "most_col": ("#", "Skill", "Stars", "What it does"),
         "how": "How to install a skill",
         "howto": [
             "**Plugin:** type the `/plugin ...` lines inside Claude Code, or run the `claude plugin ...` lines in your terminal.",
@@ -46,6 +49,9 @@ TEXT = {
         "star": "⭐ Elinin altında olsun ve yeni eklenenleri gör diye **bu repoya yıldız ver**.",
         "find": "Skill bul",
         "col": ("Kategori", "Skill'ler"),
+        "most": "En çok yıldız alanlar",
+        "most_text": "Yeni mi başlıyorsun? Buradan başla. Sıralama eklenme anındaki duruma göre, rozetler canlıdır.",
+        "most_col": ("#", "Skill", "Yıldız", "Ne yapar"),
         "how": "Skill nasıl kurulur?",
         "howto": [
             "**Eklenti:** `/plugin ...` satırlarını Claude Code içinde yaz, `claude plugin ...` satırlarını terminalde çalıştır.",
@@ -73,6 +79,14 @@ def url(skill):
     return f"{base}/tree/HEAD/{skill['path']}" if skill.get("path") else base
 
 
+def star_badge(repo):
+    return f"![Stars](https://img.shields.io/github/stars/{repo}?style=flat&label=%E2%98%85&color=d97757)"
+
+
+def first_sentence(text):
+    return re.split(r"(?<=[.!?])\s+(?=[^a-zçğıöşü])", text, maxsplit=1)[0]
+
+
 def build(data, lang):
     t, sfx = TEXT[lang], TEXT[lang]["suffix"]
     cats = data["categories"]
@@ -87,14 +101,21 @@ def build(data, lang):
     for c in cats:
         links = " · ".join(f"[{s['name']}](#{anchor(s)})" for s in c["skills"])
         out.append(f"| {c['emoji']} **[{c['name' + sfx]}](#{c['id']})** | {links} |")
+    by_repo = {}
+    for c in cats:
+        for s in c["skills"]:
+            by_repo.setdefault(s["repo"], s)
+    out += ["", f"## {t['most']}", "", t["most_text"], "", "| " + " | ".join(t["most_col"]) + " |", "|---|---|---|---|"]
+    for i, repo in enumerate(data["most_starred"], 1):
+        s = by_repo[repo]
+        out.append(f"| {i} | [{s['name']}](#{anchor(s)}) | {star_badge(repo)} | {first_sentence(s['description' + sfx])} |")
     out += ["", f"## {t['how']}", ""] + [f"- {x}" for x in t["howto"]] + ["", t["safety"], ""]
     for c in cats:
         out += [f'<a id="{c["id"]}"></a>', "", f"## {c['emoji']} {c['name' + sfx]}", "", c["intro" + sfx], ""]
         for s in c["skills"]:
-            stars = f"![Stars](https://img.shields.io/github/stars/{s['repo']}?style=flat&label=%E2%98%85&color=d97757)"
             out += [
                 f'<a id="{anchor(s)}"></a>', "", f"### [{s['name']}]({url(s)})", "",
-                f"{stars} **{t['type']}:** {s['type']} · **{t['licence']}:** {s['license']}", "",
+                f"{star_badge(s['repo'])} **{t['type']}:** {s['type']} · **{t['licence']}:** {s['license']}", "",
                 s["description" + sfx], "", f"- **{t['use']}:** {s['use_when' + sfx]}",
             ]
             if s.get("note"):

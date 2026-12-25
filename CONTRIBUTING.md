@@ -8,6 +8,7 @@ Thank you for helping people find good skills.
 - The link goes to the **original repo**, not to a fork, mirror or repackaged copy.
 - The repo has a README that explains what it does and how to install it.
 - It is not already listed.
+- It has at least 1,000 GitHub stars. The few smaller entries are the maintainer's own picks.
 
 ## How to add a skill
 
