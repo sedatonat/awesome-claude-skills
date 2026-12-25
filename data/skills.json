@@ -1,0 +1,608 @@
+{
+  "categories": [
+    {
+      "id": "3d",
+      "emoji": "🧊",
+      "name": "3D",
+      "name_tr": "3D",
+      "intro": "Model, texture, rig and export from a prompt.",
+      "intro_tr": "Bir istemle modelleme, kaplama, rig ve dışa aktarma.",
+      "skills": [
+        {
+          "name": "Blender Skills",
+          "repo": "arjun988/blender-skills",
+          "type": "skill",
+          "license": "MIT",
+          "description": "95 specialist skills that turn your agent into a technical art team for Blender. They cover the whole pipeline, from blockout to game-engine export, with ready workflows for hero props, characters, environments and modular kits. The work runs directly in Blender through Blender MCP.",
+          "description_tr": "Ajanını Blender için bir teknik sanat ekibine çeviren 95 uzman skill. İlk taslaktan oyun motoruna aktarıma kadar tüm hattı kapsar; ana obje, karakter, ortam ve modüler kit için hazır iş akışları vardır. İşlemler Blender MCP üzerinden doğrudan Blender içinde çalışır.",
+          "use_when": "You want to build 3D assets by describing them.",
+          "use_when_tr": "3D modelleri tarif ederek üretmek istiyorsan.",
+          "install": "git clone https://github.com/arjun988/blender-skills.git\ncp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/",
+          "note": "Needs Blender with the [BlenderMCP addon](https://github.com/ahujasid/blender-mcp).",
+          "note_tr": "Blender ve [BlenderMCP eklentisi](https://github.com/ahujasid/blender-mcp) gerekir."
+        }
+      ]
+    },
+    {
+      "id": "productivity",
+      "emoji": "🤖",
+      "name": "Claude Productivity & Agents",
+      "name_tr": "Claude Verimlilik ve Ajanlar",
+      "intro": "Give Claude Code better habits, more reach and lower token bills.",
+      "intro_tr": "Claude Code'a daha iyi alışkanlıklar, daha geniş erişim ve daha düşük token maliyeti kazandır.",
+      "skills": [
+        {
+          "name": "Superpowers",
+          "repo": "obra/superpowers",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "A complete software development method packaged as composable skills. Your agent brainstorms the intent, writes a plan, works test-first, debugs by root cause, asks for code review and verifies the result before calling it done.",
+          "description_tr": "Birbirine eklenebilen skill'ler halinde paketlenmiş eksiksiz bir yazılım geliştirme yöntemi. Ajan önce niyeti netleştirir, plan yazar, test önce çalışır, hatanın kök nedenini arar, kod incelemesi ister ve bitti demeden önce sonucu doğrular.",
+          "use_when": "You want one disciplined workflow for real coding projects.",
+          "use_when_tr": "Gerçek kod projeleri için tek ve disiplinli bir iş akışı istiyorsan.",
+          "install": "/plugin install superpowers@claude-plugins-official"
+        },
+        {
+          "name": "ECC",
+          "repo": "affaan-m/ECC",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "A large engineering toolbox for agents: 72 agents and 328 skills for planning, review, testing, security, docs and data, plus hooks, rules, persistent memory and AgentShield security scanning.",
+          "description_tr": "Ajanlar için geniş bir mühendislik araç kutusu: planlama, inceleme, test, güvenlik, doküman ve veri için 72 ajan ve 328 skill; ayrıca hook'lar, kurallar, kalıcı hafıza ve AgentShield güvenlik taraması.",
+          "use_when": "You want a broad, ready-made setup instead of assembling your own.",
+          "use_when_tr": "Kendi kurulumunu parça parça toplamak yerine hazır ve kapsamlı bir set istiyorsan.",
+          "install": "npx ecc-universal setup",
+          "note": "The author warns about copies: install only from the official repo, npm package or `ecc@ecc` plugin.",
+          "note_tr": "Yazar kopyalara karşı uyarıyor: yalnızca resmi repo, npm paketi veya `ecc@ecc` eklentisinden kur."
+        },
+        {
+          "name": "Ruflo",
+          "repo": "ruvnet/ruflo",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "An agent harness for Claude Code and Codex, formerly claude-flow. It coordinates swarms of agents on one task and adds memory, hooks and an MCP server to your project.",
+          "description_tr": "Claude Code ve Codex için bir ajan altyapısı (eski adı claude-flow). Tek bir iş üzerinde birden çok ajanı koordine eder; projene hafıza, hook'lar ve bir MCP sunucusu ekler.",
+          "use_when": "A task is big enough to split between several agents.",
+          "use_when_tr": "İş birkaç ajana bölünecek kadar büyükse.",
+          "install": "/plugin marketplace add ruvnet/ruflo\n/plugin install ruflo-core@ruflo",
+          "note": "`npx ruflo@latest init` installs the full version and writes files into your project; the plugin route does not.",
+          "note_tr": "`npx ruflo@latest init` tam sürümü kurar ve projene dosya yazar; eklenti yolu yazmaz."
+        },
+        {
+          "name": "Graphify",
+          "repo": "Graphify-Labs/graphify",
+          "type": "skill + CLI",
+          "license": "Apache-2.0",
+          "description": "Maps a whole project (code, docs, PDFs, images, video) into a knowledge graph that your agent can query instead of grepping through files. Code is parsed locally.",
+          "description_tr": "Bir projenin tamamını (kod, doküman, PDF, görsel, video) bilgi grafiğine dönüştürür; ajan dosyaları tek tek taramak yerine bu grafiği sorgular. Kod yerelde ayrıştırılır.",
+          "use_when": "You are working in a large or unfamiliar codebase.",
+          "use_when_tr": "Büyük ya da tanımadığın bir kod tabanında çalışıyorsan.",
+          "install": "uv tool install graphifyy\ngraphify install\n# then, in Claude Code:\n/graphify .",
+          "note": "The Python package really is spelled `graphifyy`, with two y's.",
+          "note_tr": "Python paketinin adı gerçekten iki y ile `graphifyy` şeklindedir."
+        },
+        {
+          "name": "RTK",
+          "repo": "rtk-ai/rtk",
+          "type": "CLI tool",
+          "license": "Apache-2.0",
+          "description": "Compresses the output of tests, diffs, logs and builds before your agent reads it. It supports 100+ commands, and the project reports up to 90% less command output. `rtk gain` shows what you saved.",
+          "description_tr": "Test, diff, log ve build çıktılarını ajan okumadan önce sıkıştırır. 100'den fazla komutu destekler; projeye göre komut çıktısı %90'a kadar azalır. `rtk gain` ne kadar tasarruf ettiğini gösterir.",
+          "use_when": "Long command output is eating your context window.",
+          "use_when_tr": "Uzun komut çıktıları bağlam pencereni dolduruyorsa.",
+          "install": "brew install rtk\nrtk init -g",
+          "note": "Another project on crates.io is also called rtk. If `rtk gain` works, you have the right one.",
+          "note_tr": "crates.io'da aynı adlı başka bir proje var. `rtk gain` çalışıyorsa doğru olanı kurmuşsundur."
+        },
+        {
+          "name": "Agent Reach",
+          "repo": "Panniantong/Agent-Reach",
+          "type": "skill + CLI",
+          "license": "MIT",
+          "description": "Lets your agent read places it normally cannot: YouTube and Bilibili subtitles, Reddit, X, LinkedIn, Xiaohongshu, V2EX and GitHub, all through one command line.",
+          "description_tr": "Ajanın normalde ulaşamadığı yerleri okumasını sağlar: YouTube ve Bilibili altyazıları, Reddit, X, LinkedIn, Xiaohongshu, V2EX ve GitHub. Hepsi tek komut satırından çalışır.",
+          "use_when": "Your research depends on social media or video content.",
+          "use_when_tr": "Araştırman sosyal medya ya da video içeriğine dayanıyorsa.",
+          "install": "# Paste this to your agent:\nInstall Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md",
+          "note": "For sites that need a login it copies that site's session from your Chrome. The author suggests using a secondary account. The docs are mainly in Chinese.",
+          "note_tr": "Giriş isteyen sitelerde Chrome'undaki oturumu kopyalar. Yazar ikinci bir hesap kullanmayı öneriyor. Dokümanlar ağırlıklı olarak Çince."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "emoji": "🎨",
+      "name": "Design & UI",
+      "name_tr": "Tasarım ve Arayüz",
+      "intro": "Stop shipping interfaces that look AI-generated.",
+      "intro_tr": "Yapay zekâ üretimi gibi görünen arayüzlerden kurtul.",
+      "skills": [
+        {
+          "name": "UI UX Pro Max",
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "A searchable design library with 80 UI styles, plus a generator that reads your brief and produces a complete design system: page pattern, style, colours, type and things to avoid.",
+          "description_tr": "80 arayüz stili içeren aranabilir bir tasarım kütüphanesi. Ayrıca brief'ini okuyup eksiksiz bir tasarım sistemi üretir: sayfa düzeni, stil, renkler, tipografi ve kaçınılacaklar.",
+          "use_when": "You start from a blank page and need a design direction.",
+          "use_when_tr": "Boş sayfadan başlıyorsan ve bir tasarım yönü arıyorsan.",
+          "install": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\n/plugin install ui-ux-pro-max@ui-ux-pro-max-skill"
+        },
+        {
+          "name": "Taste",
+          "repo": "Leonxlnx/taste-skill",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Pushes your agent to build polished company websites instead of a generic landing page. It enforces plain copy, one design system, consistent edges and real photographs, then checks the result in a browser.",
+          "description_tr": "Ajanı sıradan bir açılış sayfası yerine özenli kurumsal siteler üretmeye yönlendirir. Sade metin, tek tasarım sistemi, tutarlı hizalar ve gerçek fotoğraflar ister; sonucu tarayıcıda kontrol eder.",
+          "use_when": "You are building a marketing or company site.",
+          "use_when_tr": "Tanıtım ya da şirket sitesi yapıyorsan.",
+          "install": "/plugin marketplace add Leonxlnx/taste-skill\n/plugin install taste-skill@taste-skill",
+          "note": "Needs Node 22+ and Chrome, Edge or Chromium.",
+          "note_tr": "Node 22+ ve Chrome, Edge ya da Chromium gerekir."
+        },
+        {
+          "name": "Impeccable",
+          "repo": "pbakaus/impeccable",
+          "type": "skill + CLI",
+          "license": "Apache-2.0",
+          "description": "A design vocabulary of 24 commands such as `polish`, `bolder`, `critique` and `audit`, plus a detector with 62 fixed rules that finds typical AI design tells without calling a model.",
+          "description_tr": "`polish`, `bolder`, `critique` ve `audit` gibi 24 komuttan oluşan bir tasarım dili. Ayrıca tipik yapay zekâ tasarım izlerini model çağırmadan bulan 62 kurallı bir dedektör içerir.",
+          "use_when": "You already have an interface and want to improve it step by step.",
+          "use_when_tr": "Elinde bir arayüz var ve adım adım iyileştirmek istiyorsan.",
+          "install": "npx impeccable install\n# then, in Claude Code:\n/impeccable init"
+        },
+        {
+          "name": "Hallmark",
+          "repo": "Nutlope/hallmark",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Builds each page around what the visitor came to do, offers three themes drawn from a catalogue of fifty materials, and checks the result in a real browser for machine-made tells.",
+          "description_tr": "Her sayfayı ziyaretçinin amacına göre kurar, elli malzemelik bir katalogdan üç tema sunar ve sonucu gerçek bir tarayıcıda yapay zekâ izlerine karşı denetler.",
+          "use_when": "You want distinct theme options rather than one default look.",
+          "use_when_tr": "Tek bir varsayılan görünüm yerine farklı tema seçenekleri istiyorsan.",
+          "install": "npx skills add nutlope/hallmark -g"
+        },
+        {
+          "name": "Emil Kowalski Skills",
+          "repo": "emilkowalski/skills",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Animation and interface judgement from a designer-engineer who worked at Vercel and Linear. Separate skills build, review, improve or remove animations, handle gestures and fix layout shift.",
+          "description_tr": "Vercel ve Linear'da çalışmış bir tasarımcı-mühendisin animasyon ve arayüz birikimi. Animasyon kurma, inceleme, iyileştirme ve kaldırma, hareketler ve yerleşim kayması için ayrı skill'ler içerir.",
+          "use_when": "Motion in your UI feels slow, heavy or slightly off.",
+          "use_when_tr": "Arayüzündeki hareketler yavaş, ağır ya da tuhaf hissettiriyorsa.",
+          "install": "/plugin marketplace add emilkowalski/skills\n/plugin install emil@emilkowalski"
+        },
+        {
+          "name": "Unslop",
+          "repo": "heydamir/unslop",
+          "type": "plugin",
+          "license": "CC-BY-4.0",
+          "description": "Finds the giveaways of a vibe-coded screen (purple gradients, glows, emoji labels, shouty copy, uneven spacing), sets a direction based on your product and fixes the screen pass by pass.",
+          "description_tr": "Aceleyle üretilmiş ekranların izlerini bulur (mor geçişler, parıltılar, emoji etiketler, bağıran metinler, düzensiz boşluklar), ürününe göre bir yön belirler ve ekranı aşama aşama düzeltir.",
+          "use_when": "You have a finished screen that looks AI-made.",
+          "use_when_tr": "Bitmiş ama yapay zekâ işi gibi duran bir ekranın varsa.",
+          "install": "claude plugin install unslop --marketplace heydamir/unslop"
+        },
+        {
+          "name": "Modern Web Guidance",
+          "repo": "GoogleChrome/modern-web-guidance",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "Keeps your agent current on web platform features. It is stewarded by the Chrome, Edge, Firefox and MDN teams, and the agent can search it, retrieve a guide or scan a project for legacy patterns.",
+          "description_tr": "Ajanı güncel web platformu özellikleri konusunda bilgili tutar. Chrome, Edge, Firefox ve MDN ekipleri yönetir; ajan içinde arama yapabilir, rehber çekebilir veya projeyi eski kalıplara karşı tarayabilir.",
+          "use_when": "Your agent keeps writing outdated CSS or JavaScript.",
+          "use_when_tr": "Ajanın sürekli eski usul CSS ya da JavaScript yazıyorsa.",
+          "install": "/plugin marketplace add GoogleChrome/modern-web-guidance\n/plugin install modern-web-guidance@googlechrome"
+        },
+        {
+          "name": "21st MCP (Magic MCP)",
+          "repo": "21st-dev/magic-mcp",
+          "type": "MCP server",
+          "license": "ISC",
+          "description": "Connects your editor to the 21st.dev component library, so the agent can find real UI components with their code, show you options and check the interface it wrote.",
+          "description_tr": "Editörünü 21st.dev bileşen kütüphanesine bağlar. Ajan gerçek arayüz bileşenlerini kodlarıyla bulur, seçenek sunar ve yazdığı arayüzü kontrol eder.",
+          "use_when": "You want ready-made React components inside your workflow.",
+          "use_when_tr": "Hazır React bileşenlerini iş akışına katmak istiyorsan.",
+          "install": "npx @21st-dev/cli@latest init --client claude",
+          "note": "Magic MCP is now called 21st MCP. The old package still works as a compatibility proxy.",
+          "note_tr": "Magic MCP'nin yeni adı 21st MCP. Eski paket uyumluluk için çalışmaya devam ediyor."
+        },
+        {
+          "name": "Hairline",
+          "repo": "lucasmarkes/hairline",
+          "type": "library + skill",
+          "license": "MIT",
+          "description": "Thirty-three isometric line illustrations that react to the pointer. They work with React or plain DOM, have no dependencies, and come with an agent skill.",
+          "description_tr": "İmlece tepki veren otuz üç izometrik çizgi illüstrasyon. React ya da düz DOM ile çalışır, bağımlılığı yoktur ve bir ajan skill'iyle birlikte gelir.",
+          "use_when": "An empty state, feature grid or hero needs a light illustration.",
+          "use_when_tr": "Boş ekran, özellik ızgarası ya da giriş alanı için hafif bir illüstrasyon gerekiyorsa.",
+          "install": "npx skills add lucasmarkes/hairline\nnpm i @lucasmarkes/hairline"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "emoji": "📄",
+      "name": "Documents & Content",
+      "name_tr": "Doküman ve İçerik",
+      "intro": "Convert, structure and rebuild content.",
+      "intro_tr": "İçeriği dönüştür, düzenle ve yeniden üret.",
+      "skills": [
+        {
+          "name": "MarkItDown",
+          "repo": "microsoft/markitdown",
+          "type": "CLI tool",
+          "license": "MIT",
+          "description": "Microsoft's converter from PDF, Word, PowerPoint, Excel and other formats to clean Markdown that a model can read.",
+          "description_tr": "Microsoft'un PDF, Word, PowerPoint, Excel ve diğer biçimleri modelin okuyabileceği temiz Markdown'a çeviren aracı.",
+          "use_when": "You need to feed office documents to Claude.",
+          "use_when_tr": "Ofis dokümanlarını Claude'a okutman gerekiyorsa.",
+          "install": "pip install 'markitdown[all]'",
+          "note": "This is a tool rather than a skill. It can open anything your user account can, so be careful with untrusted input.",
+          "note_tr": "Bu bir skill değil, araçtır. Kullanıcı hesabının erişebildiği her şeyi açabilir; güvenmediğin girdilerde dikkatli ol."
+        },
+        {
+          "name": "Craft Anything",
+          "repo": "storytold/craft-anything",
+          "type": "app + MCP",
+          "license": "Apache-2.0",
+          "description": "Point it at a website, app, game or file and it studies how the original is built, has a coding agent build a new project, then compares the two and refines. It comes with 320 inspection tools, available from the CLI and over MCP.",
+          "description_tr": "Bir web sitesi, uygulama, oyun ya da dosya gösterirsin; aslının nasıl yapıldığını inceler, bir kod ajanına yeni proje kurdurur, ikisini karşılaştırıp iyileştirir. CLI ve MCP üzerinden kullanılabilen 320 inceleme aracı vardır.",
+          "use_when": "You want to learn from existing software by rebuilding it.",
+          "use_when_tr": "Var olan bir yazılımı yeniden kurarak öğrenmek istiyorsan.",
+          "install": "git clone https://github.com/storytold/craft-anything && cd craft-anything\ncargo install --path apps/craft-anything-cli\ncraft-anything-cli doctor",
+          "note": "Needs a recent Rust toolchain (1.97+).",
+          "note_tr": "Güncel bir Rust kurulumu (1.97+) gerekir."
+        },
+        {
+          "name": "Astryx",
+          "repo": "meta/astryx",
+          "type": "design system",
+          "license": "MIT",
+          "description": "Meta's open source React design system: 150+ accessible components, theming, dark mode, templates and a CLI, with docs written for both people and agents.",
+          "description_tr": "Meta'nın açık kaynak React tasarım sistemi: 150'den fazla erişilebilir bileşen, tema desteği, karanlık mod, şablonlar ve CLI. Dokümanları hem insanlar hem ajanlar için yazılmıştır.",
+          "use_when": "You want a full component system that agents already know how to use.",
+          "use_when_tr": "Ajanların doğrudan kullanabileceği eksiksiz bir bileşen sistemi istiyorsan.",
+          "install": "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\nnpm install -D @astryxdesign/cli\nnpx @astryxdesign/cli init",
+          "note": "In beta. Needs React 19+.",
+          "note_tr": "Beta aşamasında. React 19+ gerekir."
+        }
+      ]
+    },
+    {
+      "id": "domains",
+      "emoji": "🌐",
+      "name": "Domains & Branding",
+      "name_tr": "Alan Adı ve Marka",
+      "intro": "Find a name that is still available.",
+      "intro_tr": "Hâlâ boşta olan bir isim bul.",
+      "skills": [
+        {
+          "name": "ChatDomain Researcher",
+          "repo": "madarco/chatdomain-researcher",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Studies your competitors, generates naming ideas, checks availability across many TLDs in parallel and ranks the best options. The availability API is free, and registrar prices are included.",
+          "description_tr": "Rakiplerini inceler, isim fikirleri üretir, çok sayıda uzantıda uygunluğu aynı anda kontrol eder ve en iyileri sıralar. Uygunluk API'si ücretsizdir, kayıt firması fiyatlarını da gösterir.",
+          "use_when": "You need a product name and a free domain together.",
+          "use_when_tr": "Ürün adını ve boştaki alan adını birlikte arıyorsan.",
+          "install": "npx skills add https://github.com/madarco/chatdomain-researcher --skill domain-researcher"
+        },
+        {
+          "name": "Domain Name Brainstormer",
+          "repo": "ComposioHQ/awesome-claude-skills",
+          "type": "skill",
+          "license": "See repo",
+          "description": "A lightweight skill that suggests creative domain names for a project, checks .com, .io, .dev, .ai and others, and offers alternatives when your first choice is taken.",
+          "description_tr": "Projen için yaratıcı alan adları öneren hafif bir skill. .com, .io, .dev, .ai ve diğerlerini kontrol eder, ilk tercihin doluysa alternatif sunar.",
+          "use_when": "You want a quick brainstorm without extra tools.",
+          "use_when_tr": "Ek araç kurmadan hızlı bir beyin fırtınası istiyorsan.",
+          "install": "git clone https://github.com/ComposioHQ/awesome-claude-skills.git\ncp -r awesome-claude-skills/domain-name-brainstormer ~/.claude/skills/",
+          "path": "domain-name-brainstormer"
+        }
+      ]
+    },
+    {
+      "id": "programming",
+      "emoji": "💻",
+      "name": "Programming & Code",
+      "name_tr": "Programlama ve Kod",
+      "intro": "Languages and tools for writing correct code.",
+      "intro_tr": "Doğru kod yazmak için diller ve araçlar.",
+      "skills": [
+        {
+          "name": "Rattle",
+          "repo": "anthropics/rattle",
+          "type": "language + skills",
+          "license": "Apache-2.0",
+          "description": "Anthropic's research preview of a Rust-like language whose programs can be proved correct down to the bytes that run. The repo includes two agent skills, one for Rattle and one for its proof assistant, AnTT.",
+          "description_tr": "Anthropic'in araştırma önizlemesi olan, Rust benzeri bir dil. Programların doğruluğu çalışan baytlara kadar ispatlanabilir. Repoda biri Rattle, diğeri ispat asistanı AnTT için iki ajan skill'i vardır.",
+          "use_when": "You are curious about formally verified code written with AI.",
+          "use_when_tr": "Yapay zekâyla yazılan, biçimsel olarak doğrulanmış kodu merak ediyorsan.",
+          "install": "git clone https://github.com/anthropics/rattle.git\ncp -r rattle/skills/* ~/.claude/skills/",
+          "note": "Not maintained, not security audited and not for production, according to its own README. Use only the `anthropics` repo; lookalikes exist.",
+          "note_tr": "Kendi README'sine göre bakımı yapılmıyor, güvenlik denetiminden geçmedi ve üretim için uygun değil. Yalnızca `anthropics` reposunu kullan; benzer adlı kopyalar var."
+        }
+      ]
+    },
+    {
+      "id": "seo",
+      "emoji": "🔎",
+      "name": "SEO",
+      "name_tr": "SEO",
+      "intro": "Audit, measure and grow search visibility, including AI search.",
+      "intro_tr": "Yapay zekâ aramaları dahil arama görünürlüğünü denetle, ölç ve artır.",
+      "skills": [
+        {
+          "name": "SEO Audit",
+          "repo": "JeffLi1993/seo-audit-skill",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Give it a URL and get an HTML report. Python scripts handle the exact checks (status, sitemap, headings, schema) and the model judges intent and content quality. It has a basic and a full version.",
+          "description_tr": "Bir URL ver, HTML rapor al. Kesin kontrolleri (durum kodu, site haritası, başlıklar, şema) Python betikleri yapar; niyet ve içerik kalitesini model değerlendirir. Temel ve tam olmak üzere iki sürümü vardır.",
+          "use_when": "You want a quick check of a single page.",
+          "use_when_tr": "Tek bir sayfayı hızlıca denetlemek istiyorsan.",
+          "install": "npx skills add JeffLi1993/seo-audit-skill",
+          "note": "The full audit needs a Google PageSpeed Insights API key.",
+          "note_tr": "Tam denetim için Google PageSpeed Insights API anahtarı gerekir."
+        },
+        {
+          "name": "Technical SEO",
+          "repo": "AndacGuven/technical-seo-skill",
+          "type": "skill",
+          "license": "BSD-3-Clause + attribution",
+          "description": "Crawls a large site with resumable checkpoints and exports an Excel workbook of issues: broken links, duplicates, canonicals, hreflang, structured data, images and robots or llms.txt problems, each with a suggested fix.",
+          "description_tr": "Büyük bir siteyi kaldığı yerden devam edebilen taramayla gezer ve sorunları Excel dosyasına aktarır: kırık bağlantılar, kopyalar, canonical, hreflang, yapısal veri, görseller ve robots ya da llms.txt sorunları. Her biri için çözüm önerir.",
+          "use_when": "You need a full-site technical audit to hand to a team.",
+          "use_when_tr": "Ekibe teslim edilecek, tüm siteyi kapsayan bir teknik denetim gerekiyorsa.",
+          "install": "git clone https://github.com/AndacGuven/technical-seo-skill ~/.claude/skills/technical-seo",
+          "note": "Its custom licence requires visible credit for public or commercial use.",
+          "note_tr": "Özel lisansı, halka açık ya da ticari kullanımda görünür atıf şartı koyar."
+        },
+        {
+          "name": "SEO AEO GEO Ultimate",
+          "repo": "oegeyilmaz9/seo-aeo-geo-ultimate",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "One router over 27 focused skills for classic SEO, answer engines and generative search. You describe the goal in plain words, and it picks the specialists and tracks the evidence.",
+          "description_tr": "Klasik SEO, yanıt motorları ve üretken arama için 27 odaklı skill'i yöneten tek bir yönlendirici. Hedefi sade bir dille yazarsın; uzmanları o seçer ve kanıtları takip eder.",
+          "use_when": "You want to appear in AI answers as well as in Google.",
+          "use_when_tr": "Google'ın yanında yapay zekâ yanıtlarında da görünmek istiyorsan.",
+          "install": "/plugin marketplace add oegeyilmaz9/seo-aeo-geo-ultimate\n/plugin install seo-aeo-geo-ultimate@oegeyilmaz9-skills",
+          "note": "Includes a [Turkish guide](https://github.com/oegeyilmaz9/seo-aeo-geo-ultimate/blob/HEAD/docs/REHBER-TR.md).",
+          "note_tr": "[Türkçe rehberi](https://github.com/oegeyilmaz9/seo-aeo-geo-ultimate/blob/HEAD/docs/REHBER-TR.md) var."
+        },
+        {
+          "name": "Search Console",
+          "repo": "yevworks/claude-skill-search-console",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Reads Google Search Console directly: index coverage for every sitemap URL, sitemap status and search analytics, plus an hreflang and canonical audit that needs no login. Read-only, with no third-party server.",
+          "description_tr": "Google Search Console'u doğrudan okur: site haritasındaki her URL'nin dizin durumu, site haritası durumu ve arama analitiği. Ayrıca giriş gerektirmeyen bir hreflang ve canonical denetimi yapar. Salt okunurdur, üçüncü taraf sunucu kullanmaz.",
+          "use_when": "You want your own search data inside Claude, safely.",
+          "use_when_tr": "Kendi arama verini Claude içinde güvenle kullanmak istiyorsan.",
+          "install": "git clone https://github.com/yevworks/claude-skill-search-console\nmkdir -p ~/.claude/skills/search-console\ncp -r claude-skill-search-console/{SKILL.md,scripts} ~/.claude/skills/search-console/"
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "emoji": "📚",
+      "name": "Skill Collections",
+      "name_tr": "Skill Koleksiyonları",
+      "intro": "Big lists to explore when you need something specific.",
+      "intro_tr": "Özel bir şey ararken gezilecek büyük listeler.",
+      "skills": [
+        {
+          "name": "Awesome Claude Skills (Composio)",
+          "repo": "ComposioHQ/awesome-claude-skills",
+          "type": "collection",
+          "license": "See repo",
+          "description": "One of the most starred skill lists on GitHub, describing 1000+ skills and plugins. It also ships ready folders such as MCP builder, webapp testing, file organizer, invoice organizer and changelog generator.",
+          "description_tr": "GitHub'ın en çok yıldız alan skill listelerinden biri; 1000'den fazla skill ve eklenti tanıtıyor. MCP oluşturucu, web uygulaması testi, dosya ve fatura düzenleyici, changelog üretici gibi hazır klasörler de içerir.",
+          "use_when": "You did not find what you need on this page.",
+          "use_when_tr": "Aradığını bu sayfada bulamadıysan.",
+          "install": "git clone https://github.com/ComposioHQ/awesome-claude-skills.git\ncp -r awesome-claude-skills/skill-name ~/.claude/skills/"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "emoji": "🎬",
+      "name": "Video, Audio & Animation",
+      "name_tr": "Video, Ses ve Animasyon",
+      "intro": "Produce films, sound and motion from your coding agent.",
+      "intro_tr": "Kod ajanınla film, ses ve hareket üret.",
+      "skills": [
+        {
+          "name": "HyperFrames",
+          "repo": "heygen-com/hyperframes",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "HeyGen's open source framework that turns HTML, CSS and JavaScript into MP4 video. The agent can edit your footage, remake a clip you like, and change single details such as a title or a cut.",
+          "description_tr": "HeyGen'in HTML, CSS ve JavaScript'i MP4 videoya çeviren açık kaynak altyapısı. Ajan çekimlerini düzenler, beğendiğin bir klibi yeniden yapar, başlık ya da kesme gibi tek ayrıntıları değiştirir.",
+          "use_when": "You need product demos, explainers or captioned social clips.",
+          "use_when_tr": "Ürün tanıtımı, anlatım videosu ya da altyazılı sosyal medya klibi gerekiyorsa.",
+          "install": "claude plugin marketplace add heygen-com/hyperframes\nclaude plugin install hyperframes@hyperframes",
+          "note": "Needs Node.js 22.19+ and FFmpeg.",
+          "note_tr": "Node.js 22.19+ ve FFmpeg gerekir."
+        },
+        {
+          "name": "OpenMontage",
+          "repo": "calesthio/OpenMontage",
+          "type": "agent project",
+          "license": "AGPL-3.0",
+          "description": "Turns your coding assistant into a video studio that handles research, script, assets, narration, music, subtitles and the final render. It can also edit real footage from free and open archives.",
+          "description_tr": "Kod asistanını bir video stüdyosuna çevirir: araştırma, senaryo, görseller, seslendirme, müzik, altyazı ve son render. Ücretsiz ve açık arşivlerden gerçek görüntü de kurgulayabilir.",
+          "use_when": "You want a full video from a single sentence.",
+          "use_when_tr": "Tek cümleden komple bir video istiyorsan.",
+          "install": "git clone https://github.com/calesthio/OpenMontage.git\ncd OpenMontage\nmake setup",
+          "note": "Needs Python 3.10+, Node.js and FFmpeg. Some video and voice providers are paid.",
+          "note_tr": "Python 3.10+, Node.js ve FFmpeg gerekir. Bazı video ve ses sağlayıcıları ücretlidir."
+        },
+        {
+          "name": "Lemo Opuscar",
+          "repo": "lemomo-ai/lemo-opuscar",
+          "type": "plugin",
+          "license": "Mixed, partly CC BY-NC 4.0",
+          "description": "99 film styles made entirely in code, each with a style prompt and a demo film. Pick a style, bring your story, and the agent makes the film without a video model.",
+          "description_tr": "Tamamen kodla yapılmış 99 film stili; her birinin stil istemi ve örnek filmi var. Stili seç, hikâyeni ver, ajan filmi video modeli kullanmadan üretsin.",
+          "use_when": "You want a strong visual style without paying for generation.",
+          "use_when_tr": "Üretim ücreti ödemeden güçlü bir görsel stil istiyorsan.",
+          "install": "claude plugin marketplace add lemomo-ai/lemo-opuscar\nclaude plugin install lemo-opuscar@lemolab",
+          "note": "You may use the films you make commercially, but the style library itself is non-commercial. Read its licence.",
+          "note_tr": "Ürettiğin filmleri ticari kullanabilirsin, ancak stil kütüphanesinin kendisi ticari kullanıma kapalıdır. Lisansını oku."
+        },
+        {
+          "name": "OneTake",
+          "repo": "feitangyuan/onetake",
+          "type": "skill",
+          "license": "PolyForm Noncommercial 1.0.0",
+          "description": "Makes product launch films and teasers as one continuous camera move, where every beat grows out of the previous one instead of cutting between slides.",
+          "description_tr": "Ürün lansman filmlerini ve tanıtımları tek kesintisiz kamera hareketiyle üretir. Her sahne slayt gibi geçmek yerine bir öncekinin içinden doğar.",
+          "use_when": "You want a launch film that does not feel like a slideshow.",
+          "use_when_tr": "Slayt gösterisi gibi durmayan bir lansman filmi istiyorsan.",
+          "install": "git clone https://github.com/feitangyuan/onetake.git ~/.claude/skills/onetake",
+          "note": "Free for non-commercial use only; client and company work needs the paid licence.",
+          "note_tr": "Yalnızca ticari olmayan kullanımda ücretsizdir; müşteri ve şirket işleri için ücretli lisans gerekir."
+        },
+        {
+          "name": "Reanimate",
+          "repo": "NiazMorshed2007/reanimate",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Records an animation from a site, video or GIF, rebuilds it in your code, records the copy the same way and keeps correcting until the measurements match.",
+          "description_tr": "Bir siteden, videodan ya da GIF'ten animasyonu kaydeder, senin kodunla yeniden kurar, kopyayı aynı şekilde kaydeder ve ölçümler tutana kadar düzeltir.",
+          "use_when": "You saw a motion effect you want to study and recreate.",
+          "use_when_tr": "İnceleyip yeniden kurmak istediğin bir hareket efekti gördüysen.",
+          "install": "npx skills add NiazMorshed2007/reanimate -g",
+          "note": "Needs Bun 1.1+ on macOS or Linux.",
+          "note_tr": "macOS ya da Linux üzerinde Bun 1.1+ gerekir."
+        },
+        {
+          "name": "Claude Animation Base",
+          "repo": "JohnHeibel/ClaudeAnimationBase",
+          "type": "starter kit",
+          "license": "MIT",
+          "description": "A starter kit for hand-painted cartoon animation with p5.js and p5.brush. It includes the Clawd character with 31 acted emotions and a guide that teaches the model to storyboard and check its own work.",
+          "description_tr": "p5.js ve p5.brush ile elle boyanmış görünümlü çizgi film başlangıç kiti. 31 duygusu hazır Clawd karakterini ve modele storyboard çizmeyi, kendi işini kontrol etmeyi öğreten bir rehberi içerir.",
+          "use_when": "You want to make a short character animation.",
+          "use_when_tr": "Kısa bir karakter animasyonu yapmak istiyorsan.",
+          "install": "git clone https://github.com/JohnHeibel/ClaudeAnimationBase.git\ncd ClaudeAnimationBase\nnpm install",
+          "note": "Needs Node.js, Chrome and FFmpeg. Rendering is slow without a GPU.",
+          "note_tr": "Node.js, Chrome ve FFmpeg gerekir. Ekran kartı yoksa render yavaştır."
+        },
+        {
+          "name": "Collage B-Roll",
+          "repo": "pyang5166/gbro-collage-broll",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Turns a five-second voiceover line into a halftone paper-collage clip. You approve the visual metaphor, then the still, and only then does it spend money on video generation.",
+          "description_tr": "Beş saniyelik bir seslendirme cümlesini yarım ton kâğıt kolaj klibine çevirir. Önce görsel metaforu, sonra durağan kareyi onaylarsın; video üretimine ancak ondan sonra para harcanır.",
+          "use_when": "You need stylish B-roll under a talking-head video.",
+          "use_when_tr": "Konuşma videosunun altına şık B-roll gerekiyorsa.",
+          "install": "git clone https://github.com/pyang5166/gbro-collage-broll.git ~/.claude/skills/gbro-collage-broll",
+          "note": "Needs a paid Gemini API key, and the still-image step relies on Codex's built-in image tool. The docs are mainly in Chinese.",
+          "note_tr": "Ücretli Gemini API anahtarı gerekir; durağan kare adımı Codex'in yerleşik görsel aracına dayanır. Dokümanlar ağırlıklı olarak Çince."
+        },
+        {
+          "name": "Earshot",
+          "repo": "Leonxlnx/earshot",
+          "type": "skill + CLI",
+          "license": "MIT",
+          "description": "Sound effects for agents that cannot hear. Ask in words and it renders a new take from a catalogue of 922 designs, or builds a new sound. It runs on your CPU with no audio model.",
+          "description_tr": "Duyamayan ajanlar için ses efektleri. Kelimelerle istersin; 922 tasarımlık katalogdan yeni bir kayıt üretir ya da sıfırdan ses kurar. Ses modeli olmadan işlemcinde çalışır.",
+          "use_when": "Your app, game or video needs sound effects.",
+          "use_when_tr": "Uygulaman, oyunun ya da videon ses efekti istiyorsa.",
+          "install": "npx skills add Leonxlnx/earshot\npip install \"earshot @ git+https://github.com/Leonxlnx/earshot\""
+        },
+        {
+          "name": "Sfxwright",
+          "repo": "m4bwav/sfxwright",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Plans, makes and measures sound effects, and stores the source and licence next to every file, so you know later what you may ship. It has procedural recipes and optional ComfyUI support.",
+          "description_tr": "Ses efektlerini planlar, üretir ve ölçer; her dosyanın kaynağını ve lisansını yanında saklar, böylece neyi yayınlayabileceğini sonradan da bilirsin. Hazır üretim tarifleri ve isteğe bağlı ComfyUI desteği vardır.",
+          "use_when": "Licence tracking for audio matters to you.",
+          "use_when_tr": "Seslerin lisans takibi senin için önemliyse.",
+          "install": "claude plugin marketplace add m4bwav/sfxwright\nclaude plugin install sfxwright@sfxwright"
+        },
+        {
+          "name": "Open Generative AI",
+          "repo": "Anil-matcha/Open-Generative-AI",
+          "type": "app",
+          "license": "MIT",
+          "description": "A self-hosted studio for image, video, audio and lip-sync generation that puts hundreds of models behind one interface.",
+          "description_tr": "Görsel, video, ses ve dudak senkronu üretimi için kendi bilgisayarında çalıştırabileceğin bir stüdyo. Yüzlerce modeli tek arayüzde toplar.",
+          "use_when": "You want to compare many generation models in one place.",
+          "use_when_tr": "Çok sayıda üretim modelini tek yerde karşılaştırmak istiyorsan.",
+          "install": "git clone --recurse-submodules https://github.com/Anil-matcha/Open-Generative-AI.git",
+          "note": "This is an app rather than a skill, and it runs without content filters. Models are served through Muapi, so check the costs and use it responsibly.",
+          "note_tr": "Bu bir skill değil, uygulamadır ve içerik filtresi olmadan çalışır. Modeller Muapi üzerinden gelir; maliyetleri kontrol et ve sorumlu kullan."
+        },
+        {
+          "name": "Wan 2.2",
+          "repo": "Wan-Video/Wan2.2",
+          "type": "video model",
+          "license": "Apache-2.0",
+          "description": "An open video generation model for text-to-video and image-to-video. The 5B version produces 720p at 24 fps and can run on a consumer card such as an RTX 4090.",
+          "description_tr": "Metinden ve görselden video üreten açık bir model. 5B sürümü saniyede 24 kareyle 720p üretir ve RTX 4090 gibi bir tüketici kartında çalışabilir.",
+          "use_when": "You want to generate video on your own hardware.",
+          "use_when_tr": "Videoyu kendi donanımında üretmek istiyorsan.",
+          "install": "git clone https://github.com/Wan-Video/Wan2.2.git\ncd Wan2.2\npip install -r requirements.txt",
+          "note": "This is a model rather than a skill, and it needs a strong GPU.",
+          "note_tr": "Bu bir skill değil, modeldir ve güçlü bir ekran kartı ister."
+        }
+      ]
+    },
+    {
+      "id": "websites",
+      "emoji": "🖥️",
+      "name": "Website & Cloning",
+      "name_tr": "Web Sitesi ve Klonlama",
+      "intro": "Rebuild, study and structure websites.",
+      "intro_tr": "Web sitelerini yeniden kur, incele ve yapılandır.",
+      "skills": [
+        {
+          "name": "AI Website Cloner",
+          "repo": "JCodesMore/ai-website-cloner-template",
+          "type": "template + skill",
+          "license": "MIT",
+          "description": "A project template with a `/clone-website` command. Give it a URL and your agent studies the page in a browser and rebuilds it as a clean Next.js app.",
+          "description_tr": "`/clone-website` komutu içeren bir proje şablonu. URL verirsin; ajan sayfayı tarayıcıda inceler ve temiz bir Next.js uygulaması olarak yeniden kurar.",
+          "use_when": "You are moving your own site to modern code.",
+          "use_when_tr": "Kendi siteni modern koda taşıyorsan.",
+          "install": "git clone https://github.com/JCodesMore/ai-website-cloner-template.git\ncd ai-website-cloner-template\nnpm install\n# then, in Claude Code:\n/clone-website https://example.com",
+          "note": "Your agent needs browser access.",
+          "note_tr": "Ajanın tarayıcı erişimi olmalı."
+        },
+        {
+          "name": "Replica",
+          "repo": "Jakeschincariol/replica-skill",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Eleven skills that take an app from research to launch: reverse-engineer the features, plan the stack, rebuild, test, score it against the original, then brand and deploy your own version.",
+          "description_tr": "Bir uygulamayı araştırmadan yayına taşıyan on bir skill: özellikleri çözümler, teknolojiyi planlar, yeniden kurar, test eder, aslıyla karşılaştırıp puanlar, sonra kendi markanla yayına alır.",
+          "use_when": "You want to build your own take on an existing kind of app.",
+          "use_when_tr": "Var olan bir uygulama türünün kendi yorumunu yapmak istiyorsan.",
+          "install": "/plugin marketplace add Jakeschincariol/replica-skill\n/plugin install replica-skill@replica-skill",
+          "note": "It rebuilds what an app does and avoids copying its code, logo or content.",
+          "note_tr": "Uygulamanın yaptığını yeniden kurar; kodunu, logosunu ya da içeriğini kopyalamaz."
+        },
+        {
+          "name": "Pagination Independence",
+          "repo": "rebelytics/pagination-independence-architecture",
+          "type": "skill",
+          "license": "CC-BY-4.0",
+          "description": "Advanced SEO architecture for shops and listing sites. It plans subcategories backed by real demand, so products stay discoverable without relying on page 2, 3 and beyond.",
+          "description_tr": "E-ticaret ve liste siteleri için ileri düzey SEO mimarisi. Gerçek talebe dayanan alt kategoriler planlar; böylece ürünler 2., 3. ve sonraki sayfalara bağlı kalmadan bulunabilir.",
+          "use_when": "You run a large catalogue and wonder what to do with paginated pages.",
+          "use_when_tr": "Büyük bir kataloğun var ve sayfalanmış listelerle ne yapacağını düşünüyorsan.",
+          "install": "git clone https://github.com/rebelytics/pagination-independence-architecture.git ~/.claude/skills/pagination-independence-architecture"
+        }
+      ]
+    }
+  ]
+}
