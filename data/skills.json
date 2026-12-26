@@ -154,6 +154,19 @@
           "note_tr": "Ticari olmayan kullanım lisansı."
         },
         {
+          "name": "Founder Skill",
+          "repo": "Jakeschincariol/founder-skill",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "11 skills that test a business idea before launch: an advisory board, a marketing lead, a finance check and a simulated consumer panel.",
+          "description_tr": "İş fikrini lansmandan önce sınayan 11 skill: danışma kurulu, pazarlama yöneticisi, finans kontrolü ve canlandırılmış tüketici paneli.",
+          "use_when": "You want hard questions before you spend money.",
+          "use_when_tr": "Para harcamadan önce zor sorular duymak istiyorsan.",
+          "install": "/plugin marketplace add Jakeschincariol/founder-skill\n/plugin install founder-skill@founder-skill",
+          "note": "Simulated customers do not replace real ones. The advisers are imitations, not the real people.",
+          "note_tr": "Canlandırılmış müşteri gerçeğinin yerini tutmaz. Danışmanlar taklittir, gerçek kişiler değildir."
+        },
+        {
           "name": "Resume Skills",
           "repo": "Paramchoudhary/ResumeSkills",
           "type": "collection",
@@ -434,6 +447,17 @@
           "install": "git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master"
         },
         {
+          "name": "ICM Architect",
+          "repo": "RinDig/icm-architect",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Designs a process as numbered folders and plain Markdown files, so one agent can follow it step by step. It can also reorganise an existing folder.",
+          "description_tr": "Bir süreci numaralı klasörler ve düz Markdown dosyaları olarak tasarlar, tek ajan adım adım izler. Var olan klasörü de yeniden düzenler.",
+          "use_when": "You repeat a multi-step process and want it reliable.",
+          "use_when_tr": "Çok adımlı bir işi tekrarlıyor ve güvenilir olsun istiyorsan.",
+          "install": "npx skills add RinDig/icm-architect"
+        },
+        {
           "name": "n8n Skills",
           "repo": "czlonkowski/n8n-skills",
           "type": "plugin",
@@ -597,6 +621,17 @@
           "install": "npx skills add jakubkrehel/skills"
         },
         {
+          "name": "Pixel FX",
+          "repo": "patch-gg/pixelfx",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "244 pixel art effects such as fire, magic and explosions, each a small piece of code, plus a skill that makes new ones.",
+          "description_tr": "Ateş, büyü ve patlama gibi 244 piksel efekti, her biri küçük bir kod parçası. Yenisini yapan bir skill de içerir.",
+          "use_when": "You build a retro game or a playful site.",
+          "use_when_tr": "Retro oyun ya da eğlenceli bir site yapıyorsan.",
+          "install": "/plugin marketplace add patch-gg/pixelfx\n/plugin install pixelfx@pixelfx"
+        },
+        {
           "name": "MengTo Skills",
           "repo": "MengTo/Skills",
           "type": "collection",
@@ -606,6 +641,32 @@
           "use_when": "You want a showpiece effect with a working example behind it.",
           "use_when_tr": "Çalışan bir örneğe dayanan gösterişli bir efekt istiyorsan.",
           "install": "npx skills add MengTo/Skills"
+        },
+        {
+          "name": "Apple Design",
+          "repo": "dickwu/apple-design-skill",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Reviews and improves app interfaces against Apple's Human Interface Guidelines, for SwiftUI, Flutter, React Native, Electron and more.",
+          "description_tr": "Uygulama arayüzünü Apple'ın Human Interface Guidelines ilkelerine göre inceler ve iyileştirir. SwiftUI, Flutter, React Native, Electron ve başkalarını destekler.",
+          "use_when": "Your app should feel at home on Apple devices.",
+          "use_when_tr": "Uygulaman Apple cihazlarda doğal durmalıysa.",
+          "install": "npx skills add dickwu/apple-design-skill",
+          "note": "Community project, not from Apple.",
+          "note_tr": "Topluluk projesidir, Apple'a ait değildir."
+        },
+        {
+          "name": "Transitions.dev",
+          "repo": "Jakubantalik/transitions.dev",
+          "type": "skill",
+          "license": "Custom, see repo",
+          "description": "A library of ready CSS transitions for menus, cards, dialogs and other interface moments.",
+          "description_tr": "Menü, kart, pencere ve diğer arayüz anları için hazır CSS geçiş kütüphanesi.",
+          "use_when": "You want small animations that feel right without tuning them.",
+          "use_when_tr": "Ayarla uğraşmadan yerinde küçük animasyonlar istiyorsan.",
+          "install": "npx skills add Jakubantalik/transitions.dev",
+          "note": "51 of the 66 transitions are free, the rest are paid.",
+          "note_tr": "66 geçişin 51'i ücretsiz, kalanı ücretli."
         },
         {
           "name": "21st MCP (Magic MCP)",
@@ -878,6 +939,19 @@
           "install": "npx skills add https://github.com/lewislulu/html-ppt-skill"
         },
         {
+          "name": "Architecture Diagram Generator",
+          "repo": "Cocoon-AI/architecture-diagram-generator",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Creates dark-themed system architecture diagrams as one HTML file with copy, PNG and PDF buttons.",
+          "description_tr": "Koyu temalı sistem mimarisi diyagramlarını kopyala, PNG ve PDF düğmeleri olan tek HTML dosyası olarak hazırlar.",
+          "use_when": "You need an architecture picture for a document today.",
+          "use_when_tr": "Dokümana bugün bir mimari görseli gerekiyorsa.",
+          "install": "npx skills add Cocoon-AI/architecture-diagram-generator",
+          "note": "Also works in the Claude app: upload the zip from the repo.",
+          "note_tr": "Claude uygulamasında da çalışır, repodaki zip dosyasını yükle."
+        },
+        {
           "name": "Excalidraw Diagram",
           "repo": "coleam00/excalidraw-diagram-skill",
           "type": "skill",
@@ -887,6 +961,19 @@
           "use_when": "You like the hand-drawn Excalidraw look.",
           "use_when_tr": "Excalidraw'un elle çizilmiş havasını seviyorsan.",
           "install": "git clone https://github.com/coleam00/excalidraw-diagram-skill.git\ncp -r excalidraw-diagram-skill .claude/skills/excalidraw-diagram"
+        },
+        {
+          "name": "Teardown",
+          "repo": "elvarofficial/teardown",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Turns any machine into an offline 3D page that you can run, open and take apart.",
+          "description_tr": "Herhangi bir makineyi çalıştırıp açabildiğin ve parçalarına ayırabildiğin çevrimdışı bir 3D sayfaya çevirir.",
+          "use_when": "You want to show how something works, not just describe it.",
+          "use_when_tr": "Bir şeyin nasıl çalıştığını anlatmak yerine göstermek istiyorsan.",
+          "install": "npx skills add elvarofficial/teardown -g -a claude-code",
+          "note": "Needs Node.js 20 or later.",
+          "note_tr": "Node.js 20 ya da üstü gerekir."
         },
         {
           "name": "SlopMonster",
@@ -1128,6 +1215,17 @@
           "use_when": "You want to modernise SwiftUI code.",
           "use_when_tr": "SwiftUI kodunu güncellemek istiyorsan.",
           "install": "/plugin marketplace add AvdLee/SwiftUI-Agent-Skill\n/plugin install swiftui-expert@swiftui-expert-skill"
+        },
+        {
+          "name": "Pixelcore",
+          "repo": "xikhar/pixelcore",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Makes lit, layered pixel art for games, looping scenes, posters and interfaces.",
+          "description_tr": "Oyun, döngülü sahne, poster ve arayüz için ışıklı, katmanlı piksel sanatı yapar.",
+          "use_when": "You want pixel art with depth.",
+          "use_when_tr": "Derinliği olan piksel sanatı istiyorsan.",
+          "install": "npx skills add xikhar/pixelcore"
         },
         {
           "name": "ASO Skills",
@@ -1462,6 +1560,17 @@
           "install": "npx skills add alibaba/open-code-review"
         },
         {
+          "name": "Agent Browser",
+          "repo": "vercel-labs/agent-browser",
+          "type": "skill + CLI",
+          "license": "Apache-2.0",
+          "description": "Vercel's command line browser for agents. It opens pages, reads them in a compact form and clicks or types by reference.",
+          "description_tr": "Vercel'in ajanlar için komut satırı tarayıcısı. Sayfayı açar, kısa biçimde okur, referansla tıklar ve yazar.",
+          "use_when": "Claude has to test or use a website.",
+          "use_when_tr": "Claude'un bir siteyi test etmesi ya da kullanması gerekiyorsa.",
+          "install": "npx skills add vercel-labs/agent-browser\nnpm install -g agent-browser\nagent-browser install"
+        },
+        {
           "name": "Rattle",
           "repo": "anthropics/rattle",
           "type": "language + skills",
@@ -1484,6 +1593,19 @@
           "use_when": "You work on the same codebase for months.",
           "use_when_tr": "Aynı kod tabanında aylarca çalışıyorsan.",
           "install": "/plugin marketplace add EveryInc/compound-engineering-plugin\n/plugin install compound-engineering"
+        },
+        {
+          "name": "Rust Anything",
+          "repo": "erkamyaman/rust-anything",
+          "type": "skill + CLI",
+          "license": "MIT",
+          "description": "Moves a program to Rust piece by piece. It records what the original does, replays it on the Rust version and shows any difference.",
+          "description_tr": "Bir programı parça parça Rust'a taşır. Aslının davranışını kaydeder, Rust sürümünde tekrar oynatır ve farkları gösterir.",
+          "use_when": "A slow part of your app might be worth rewriting.",
+          "use_when_tr": "Uygulamanın yavaş bir kısmını yeniden yazmaya değebilirse.",
+          "install": "cargo install rust-anything\nrust-anything doctor",
+          "note": "Needs Rust and Cargo.",
+          "note_tr": "Rust ve Cargo gerekir."
         },
         {
           "name": "Playwright CLI",
@@ -1563,6 +1685,19 @@
           "use_when": "You build with the Vue and Vite ecosystem.",
           "use_when_tr": "Vue ve Vite ekosistemiyle geliştiriyorsan.",
           "install": "npx skills add antfu/skills --skill='*'"
+        },
+        {
+          "name": "tstack",
+          "repo": "t3dotgg/tstack",
+          "type": "collection",
+          "license": "MIT",
+          "description": "Theo's daily skills for pull requests: file, review, babysit, modernise and take over someone else's work.",
+          "description_tr": "Theo'nun pull request için günlük skill'leri: açma, inceleme, takip, güncelleme ve başkasının işini devralma.",
+          "use_when": "You spend your day in pull requests.",
+          "use_when_tr": "Günün pull request'lerle geçiyorsa.",
+          "install": "git clone https://github.com/t3dotgg/tstack\ncp -R tstack/skills/* ~/.claude/skills/",
+          "note": "The full-send skill merges without asking. full-stop leaves the merge to you.",
+          "note_tr": "full-send skill'i sormadan birleştirir. full-stop birleştirmeyi sana bırakır."
         },
         {
           "name": "Golang Skills",
@@ -1656,6 +1791,17 @@
           "install": "npx skills add K-Dense-AI/scientific-agent-skills"
         },
         {
+          "name": "Socratic Tutor (Jane Street)",
+          "repo": "janestreet/agent_skills",
+          "type": "skill",
+          "license": "MIT",
+          "description": "A skill from trading firm Jane Street that makes Claude a strict personal tutor who teaches by asking questions.",
+          "description_tr": "Jane Street'ten, Claude'u soru sorarak öğreten disiplinli bir özel öğretmene çeviren skill.",
+          "use_when": "You want to learn a topic instead of getting the answer.",
+          "use_when_tr": "Yanıtı almak yerine konuyu öğrenmek istiyorsan.",
+          "install": "npx skills add janestreet/agent_skills"
+        },
+        {
           "name": "NotebookLM Py",
           "repo": "teng-lin/notebooklm-py",
           "type": "skill + CLI",
@@ -1678,6 +1824,17 @@
           "use_when": "You train or evaluate models.",
           "use_when_tr": "Model eğitiyor ya da değerlendiriyorsan.",
           "install": "/plugin marketplace add orchestra-research/AI-research-SKILLs\n/plugin install fine-tuning@ai-research-skills"
+        },
+        {
+          "name": "Codebase to Course",
+          "repo": "zarazhangrui/codebase-to-course",
+          "type": "skill",
+          "license": "Not stated",
+          "description": "Turns a codebase into an interactive one-page course with animations, quizzes and plain-language explanations next to the code.",
+          "description_tr": "Kod tabanını animasyon, test ve kodun yanında sade açıklama içeren tek sayfalık etkileşimli bir kursa çevirir.",
+          "use_when": "You built something with AI and want to understand it.",
+          "use_when_tr": "Yapay zekayla bir şey yaptın ve anlamak istiyorsan.",
+          "install": "npx skills add zarazhangrui/codebase-to-course"
         },
         {
           "name": "Claude Deep Research",
@@ -1785,6 +1942,19 @@
           "install": "/plugin marketplace add AgriciDaniel/claude-seo\n/plugin install claude-seo@agricidaniel-claude-seo",
           "note": "Some data sources need their own accounts or API keys.",
           "note_tr": "Bazı veri kaynakları kendi hesabını ya da API anahtarını ister."
+        },
+        {
+          "name": "OpenSEO",
+          "repo": "every-app/open-seo",
+          "type": "app + MCP",
+          "license": "MIT",
+          "description": "An open source alternative to Semrush and Ahrefs with keyword, ranking and site data that Claude can use through MCP and skills.",
+          "description_tr": "Semrush ve Ahrefs'e açık kaynak alternatif. Anahtar kelime, sıralama ve site verisini Claude'a MCP ve skill'lerle açar.",
+          "use_when": "You want real SEO data without a big subscription.",
+          "use_when_tr": "Büyük abonelik olmadan gerçek SEO verisi istiyorsan.",
+          "install": "npx skills add every-app/open-seo",
+          "note": "Self-hosting needs a paid-per-use DataForSEO key. There is also a paid hosted version.",
+          "note_tr": "Kendin barındırırsan kullandıkça ödenen DataForSEO anahtarı gerekir. Ücretli hazır sürümü de var."
         },
         {
           "name": "GEO SEO Claude",
@@ -1976,6 +2146,17 @@
           "note_tr": "Sana ait kitapları kullan, telifli metinden üretilen skill'leri paylaşma."
         },
         {
+          "name": "VoltAgent Agent Skills",
+          "repo": "VoltAgent/claude-code-skills",
+          "type": "collection",
+          "license": "MIT",
+          "description": "A directory of more than 1,000 skills written by real engineering teams, sorted by company.",
+          "description_tr": "Gerçek mühendislik ekiplerinin yazdığı 1.000'den fazla skill'in şirkete göre dizini.",
+          "use_when": "You want to know if a company has an official skill.",
+          "use_when_tr": "Bir şirketin resmi skill'i var mı merak ediyorsan.",
+          "install": "# Nothing to install, browse the list:\n# https://github.com/VoltAgent/claude-code-skills"
+        },
+        {
           "name": "Claude Code Templates",
           "repo": "davila7/claude-code-templates",
           "type": "CLI tool",
@@ -2132,6 +2313,17 @@
           "install": "npx skills add Vincentwei1021/video-shotcraft"
         },
         {
+          "name": "Brag",
+          "repo": "latent-spaces/brag",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Turns the project you just built into a short launch video with visuals, music and editing.",
+          "description_tr": "Yeni bitirdiğin projeyi görseli, müziği ve kurgusu hazır kısa bir tanıtım videosuna çevirir.",
+          "use_when": "You shipped something and want to show it.",
+          "use_when_tr": "Bir şey yayınladın ve göstermek istiyorsan.",
+          "install": "/plugin marketplace add latent-spaces/brag\n/plugin install brag@brag"
+        },
+        {
           "name": "Claude Video (Watch)",
           "repo": "bradautomates/claude-video",
           "type": "skill",
@@ -2143,6 +2335,32 @@
           "install": "npx skills add bradautomates/claude-video -g --skill watch",
           "note": "Works locally with ffmpeg and yt-dlp, or through a Gemini key.",
           "note_tr": "ffmpeg ve yt-dlp ile yerelde ya da Gemini anahtarıyla çalışır."
+        },
+        {
+          "name": "Rea Video",
+          "repo": "JuneYaooo/rea-video",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "Breaks a video down shot by shot, says whether each shot was filmed, AI-generated or coded, and explains how to remake it.",
+          "description_tr": "Bir videoyu çekim çekim çözer, her çekimin kamerayla mı, yapay zekayla mı, kodla mı yapıldığını söyler ve nasıl yeniden yapılacağını anlatır.",
+          "use_when": "You see a video you admire and want to learn the technique.",
+          "use_when_tr": "Beğendiğin bir videonun tekniğini öğrenmek istiyorsan.",
+          "install": "claude plugin marketplace add JuneYaooo/rea-video\nclaude plugin install rea-video@rea-video",
+          "note": "Learn from the technique, do not copy someone's footage.",
+          "note_tr": "Tekniği öğren, başkasının görüntüsünü kopyalama."
+        },
+        {
+          "name": "OpenMotion",
+          "repo": "nexu-io/openmotion",
+          "type": "app",
+          "license": "Apache-2.0",
+          "description": "An open source video studio where your agent rebuilds a reference video with your own brand and text, and you edit the timing before export.",
+          "description_tr": "Ajanının referans bir videoyu kendi marka ve metninle yeniden kurduğu, dışa aktarmadan önce zamanlamayı düzenlediğin açık kaynak video stüdyosu.",
+          "use_when": "You want a template-like start for brand videos.",
+          "use_when_tr": "Marka videoları için şablon gibi bir başlangıç istiyorsan.",
+          "install": "npx skills add nexu-io/openmotion --skill openmotion",
+          "note": "Some features need your own API keys. Use only reference videos you have the right to rework.",
+          "note_tr": "Bazı özellikler kendi API anahtarını ister. Yalnızca yeniden işleme hakkın olan videoları kullan."
         },
         {
           "name": "Wan 2.2",
@@ -2193,6 +2411,17 @@
           "note_tr": "Python, Node.js ve ffmpeg gerekir."
         },
         {
+          "name": "Cinetic",
+          "repo": "Leonxlnx/cinetic",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "A motion design skill for launch films, feature demos and explainers: script, animation, cuts to music and a final check.",
+          "description_tr": "Lansman filmi, özellik tanıtımı ve anlatım için hareketli tasarım skill'i: senaryo, animasyon, müziğe göre kesim ve son kontrol.",
+          "use_when": "You need a polished product film made from code.",
+          "use_when_tr": "Kodla yapılmış özenli bir ürün filmi gerekiyorsa.",
+          "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
+        },
+        {
           "name": "Remotion Skills",
           "repo": "remotion-dev/skills",
           "type": "collection",
@@ -2228,6 +2457,19 @@
           "install": "git clone https://github.com/mromidev/claude-animated-shorts.git ~/.claude/skills/cartoon-3d-short",
           "note": "Needs Remotion, Node.js, Python 3 and ffmpeg.",
           "note_tr": "Remotion, Node.js, Python 3 ve ffmpeg gerekir."
+        },
+        {
+          "name": "Explainer Video",
+          "repo": "doorlessai/explainer-video",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Makes narrated 1080p explainer videos from more than 100 animated templates inspired by well-known channels.",
+          "description_tr": "Tanınmış kanallardan esinlenen 100'den fazla animasyonlu şablonla seslendirmeli 1080p anlatım videosu yapar.",
+          "use_when": "You want an explainer without paying per clip.",
+          "use_when_tr": "Klip başına ücret ödemeden anlatım videosu istiyorsan.",
+          "install": "npx skills add doorlessai/explainer-video",
+          "note": "Not affiliated with the channels that inspired the styles.",
+          "note_tr": "Stillere ilham veren kanallarla bağlantılı değildir."
         },
         {
           "name": "OneTake",
