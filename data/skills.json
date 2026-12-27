@@ -18,8 +18,8 @@
     "pbakaus/impeccable",
     "JuliusBrussee/caveman",
     "addyosmani/agent-skills",
-    "thedotmack/claude-mem",
-    "Panniantong/Agent-Reach"
+    "Panniantong/Agent-Reach",
+    "thedotmack/claude-mem"
   ],
   "categories": [
     {
@@ -66,6 +66,30 @@
           "use_when": "You build 3D scenes for the web.",
           "use_when_tr": "Web için 3D sahne yapıyorsan.",
           "install": "npx skills add cloudai-x/threejs-skills"
+        },
+        {
+          "name": "Blender Anything",
+          "repo": "TiElixir/blender-anything",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Film a room or place on your phone and Claude rebuilds it in Blender at real size. It tells you what it measured and what it guessed.",
+          "description_tr": "Bir odayı ya da mekânı telefonunla çekersin, Claude onu Blender'da gerçek ölçüleriyle kurar. Neyi ölçtüğünü, neyi tahmin ettiğini söyler.",
+          "use_when": "You want a 3D model of a real place without modelling it by hand.",
+          "use_when_tr": "Gerçek bir mekânın 3D modelini elle çizmeden istiyorsan.",
+          "install": "/plugin marketplace add TiElixir/blender-anything\n/plugin install blender-anything@blender-anything",
+          "note": "Scripts run on your computer, but the frames Claude looks at are sent to the model.",
+          "note_tr": "Betikler bilgisayarında çalışır, ama Claude'un baktığı kareler modele gönderilir."
+        },
+        {
+          "name": "Shader Skills",
+          "repo": "gokayfem/shader-skills",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Helps Claude write, fix and speed up GLSL shaders for Shadertoy and WebGL2, with 43 interactive examples to start from.",
+          "description_tr": "Claude'un Shadertoy ve WebGL2 için GLSL shader yazmasına, düzeltmesine ve hızlandırmasına yardım eder. Başlangıç için 43 etkileşimli örnek içerir.",
+          "use_when": "You want procedural landscapes, materials or effects drawn entirely in code.",
+          "use_when_tr": "Tamamen kodla çizilen manzara, malzeme ya da efekt istiyorsan.",
+          "install": "npx skills add gokayfem/shader-skills"
         }
       ]
     },
@@ -191,6 +215,17 @@
           "note_tr": "Hukuki tavsiye değildir. Çalıştırmadan önce betiği oku."
         },
         {
+          "name": "Paywall Expert",
+          "repo": "adaptyteam/paywall-expert",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Reads the results of a price or paywall test in a subscription app and advises whether to ship, wait or roll back, with the revenue behind the advice.",
+          "description_tr": "Abonelikli bir uygulamadaki fiyat ya da ödeme ekranı testinin sonucunu okur; yayınla, bekle ya da geri al der ve bunu gelir rakamlarıyla açıklar.",
+          "use_when": "You run a subscription app and are testing prices.",
+          "use_when_tr": "Abonelikli bir uygulaman var ve fiyat deniyorsan.",
+          "install": "/plugin marketplace add adaptyteam/paywall-expert\n/plugin install paywall-expert@paywall-expert"
+        },
+        {
           "name": "Power BI Agentic Development",
           "repo": "data-goblin/power-bi-agentic-development",
           "type": "plugin",
@@ -275,19 +310,6 @@
           "note_tr": "Tam kurulum yerel bir proxy de çalıştırır. Buradaki komut yalnızca skill'i ekler."
         },
         {
-          "name": "Claude Mem",
-          "repo": "thedotmack/claude-mem",
-          "type": "plugin",
-          "license": "Apache-2.0",
-          "description": "Records what happens in your sessions, compresses it and brings the relevant parts back in the next one.",
-          "description_tr": "Oturumlarda olanları kaydeder, sıkıştırır ve ilgili kısımları bir sonraki oturuma getirir.",
-          "use_when": "You explain the same project to Claude every morning.",
-          "use_when_tr": "Aynı projeyi Claude'a her sabah yeniden anlatıyorsan.",
-          "install": "/plugin marketplace add thedotmack/claude-mem\n/plugin install claude-mem",
-          "note": "It stores session content, so keep secrets out of your prompts.",
-          "note_tr": "Oturum içeriğini saklar, bu yüzden gizli bilgileri prompt'a yazma."
-        },
-        {
           "name": "Agent Reach",
           "repo": "Panniantong/Agent-Reach",
           "type": "skill + CLI",
@@ -299,6 +321,19 @@
           "install": "# Paste this to your agent:\nInstall Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md",
           "note": "For sites that need a login it copies that site's session from your Chrome. The author suggests using a secondary account. The docs are mainly in Chinese.",
           "note_tr": "Giriş isteyen sitelerde Chrome'undaki oturumu kopyalar. Yazar ikinci bir hesap kullanmayı öneriyor. Dokümanlar ağırlıklı olarak Çince."
+        },
+        {
+          "name": "Claude Mem",
+          "repo": "thedotmack/claude-mem",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "Records what happens in your sessions, compresses it and brings the relevant parts back in the next one.",
+          "description_tr": "Oturumlarda olanları kaydeder, sıkıştırır ve ilgili kısımları bir sonraki oturuma getirir.",
+          "use_when": "You explain the same project to Claude every morning.",
+          "use_when_tr": "Aynı projeyi Claude'a her sabah yeniden anlatıyorsan.",
+          "install": "/plugin marketplace add thedotmack/claude-mem\n/plugin install claude-mem",
+          "note": "It stores session content, so keep secrets out of your prompts.",
+          "note_tr": "Oturum içeriğini saklar, bu yüzden gizli bilgileri prompt'a yazma."
         },
         {
           "name": "RTK",
@@ -325,6 +360,19 @@
           "install": "/plugin marketplace add ruvnet/ruflo\n/plugin install ruflo-core@ruflo",
           "note": "`npx ruflo@latest init` installs the full version and writes files into your project; the plugin route does not.",
           "note_tr": "`npx ruflo@latest init` tam sürümü kurar ve projene dosya yazar; eklenti yolu yazmaz."
+        },
+        {
+          "name": "Headroom",
+          "repo": "headroomlabs-ai/headroom",
+          "type": "CLI tool + MCP",
+          "license": "Apache-2.0",
+          "description": "Compresses tool output, logs and files before they reach the model, so long sessions use fewer tokens. Originals stay in a local cache and can be fetched back.",
+          "description_tr": "Araç çıktılarını, logları ve dosyaları modele gitmeden sıkıştırır, böylece uzun oturumlar daha az token harcar. Asılları yerel önbellekte kalır ve geri çağrılabilir.",
+          "use_when": "Your Claude Code sessions fill up with long logs and command output.",
+          "use_when_tr": "Claude Code oturumların uzun log ve komut çıktılarıyla doluyorsa.",
+          "install": "uv tool install --python 3.13 \"headroom-ai[all]\"\nheadroom wrap claude",
+          "note": "Your Claude traffic passes through a local proxy it starts. Telemetry can be turned off with HEADROOM_TELEMETRY=off.",
+          "note_tr": "Claude trafiğin, başlattığı yerel bir proxy üzerinden geçer. Telemetri HEADROOM_TELEMETRY=off ile kapatılabilir."
         },
         {
           "name": "I Have ADHD",
@@ -458,6 +506,19 @@
           "install": "npx skills add RinDig/icm-architect"
         },
         {
+          "name": "Autoresearch",
+          "repo": "uditgoenka/autoresearch",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Give it a goal and a number to improve, and Claude keeps trying changes, measuring each one and keeping what helps. Based on Karpathy's autoresearch idea.",
+          "description_tr": "Bir hedef ve iyileştirilecek bir sayı verirsin. Claude değişiklik dener, her birini ölçer ve işe yarayanı tutar. Karpathy'nin autoresearch fikrine dayanır.",
+          "use_when": "You have something measurable to improve, such as speed, test coverage or file size.",
+          "use_when_tr": "Hız, test kapsamı ya da dosya boyutu gibi ölçülebilir bir şeyi iyileştirmek istiyorsan.",
+          "install": "npx skills add uditgoenka/autoresearch",
+          "note": "Long loops can use a lot of tokens, so set a limit on the number of rounds.",
+          "note_tr": "Uzun döngüler çok token harcayabilir, tur sayısına sınır koy."
+        },
+        {
           "name": "n8n Skills",
           "repo": "czlonkowski/n8n-skills",
           "type": "plugin",
@@ -469,6 +530,19 @@
           "install": "/plugin install czlonkowski/n8n-skills",
           "note": "Works best together with n8n MCP.",
           "note_tr": "En iyi sonucu n8n MCP ile birlikte verir."
+        },
+        {
+          "name": "Clipy Screen Recorder",
+          "repo": "clipy-recorder/claude-code-screen-recorder",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "Record your screen and voice, then let Claude watch the recording. Handy for showing a bug instead of describing it. Works on macOS and Windows.",
+          "description_tr": "Ekranını ve sesini kaydedersin, Claude da kaydı izler. Bir hatayı yazıyla anlatmak yerine göstermek için kullanışlı. macOS ve Windows'ta çalışır.",
+          "use_when": "A problem is easier to show than to write down.",
+          "use_when_tr": "Sorunu göstermek yazmaktan kolaysa.",
+          "install": "/plugin marketplace add clipy-recorder/claude-code-screen-recorder\n/plugin install clipy-record@claude-code-screen-recorder",
+          "note": "Choose Clipy Local if recordings must stay on your computer.",
+          "note_tr": "Kayıtların bilgisayarında kalması gerekiyorsa Clipy Local seçeneğini kullan."
         }
       ]
     },
@@ -702,6 +776,19 @@
           "use_when": "You are a designer rather than a developer.",
           "use_when_tr": "Geliştirici değil, tasarımcıysan.",
           "install": "/plugin marketplace add Owl-Listener/designer-skills\n/plugin install ux-strategy@designer-skills"
+        },
+        {
+          "name": "Line-Art Animation",
+          "repo": "JDhruv14/line-art-animation",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Creates animated ink-style drawings in SVG: figures that walk and react, and whole scenes with a day and night cycle.",
+          "description_tr": "SVG ile mürekkep çizimi tarzında animasyonlar yapar: yürüyen, tepki veren figürler ve gece gündüz döngüsü olan sahneler.",
+          "use_when": "You want a hand-drawn animated illustration on a website.",
+          "use_when_tr": "Web sitende el çizimi havasında hareketli bir illüstrasyon istiyorsan.",
+          "install": "git clone https://github.com/JDhruv14/line-art-animation.git\ncd line-art-animation\nclaude plugin marketplace add \"$PWD\"\nclaude plugin install line-art-animation@line-art-animation-kit",
+          "note": "Needs Node 22.18 or newer.",
+          "note_tr": "Node 22.18 ya da daha yenisi gerekir."
         },
         {
           "name": "Material 3 Skill",
@@ -976,6 +1063,17 @@
           "note_tr": "Node.js 20 ya da üstü gerekir."
         },
         {
+          "name": "Pretty Mermaid",
+          "repo": "imxv/Pretty-mermaid-skills",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Turns Mermaid diagram code into clean SVG, PNG or ASCII output, with 15 themes to choose from.",
+          "description_tr": "Mermaid diyagram kodunu düzgün SVG, PNG ya da ASCII çıktısına çevirir, 15 tema sunar.",
+          "use_when": "You need good-looking diagrams for a document or README.",
+          "use_when_tr": "Doküman ya da README için şık diyagramlar gerekiyorsa.",
+          "install": "npx skills add imxv/pretty-mermaid-skills@pretty-mermaid -g -y"
+        },
+        {
           "name": "SlopMonster",
           "repo": "ItsssssJack/SlopMonster",
           "type": "skill",
@@ -987,6 +1085,17 @@
           "install": "git clone https://github.com/ItsssssJack/SlopMonster\ncd SlopMonster && python3 tools/deslop.py README.md",
           "note": "The checker needs only Python 3 and works on its own. The clean-up step uses a second model.",
           "note_tr": "Denetleyici yalnızca Python 3 ister ve tek başına çalışır. Temizleme adımı ikinci bir model kullanır."
+        },
+        {
+          "name": "Video to Markdown",
+          "repo": "clipy-recorder/video-to-markdown",
+          "type": "CLI tool + skill",
+          "license": "Apache-2.0",
+          "description": "Converts a YouTube, Loom or local video into a Markdown file with transcript, key moments and screenshots that Claude can read.",
+          "description_tr": "YouTube, Loom ya da bilgisayarındaki bir videoyu Claude'un okuyabileceği Markdown'a çevirir: döküm, önemli anlar ve ekran görüntüleri.",
+          "use_when": "You want Claude to work from the content of a video.",
+          "use_when_tr": "Claude'un bir videonun içeriğiyle çalışmasını istiyorsan.",
+          "install": "npx @clipy/cli@latest context import \"<video-url>\""
         }
       ]
     },
@@ -1091,6 +1200,19 @@
           "use_when": "You want stronger scripts and titles.",
           "use_when_tr": "Daha güçlü senaryo ve başlık istiyorsan.",
           "install": "/plugin marketplace add Jakeschincariol/youtube-agent-skill\n/plugin install youtube-agent"
+        },
+        {
+          "name": "LinkedIn Skills",
+          "repo": "sergebulaev/linkedin-skills",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "A set of LinkedIn skills for writing posts, comments and replies. By default it drafts text that you copy and post yourself.",
+          "description_tr": "LinkedIn gönderisi, yorum ve yanıt yazmak için bir skill seti. Varsayılan olarak metni hazırlar, sen kopyalayıp paylaşırsın.",
+          "use_when": "You post on LinkedIn often and want help with the writing.",
+          "use_when_tr": "LinkedIn'de sık paylaşım yapıyor ve yazımda yardım istiyorsan.",
+          "install": "/plugin marketplace add sergebulaev/linkedin-skills\n/plugin install linkedin-skills@linkedin-skills",
+          "note": "Posting directly from Claude Code is optional and needs a Publora account.",
+          "note_tr": "Claude Code'dan doğrudan paylaşım isteğe bağlıdır ve Publora hesabı ister."
         },
         {
           "name": "Social Media Skills",
@@ -1248,6 +1370,52 @@
           "use_when": "Your React Native app is slow.",
           "use_when_tr": "React Native uygulaman yavaşsa.",
           "install": "npx skills add callstackincubator/agent-skills --skill react-native-best-practices"
+        },
+        {
+          "name": "Swift Concurrency",
+          "repo": "AvdLee/Swift-Concurrency-Agent-Skill",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Guidance on Swift's async code: actors, tasks, Sendable errors and moving to Swift 6. By Antoine van der Lee of SwiftLee.",
+          "description_tr": "Swift'in eşzamanlı kodu için rehber: actor'ler, task'ler, Sendable hataları ve Swift 6'ya geçiş. SwiftLee'den Antoine van der Lee hazırladı.",
+          "use_when": "You get concurrency warnings in Xcode or are migrating to Swift 6.",
+          "use_when_tr": "Xcode'da eşzamanlılık uyarıları alıyor ya da Swift 6'ya geçiyorsan.",
+          "install": "/plugin marketplace add AvdLee/Swift-Concurrency-Agent-Skill\n/plugin install swift-concurrency@swift-concurrency-agent-skill"
+        },
+        {
+          "name": "Unity Skills",
+          "repo": "Unity-Technologies/skills",
+          "type": "skill",
+          "license": "Unity Companion License",
+          "description": "Unity's official collection of skills for coding agents working on Unity projects.",
+          "description_tr": "Unity'nin, Unity projelerinde çalışan kodlama ajanları için resmi skill koleksiyonu.",
+          "use_when": "You make games or apps with Unity.",
+          "use_when_tr": "Unity ile oyun ya da uygulama yapıyorsan.",
+          "install": "npx skills add Unity-Technologies/skills",
+          "note": "The licence covers Unity-dependent projects only.",
+          "note_tr": "Lisans yalnızca Unity'ye bağlı projeleri kapsar."
+        },
+        {
+          "name": "Chris Banes Skills",
+          "repo": "chrisbanes/skills",
+          "type": "skill",
+          "license": "Apache-2.0",
+          "description": "Skills for Kotlin, Jetpack Compose and Android from Chris Banes, a well-known Android developer.",
+          "description_tr": "Tanınmış Android geliştiricisi Chris Banes'ten Kotlin, Jetpack Compose ve Android skill'leri.",
+          "use_when": "You build Android apps with Compose.",
+          "use_when_tr": "Compose ile Android uygulaması geliştiriyorsan.",
+          "install": "npx skills add chrisbanes/skills --skill '*'"
+        },
+        {
+          "name": "Kotlin Agent Skills",
+          "repo": "Kotlin/kotlin-agent-skills",
+          "type": "skill",
+          "license": "Apache-2.0",
+          "description": "Official skills from the Kotlin team for common Kotlin development tasks.",
+          "description_tr": "Kotlin ekibinin, sık yapılan Kotlin geliştirme işleri için resmi skill'leri.",
+          "use_when": "You write Kotlin and want advice from the language's own team.",
+          "use_when_tr": "Kotlin yazıyor ve dilin kendi ekibinin yönlendirmesini istiyorsan.",
+          "install": "npx skills add Kotlin/kotlin-agent-skills"
         }
       ]
     },
@@ -1291,6 +1459,17 @@
           "use_when": "You work with open models.",
           "use_when_tr": "Açık modellerle çalışıyorsan.",
           "install": "/plugin marketplace add huggingface/skills\n/plugin install hf-cli@huggingface-skills"
+        },
+        {
+          "name": "Gemini Skills",
+          "repo": "google-gemini/gemini-skills",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "Google's official skills for building with the Gemini API, so Claude uses current models and SDK calls.",
+          "description_tr": "Google'ın Gemini API ile geliştirme için resmi skill'leri. Claude'un güncel model ve SDK çağrılarını kullanmasını sağlar.",
+          "use_when": "You are writing an app that calls the Gemini API.",
+          "use_when_tr": "Gemini API kullanan bir uygulama yazıyorsan.",
+          "install": "/plugin marketplace add google-gemini/gemini-skills\n/plugin install gemini-skills@gemini-skills"
         },
         {
           "name": "NVIDIA Skills",
@@ -1391,6 +1570,30 @@
           "install": "claude plugin install stripe@claude-plugins-official",
           "note": "Develop with test keys first.",
           "note_tr": "Önce test anahtarlarıyla geliştir."
+        },
+        {
+          "name": "Salesforce Skills",
+          "repo": "forcedotcom/sf-skills",
+          "type": "skill",
+          "license": "Apache-2.0",
+          "description": "Salesforce's own skills for developing on its platform with coding agents.",
+          "description_tr": "Salesforce'un, kendi platformunda kodlama ajanlarıyla geliştirme yapmak için hazırladığı skill'ler.",
+          "use_when": "You build or maintain Salesforce projects.",
+          "use_when_tr": "Salesforce projeleri geliştiriyor ya da bakımını yapıyorsan.",
+          "install": "npx skills add forcedotcom/sf-skills"
+        },
+        {
+          "name": "Azure Skills",
+          "repo": "microsoft/azure-skills",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Microsoft's official Azure plugin. It gives Claude skills and tools for working with Azure services.",
+          "description_tr": "Microsoft'un resmi Azure eklentisi. Claude'a Azure servisleriyle çalışması için skill ve araçlar verir.",
+          "use_when": "Your app runs on Azure or you are moving it there.",
+          "use_when_tr": "Uygulaman Azure'da çalışıyorsa ya da oraya taşıyorsan.",
+          "install": "/plugin install azure@claude-plugins-official",
+          "note": "It collects telemetry, which can be turned off. Review commands that create paid resources.",
+          "note_tr": "Telemetri toplar, kapatılabilir. Ücretli kaynak açan komutları onaylamadan önce incele."
         },
         {
           "name": "LangChain Skills",
@@ -1521,6 +1724,19 @@
           "use_when": "You work on an existing codebase and want specs without heavy process.",
           "use_when_tr": "Var olan bir projede ağır süreç olmadan şartname istiyorsan.",
           "install": "npm install -g @fission-ai/openspec@latest"
+        },
+        {
+          "name": "CLI-Anything",
+          "repo": "HKUDS/CLI-Anything",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "Builds a command line interface for existing software so Claude can operate it with commands instead of clicking. A hub offers ready-made CLIs from the community.",
+          "description_tr": "Var olan yazılımlar için komut satırı arayüzü üretir, böylece Claude programı tıklamadan, komutlarla kullanabilir. Topluluğun hazırladığı CLI'lar ayrı bir merkezde toplanır.",
+          "use_when": "You want Claude to work with a desktop program or codebase that has no usable CLI.",
+          "use_when_tr": "Claude'un kullanışlı bir CLI'ı olmayan bir programla çalışmasını istiyorsan.",
+          "install": "/plugin marketplace add HKUDS/CLI-Anything\n/plugin install cli-anything",
+          "note": "On Windows it needs Git for Windows or WSL.",
+          "note_tr": "Windows'ta Git for Windows ya da WSL gerekir."
         },
         {
           "name": "Context7",
@@ -1733,6 +1949,17 @@
           "install": "npx skills add https://github.com/antonbabenko/terraform-skill"
         },
         {
+          "name": "AI Evals Skills",
+          "repo": "ai-evals-course/evals-skills",
+          "type": "skill",
+          "license": "Apache-2.0",
+          "description": "Skills for testing AI products, from auditing an existing evaluation setup to finding the errors that matter. By the team behind the AI Evals course.",
+          "description_tr": "Yapay zekâ ürünlerini test etmek için skill'ler: mevcut değerlendirme düzenini denetlemekten önemli hataları bulmaya kadar. AI Evals kursunun ekibinden.",
+          "use_when": "You are building an AI feature and need to know whether it really works.",
+          "use_when_tr": "Yapay zekâ özelliği geliştiriyor ve gerçekten çalışıp çalışmadığını bilmek istiyorsan.",
+          "install": "npx skills add https://github.com/ai-evals-course/evals-skills"
+        },
+        {
           "name": "Sentry Skills",
           "repo": "getsentry/skills",
           "type": "collection",
@@ -1742,6 +1969,30 @@
           "use_when": "You want to see how a real engineering team sets up its agents.",
           "use_when_tr": "Gerçek bir mühendislik ekibinin ajanlarını nasıl kurduğunu görmek istiyorsan.",
           "install": "npx skills add getsentry/skills"
+        },
+        {
+          "name": "Atlas",
+          "repo": "papapitufo/atlas",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Draws your codebase as nested boxes grouped by what the code does. Open a box to go deeper, view the real database tables and see what changed.",
+          "description_tr": "Kod tabanını, kodun ne yaptığına göre gruplanmış iç içe kutular olarak çizer. Kutuyu açıp derine inebilir, gerçek veritabanı tablolarını ve değişen yerleri görebilirsin.",
+          "use_when": "You are new to a repo or want to see what an agent changed.",
+          "use_when_tr": "Bir repoyu yeni tanıyorsan ya da ajanın neyi değiştirdiğini görmek istiyorsan.",
+          "install": "/plugin marketplace add papapitufo/atlas\n/plugin install atlas@atlas"
+        },
+        {
+          "name": "Super Board",
+          "repo": "EricTechPro/super-board",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Runs a GitHub Project board as a work queue: cards placed in Ready are built, tested and reviewed, then come back as pull requests.",
+          "description_tr": "GitHub Project panosunu iş kuyruğu gibi çalıştırır: Ready sütununa koyduğun kartlar yazılır, test edilir, incelenir ve pull request olarak döner.",
+          "use_when": "You keep tasks on a GitHub board and want Claude to work through them.",
+          "use_when_tr": "İşlerini GitHub panosunda tutuyor ve Claude'un bunları sırayla yapmasını istiyorsan.",
+          "install": "/plugin marketplace add EricTechPro/super-board\n/plugin install super-board@super-board",
+          "note": "It works autonomously and needs the gh CLI with access to your boards and repos. Try it on a test repo first.",
+          "note_tr": "Kendi başına çalışır ve panolarına ve repolarına erişimi olan gh CLI ister. Önce bir deneme reposunda dene."
         }
       ]
     },
@@ -1837,6 +2088,30 @@
           "install": "npx skills add zarazhangrui/codebase-to-course"
         },
         {
+          "name": "paper2code",
+          "repo": "PrathamLearnsToCode/paper2code",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Turns an arXiv paper into a code implementation whose parts are tied back to the sections of the paper.",
+          "description_tr": "Bir arXiv makalesini koda döker ve kodun parçalarını makaledeki ilgili bölümlere bağlar.",
+          "use_when": "You want to try a method from a paper and check each step against the text.",
+          "use_when_tr": "Makaledeki bir yöntemi denemek ve her adımı metinle karşılaştırmak istiyorsan.",
+          "install": "npx skills add PrathamLearnsToCode/paper2code/skills/paper2code"
+        },
+        {
+          "name": "MATLAB Agentic Toolkit",
+          "repo": "matlab/matlab-agentic-toolkit",
+          "type": "skill + MCP",
+          "license": "MathWorks (see repo)",
+          "description": "Official MathWorks toolkit that connects Claude to MATLAB and adds skills for its toolboxes and workflows.",
+          "description_tr": "MathWorks'ün resmi araç seti. Claude'u MATLAB'a bağlar, araç kutuları ve iş akışları için skill'ler ekler.",
+          "use_when": "You do engineering or scientific work in MATLAB.",
+          "use_when_tr": "Mühendislik ya da bilim işlerini MATLAB'da yapıyorsan.",
+          "install": "# Download and run the official installer:\n# https://github.com/matlab/agentic-toolkit-installer#download-the-installer",
+          "note": "Needs MATLAB, and the licence allows use only with MathWorks products. The installer replaces earlier versions of the toolkits.",
+          "note_tr": "MATLAB gerekir ve lisans yalnızca MathWorks ürünleriyle kullanıma izin verir. Kurulum programı eski sürümlerin yerine geçer."
+        },
+        {
           "name": "Claude Deep Research",
           "repo": "199-biotechnologies/claude-deep-research-skill",
           "type": "skill",
@@ -1908,6 +2183,19 @@
           "install": "/plugin marketplace add trailofbits/skills",
           "note": "Pick the plugins you want from the /plugin menu afterwards.",
           "note_tr": "Ardından istediğin eklentileri /plugin menüsünden seç."
+        },
+        {
+          "name": "Skill Scanner",
+          "repo": "cisco-ai-defense/skill-scanner",
+          "type": "CLI tool",
+          "license": "Apache-2.0",
+          "description": "Cisco's scanner checks a skill for prompt injection, data theft and harmful code before you install it.",
+          "description_tr": "Cisco'nun tarayıcısı, bir skill'i kurmadan önce prompt injection, veri sızdırma ve zararlı kod açısından kontrol eder.",
+          "use_when": "You are about to install a skill from someone you do not know.",
+          "use_when_tr": "Tanımadığın birinin skill'ini kurmak üzereysen.",
+          "install": "uv tool install cisco-ai-skill-scanner",
+          "note": "A clean result does not guarantee that a skill is safe.",
+          "note_tr": "Temiz sonuç, skill'in güvenli olduğunu garanti etmez."
         },
         {
           "name": "VibeSec",
@@ -2225,6 +2513,41 @@
           "install": "claude plugin marketplace add https://github.com/MiniMax-AI/skills\nclaude plugin install minimax-skills",
           "note": "In beta. Media generation uses the MiniMax API.",
           "note_tr": "Beta aşamasında. Medya üretimi MiniMax API'sini kullanır."
+        },
+        {
+          "name": "Awesome Claude Skills (BehiSecc)",
+          "repo": "BehiSecc/awesome-claude-skills",
+          "type": "collection",
+          "license": "See repo",
+          "description": "A long-running curated list of Claude skills, sorted by topic.",
+          "description_tr": "Konulara göre ayrılmış, uzun süredir güncellenen seçme Claude skill listesi.",
+          "use_when": "You want another place to browse for skills.",
+          "use_when_tr": "Skill aramak için başka bir kaynak daha istiyorsan.",
+          "install": "# Nothing to install, browse the list:\n# https://github.com/BehiSecc/awesome-claude-skills",
+          "note": "The page also carries sponsor adverts.",
+          "note_tr": "Sayfada sponsor reklamları da var."
+        },
+        {
+          "name": "Agent Skills Registry (Tech Leads Club)",
+          "repo": "tech-leads-club/agent-skills",
+          "type": "collection",
+          "license": "MIT, skills CC BY 4.0",
+          "description": "A managed library of skills that are checked automatically before they are published, with an installer for Claude Code and other agents.",
+          "description_tr": "Yayınlanmadan önce otomatik kontrol edilen skill'lerden oluşan bir kütüphane. Claude Code ve diğer ajanlar için kurulum aracı var.",
+          "use_when": "You prefer skills that went through a security check.",
+          "use_when_tr": "Güvenlik kontrolünden geçmiş skill'leri tercih ediyorsan.",
+          "install": "npx @tech-leads-club/agent-skills"
+        },
+        {
+          "name": "Awesome Claude Video Skills",
+          "repo": "zhuyansen/awesome-claude-video-skills",
+          "type": "collection",
+          "license": "See repo",
+          "description": "A list of skills and tools for making video with Claude, grouped by type, each with a security grade.",
+          "description_tr": "Claude ile video yapmak için skill ve araç listesi. Türe göre gruplu, her birinin güvenlik notu var.",
+          "use_when": "You are choosing between video skills.",
+          "use_when_tr": "Video skill'leri arasında seçim yapıyorsan.",
+          "install": "# Nothing to install, browse the list:\n# https://github.com/zhuyansen/awesome-claude-video-skills"
         }
       ]
     },
@@ -2568,6 +2891,19 @@
           "install": "git clone https://github.com/pyang5166/gbro-collage-broll.git ~/.claude/skills/gbro-collage-broll",
           "note": "Needs a paid Gemini API key, and the still-image step relies on Codex's built-in image tool. The docs are mainly in Chinese.",
           "note_tr": "Ücretli Gemini API anahtarı gerekir; durağan kare adımı Codex'in yerleşik görsel aracına dayanır. Dokümanlar ağırlıklı olarak Çince."
+        },
+        {
+          "name": "Ghost Editor",
+          "repo": "kurbaitaev/ghost-editor",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Turns a raw talking-head phone recording into a vertical reel. It picks the best takes, adds captions and motion graphics, and offers 21 styles.",
+          "description_tr": "Telefonla çekilmiş ham konuşma videosunu dikey reel'e çevirir. En iyi tekrarları seçer, altyazı ve hareketli grafik ekler, 21 stil sunar.",
+          "use_when": "You film yourself talking and want finished reels without an editor.",
+          "use_when_tr": "Kendini konuşurken çekiyor ve kurgucu olmadan hazır reel istiyorsan.",
+          "install": "git clone https://github.com/kurbaitaev/ghost-editor ~/.claude/skills/ghost-editor\n# Then ask Claude to follow docs/INSTALL.md in that folder",
+          "note": "Needs a Mac with Apple silicon.",
+          "note_tr": "Apple silicon işlemcili Mac gerekir."
         },
         {
           "name": "Manim Skill",

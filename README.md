@@ -4,9 +4,9 @@
 
 **English** · [Türkçe](README.tr.md)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-207-d97757) [![Stars](https://img.shields.io/github/stars/sedatonat/awesome-claude-skills?style=social)](https://github.com/sedatonat/awesome-claude-skills/stargazers)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-235-d97757) [![Stars](https://img.shields.io/github/stars/sedatonat/awesome-claude-skills?style=social)](https://github.com/sedatonat/awesome-claude-skills/stargazers)
 
-**207 Claude skills, plugins and tools in 16 categories, each with a link to its original repo, a plain explanation and the install command.**
+**235 Claude skills, plugins and tools in 16 categories, each with a link to its original repo, a plain explanation and the install command.**
 
 Good Claude skills are scattered across GitHub and social media, and copies are easy to mistake for the originals. This list always links to the **original source**, tells you what each skill does and when to use it, and points out licence limits, API keys and other surprises before you install.
 
@@ -16,21 +16,21 @@ Good Claude skills are scattered across GitHub and social media, and copies are 
 
 | Category | Skills |
 |---|---|
-| 🧊 **[3D](#3d)** | [Blender MCP](#blender-mcp) · [Blender Skills](#blender-skills) · [Three.js Skills](#three-js-skills) |
-| 💼 **[Business, Finance & Career](#business)** | [Career Ops](#career-ops) · [Financial Services (Anthropic)](#financial-services-anthropic) · [PM Skills](#pm-skills) · [Trading Skills](#trading-skills) · [Claude for Legal (Anthropic)](#claude-for-legal-anthropic) · [Product Manager Skills](#product-manager-skills) · [Founder Skill](#founder-skill) · [Resume Skills](#resume-skills) · [AI Legal Claude](#ai-legal-claude) · [Power BI Agentic Development](#power-bi-agentic-development) |
-| 🤖 **[Claude Productivity & Agents](#productivity)** | [Superpowers](#superpowers) · [ECC](#ecc) · [Agency Agents](#agency-agents) · [Graphify](#graphify) · [Caveman](#caveman) · [Claude Mem](#claude-mem) · [Agent Reach](#agent-reach) · [RTK](#rtk) · [Ruflo](#ruflo) · [I Have ADHD](#i-have-adhd) · [Context Mode](#context-mode) · [Knowledge Work Plugins](#knowledge-work-plugins) · [Google Workspace CLI](#google-workspace-cli) · [Claude HUD](#claude-hud) · [Planning with Files](#planning-with-files) · [Task Master](#task-master) · [n8n MCP](#n8n-mcp) · [Agent Skills for Context Engineering](#agent-skills-for-context-engineering) · [Prompt Master](#prompt-master) · [ICM Architect](#icm-architect) · [n8n Skills](#n8n-skills) |
-| 🎨 **[Design & UI](#design)** | [UI UX Pro Max](#ui-ux-pro-max) · [Awesome DESIGN.md](#awesome-design-md) · [Taste](#taste) · [Impeccable](#impeccable) · [Hallmark](#hallmark) · [Emil Kowalski Skills](#emil-kowalski-skills) · [Unslop](#unslop) · [Huashu Design](#huashu-design) · [Modern Web Guidance](#modern-web-guidance) · [Stitch Skills](#stitch-skills) · [Garden Skills](#garden-skills) · [Jakub Krehel Skills](#jakub-krehel-skills) · [Pixel FX](#pixel-fx) · [MengTo Skills](#mengto-skills) · [Apple Design](#apple-design) · [Transitions.dev](#transitions-dev) · [21st MCP (Magic MCP)](#21st-mcp-magic-mcp) · [Hairline](#hairline) · [Designer Skills](#designer-skills) · [Material 3 Skill](#material-3-skill) · [Banana Claude](#banana-claude) · [Icon Design](#icon-design) |
-| 📄 **[Documents & Content](#documents)** | [MarkItDown](#markitdown) · [Archify](#archify) · [PPT Master](#ppt-master) · [Humanizer](#humanizer) · [Diagram Design](#diagram-design) · [Obsidian Skills](#obsidian-skills) · [Craft Anything](#craft-anything) · [Astryx](#astryx) · [Frontend Slides](#frontend-slides) · [Anatomy](#anatomy) · [Guizang PPT](#guizang-ppt) · [Baoyu Skills](#baoyu-skills) · [Claude Obsidian](#claude-obsidian) · [Kami](#kami) · [Visual Explainer](#visual-explainer) · [HTML PPT Studio](#html-ppt-studio) · [Architecture Diagram Generator](#architecture-diagram-generator) · [Excalidraw Diagram](#excalidraw-diagram) · [Teardown](#teardown) · [SlopMonster](#slopmonster) |
+| 🧊 **[3D](#3d)** | [Blender MCP](#blender-mcp) · [Blender Skills](#blender-skills) · [Three.js Skills](#three-js-skills) · [Blender Anything](#blender-anything) · [Shader Skills](#shader-skills) |
+| 💼 **[Business, Finance & Career](#business)** | [Career Ops](#career-ops) · [Financial Services (Anthropic)](#financial-services-anthropic) · [PM Skills](#pm-skills) · [Trading Skills](#trading-skills) · [Claude for Legal (Anthropic)](#claude-for-legal-anthropic) · [Product Manager Skills](#product-manager-skills) · [Founder Skill](#founder-skill) · [Resume Skills](#resume-skills) · [AI Legal Claude](#ai-legal-claude) · [Paywall Expert](#paywall-expert) · [Power BI Agentic Development](#power-bi-agentic-development) |
+| 🤖 **[Claude Productivity & Agents](#productivity)** | [Superpowers](#superpowers) · [ECC](#ecc) · [Agency Agents](#agency-agents) · [Graphify](#graphify) · [Caveman](#caveman) · [Agent Reach](#agent-reach) · [Claude Mem](#claude-mem) · [RTK](#rtk) · [Ruflo](#ruflo) · [Headroom](#headroom) · [I Have ADHD](#i-have-adhd) · [Context Mode](#context-mode) · [Knowledge Work Plugins](#knowledge-work-plugins) · [Google Workspace CLI](#google-workspace-cli) · [Claude HUD](#claude-hud) · [Planning with Files](#planning-with-files) · [Task Master](#task-master) · [n8n MCP](#n8n-mcp) · [Agent Skills for Context Engineering](#agent-skills-for-context-engineering) · [Prompt Master](#prompt-master) · [ICM Architect](#icm-architect) · [Autoresearch](#autoresearch) · [n8n Skills](#n8n-skills) · [Clipy Screen Recorder](#clipy-screen-recorder) |
+| 🎨 **[Design & UI](#design)** | [UI UX Pro Max](#ui-ux-pro-max) · [Awesome DESIGN.md](#awesome-design-md) · [Taste](#taste) · [Impeccable](#impeccable) · [Hallmark](#hallmark) · [Emil Kowalski Skills](#emil-kowalski-skills) · [Unslop](#unslop) · [Huashu Design](#huashu-design) · [Modern Web Guidance](#modern-web-guidance) · [Stitch Skills](#stitch-skills) · [Garden Skills](#garden-skills) · [Jakub Krehel Skills](#jakub-krehel-skills) · [Pixel FX](#pixel-fx) · [MengTo Skills](#mengto-skills) · [Apple Design](#apple-design) · [Transitions.dev](#transitions-dev) · [21st MCP (Magic MCP)](#21st-mcp-magic-mcp) · [Hairline](#hairline) · [Designer Skills](#designer-skills) · [Line-Art Animation](#line-art-animation) · [Material 3 Skill](#material-3-skill) · [Banana Claude](#banana-claude) · [Icon Design](#icon-design) |
+| 📄 **[Documents & Content](#documents)** | [MarkItDown](#markitdown) · [Archify](#archify) · [PPT Master](#ppt-master) · [Humanizer](#humanizer) · [Diagram Design](#diagram-design) · [Obsidian Skills](#obsidian-skills) · [Craft Anything](#craft-anything) · [Astryx](#astryx) · [Frontend Slides](#frontend-slides) · [Anatomy](#anatomy) · [Guizang PPT](#guizang-ppt) · [Baoyu Skills](#baoyu-skills) · [Claude Obsidian](#claude-obsidian) · [Kami](#kami) · [Visual Explainer](#visual-explainer) · [HTML PPT Studio](#html-ppt-studio) · [Architecture Diagram Generator](#architecture-diagram-generator) · [Excalidraw Diagram](#excalidraw-diagram) · [Teardown](#teardown) · [Pretty Mermaid](#pretty-mermaid) · [SlopMonster](#slopmonster) · [Video to Markdown](#video-to-markdown) |
 | 🌐 **[Domains & Branding](#domains)** | [Domain Name Brainstormer](#domain-name-brainstormer) · [Logo Design](#logo-design) · [ChatDomain Researcher](#chatdomain-researcher) |
-| 📣 **[Marketing & Social Media](#marketing)** | [Marketing Skills](#marketing-skills) · [Instagram Agent](#instagram-agent) · [Claude Ads](#claude-ads) · [YouTube Agent](#youtube-agent) · [Social Media Skills](#social-media-skills) · [LinkedIn Agent](#linkedin-agent) · [Claude YouTube](#claude-youtube) |
-| 📱 **[Mobile Apps & Games](#mobile)** | [Claude Code Game Studios](#claude-code-game-studios) · [Gamedev Agent Skills](#gamedev-agent-skills) · [App Store Compliance](#app-store-compliance) · [Godogen](#godogen) · [SwiftUI Pro (Paul Hudson)](#swiftui-pro-paul-hudson) · [Expo Skills](#expo-skills) · [SwiftUI Expert (Antoine van der Lee)](#swiftui-expert-antoine-van-der-lee) · [Pixelcore](#pixelcore) · [ASO Skills](#aso-skills) · [React Native Skills (Callstack)](#react-native-skills-callstack) |
-| ☁️ **[Platforms & Cloud](#platforms)** | [Vercel Agent Skills](#vercel-agent-skills) · [Google Skills](#google-skills) · [Hugging Face Skills](#hugging-face-skills) · [NVIDIA Skills](#nvidia-skills) · [AWS Agent Toolkit](#aws-agent-toolkit) · [Cloudflare Skills](#cloudflare-skills) · [Browserbase Skills](#browserbase-skills) · [Microsoft Skills](#microsoft-skills) · [Supabase Agent Skills](#supabase-agent-skills) · [Apify Agent Skills](#apify-agent-skills) · [Stripe AI](#stripe-ai) · [LangChain Skills](#langchain-skills) |
-| 💻 **[Programming & Code](#programming)** | [Rea](#rea) · [Matt Pocock Skills](#matt-pocock-skills) · [Karpathy Guidelines](#karpathy-guidelines) · [Ponytail](#ponytail) · [Spec Kit](#spec-kit) · [gstack](#gstack) · [Addy Osmani Agent Skills](#addy-osmani-agent-skills) · [Understand Anything](#understand-anything) · [OpenSpec](#openspec) · [Context7](#context7) · [Chrome DevTools MCP](#chrome-devtools-mcp) · [Open Code Review](#open-code-review) · [Agent Browser](#agent-browser) · [Rattle](#rattle) · [Compound Engineering](#compound-engineering) · [Rust Anything](#rust-anything) · [Playwright CLI](#playwright-cli) · [Fullstack Dev Skills](#fullstack-dev-skills) · [shadcn Improve](#shadcn-improve) · [Waza](#waza) · [Dev Browser](#dev-browser) · [.NET Skills](#net-skills) · [Anthony Fu Skills](#anthony-fu-skills) · [tstack](#tstack) · [Golang Skills](#golang-skills) · [Playwright Skill](#playwright-skill) · [Terraform Skill](#terraform-skill) · [Sentry Skills](#sentry-skills) |
-| 🔬 **[Research & Science](#research)** | [Last 30 Days](#last-30-days) · [Academic Research Skills](#academic-research-skills) · [Scientific Agent Skills](#scientific-agent-skills) · [Socratic Tutor (Jane Street)](#socratic-tutor-jane-street) · [NotebookLM Py](#notebooklm-py) · [AI Research Skills](#ai-research-skills) · [Codebase to Course](#codebase-to-course) · [Claude Deep Research](#claude-deep-research) |
-| 🔐 **[Security](#security)** | [Security Audit (Cloudflare)](#security-audit-cloudflare) · [Cybersecurity Skills](#cybersecurity-skills) · [SkillSpector](#skillspector) · [Trail of Bits Skills](#trail-of-bits-skills) · [VibeSec](#vibesec) |
+| 📣 **[Marketing & Social Media](#marketing)** | [Marketing Skills](#marketing-skills) · [Instagram Agent](#instagram-agent) · [Claude Ads](#claude-ads) · [YouTube Agent](#youtube-agent) · [LinkedIn Skills](#linkedin-skills) · [Social Media Skills](#social-media-skills) · [LinkedIn Agent](#linkedin-agent) · [Claude YouTube](#claude-youtube) |
+| 📱 **[Mobile Apps & Games](#mobile)** | [Claude Code Game Studios](#claude-code-game-studios) · [Gamedev Agent Skills](#gamedev-agent-skills) · [App Store Compliance](#app-store-compliance) · [Godogen](#godogen) · [SwiftUI Pro (Paul Hudson)](#swiftui-pro-paul-hudson) · [Expo Skills](#expo-skills) · [SwiftUI Expert (Antoine van der Lee)](#swiftui-expert-antoine-van-der-lee) · [Pixelcore](#pixelcore) · [ASO Skills](#aso-skills) · [React Native Skills (Callstack)](#react-native-skills-callstack) · [Swift Concurrency](#swift-concurrency) · [Unity Skills](#unity-skills) · [Chris Banes Skills](#chris-banes-skills) · [Kotlin Agent Skills](#kotlin-agent-skills) |
+| ☁️ **[Platforms & Cloud](#platforms)** | [Vercel Agent Skills](#vercel-agent-skills) · [Google Skills](#google-skills) · [Hugging Face Skills](#hugging-face-skills) · [Gemini Skills](#gemini-skills) · [NVIDIA Skills](#nvidia-skills) · [AWS Agent Toolkit](#aws-agent-toolkit) · [Cloudflare Skills](#cloudflare-skills) · [Browserbase Skills](#browserbase-skills) · [Microsoft Skills](#microsoft-skills) · [Supabase Agent Skills](#supabase-agent-skills) · [Apify Agent Skills](#apify-agent-skills) · [Stripe AI](#stripe-ai) · [Salesforce Skills](#salesforce-skills) · [Azure Skills](#azure-skills) · [LangChain Skills](#langchain-skills) |
+| 💻 **[Programming & Code](#programming)** | [Rea](#rea) · [Matt Pocock Skills](#matt-pocock-skills) · [Karpathy Guidelines](#karpathy-guidelines) · [Ponytail](#ponytail) · [Spec Kit](#spec-kit) · [gstack](#gstack) · [Addy Osmani Agent Skills](#addy-osmani-agent-skills) · [Understand Anything](#understand-anything) · [OpenSpec](#openspec) · [CLI-Anything](#cli-anything) · [Context7](#context7) · [Chrome DevTools MCP](#chrome-devtools-mcp) · [Open Code Review](#open-code-review) · [Agent Browser](#agent-browser) · [Rattle](#rattle) · [Compound Engineering](#compound-engineering) · [Rust Anything](#rust-anything) · [Playwright CLI](#playwright-cli) · [Fullstack Dev Skills](#fullstack-dev-skills) · [shadcn Improve](#shadcn-improve) · [Waza](#waza) · [Dev Browser](#dev-browser) · [.NET Skills](#net-skills) · [Anthony Fu Skills](#anthony-fu-skills) · [tstack](#tstack) · [Golang Skills](#golang-skills) · [Playwright Skill](#playwright-skill) · [Terraform Skill](#terraform-skill) · [AI Evals Skills](#ai-evals-skills) · [Sentry Skills](#sentry-skills) · [Atlas](#atlas) · [Super Board](#super-board) |
+| 🔬 **[Research & Science](#research)** | [Last 30 Days](#last-30-days) · [Academic Research Skills](#academic-research-skills) · [Scientific Agent Skills](#scientific-agent-skills) · [Socratic Tutor (Jane Street)](#socratic-tutor-jane-street) · [NotebookLM Py](#notebooklm-py) · [AI Research Skills](#ai-research-skills) · [Codebase to Course](#codebase-to-course) · [paper2code](#paper2code) · [MATLAB Agentic Toolkit](#matlab-agentic-toolkit) · [Claude Deep Research](#claude-deep-research) |
+| 🔐 **[Security](#security)** | [Security Audit (Cloudflare)](#security-audit-cloudflare) · [Cybersecurity Skills](#cybersecurity-skills) · [SkillSpector](#skillspector) · [Trail of Bits Skills](#trail-of-bits-skills) · [Skill Scanner](#skill-scanner) · [VibeSec](#vibesec) |
 | 🔎 **[SEO](#seo)** | [Claude SEO](#claude-seo) · [OpenSEO](#openseo) · [GEO SEO Claude](#geo-seo-claude) · [Web Quality Skills](#web-quality-skills) · [Claude Blog](#claude-blog) · [SEO Audit](#seo-audit) · [Technical SEO](#technical-seo) · [SEO AEO GEO Ultimate](#seo-aeo-geo-ultimate) · [Search Console](#search-console) |
-| 📚 **[Skill Collections](#collections)** | [Anthropic Skills](#anthropic-skills) · [Awesome Claude Skills (Composio)](#awesome-claude-skills-composio) · [Awesome Claude Code](#awesome-claude-code) · [Agentic Awesome Skills](#agentic-awesome-skills) · [Claude Plugins Official](#claude-plugins-official) · [Find Skills (Vercel)](#find-skills-vercel) · [wshobson Agents](#wshobson-agents) · [Book to Skill](#book-to-skill) · [VoltAgent Agent Skills](#voltagent-agent-skills) · [Claude Code Templates](#claude-code-templates) · [Alireza Claude Skills](#alireza-claude-skills) · [Awesome Claude Code Subagents](#awesome-claude-code-subagents) · [Awesome Claude Skills (Travis)](#awesome-claude-skills-travis) · [Skill Seekers](#skill-seekers) · [MiniMax Skills](#minimax-skills) |
-| 🎬 **[Video, Audio & Animation](#video)** | [HyperFrames](#hyperframes) · [OpenMontage](#openmontage) · [Open Generative AI](#open-generative-ai) · [Lemo Opuscar](#lemo-opuscar) · [Video Use](#video-use) · [Video Shotcraft](#video-shotcraft) · [Brag](#brag) · [Claude Video (Watch)](#claude-video-watch) · [Rea Video](#rea-video) · [OpenMotion](#openmotion) · [Wan 2.2](#wan-2-2) · [GSAP Skills](#gsap-skills) · [FFmpeg Skill](#ffmpeg-skill) · [Stickman Video Director](#stickman-video-director) · [Cinetic](#cinetic) · [Remotion Skills](#remotion-skills) · [Earshot](#earshot) · [Claude Animated Shorts](#claude-animated-shorts) · [Explainer Video](#explainer-video) · [OneTake](#onetake) · [Motion Design Skill](#motion-design-skill) · [Reanimate](#reanimate) · [Anything2Explainer](#anything2explainer) · [Bang Motion](#bang-motion) · [Claude Animation Base](#claude-animation-base) · [Motion Skills](#motion-skills) · [Collage B-Roll](#collage-b-roll) · [Manim Skill](#manim-skill) · [Sfxwright](#sfxwright) |
+| 📚 **[Skill Collections](#collections)** | [Anthropic Skills](#anthropic-skills) · [Awesome Claude Skills (Composio)](#awesome-claude-skills-composio) · [Awesome Claude Code](#awesome-claude-code) · [Agentic Awesome Skills](#agentic-awesome-skills) · [Claude Plugins Official](#claude-plugins-official) · [Find Skills (Vercel)](#find-skills-vercel) · [wshobson Agents](#wshobson-agents) · [Book to Skill](#book-to-skill) · [VoltAgent Agent Skills](#voltagent-agent-skills) · [Claude Code Templates](#claude-code-templates) · [Alireza Claude Skills](#alireza-claude-skills) · [Awesome Claude Code Subagents](#awesome-claude-code-subagents) · [Awesome Claude Skills (Travis)](#awesome-claude-skills-travis) · [Skill Seekers](#skill-seekers) · [MiniMax Skills](#minimax-skills) · [Awesome Claude Skills (BehiSecc)](#awesome-claude-skills-behisecc) · [Agent Skills Registry (Tech Leads Club)](#agent-skills-registry-tech-leads-club) · [Awesome Claude Video Skills](#awesome-claude-video-skills) |
+| 🎬 **[Video, Audio & Animation](#video)** | [HyperFrames](#hyperframes) · [OpenMontage](#openmontage) · [Open Generative AI](#open-generative-ai) · [Lemo Opuscar](#lemo-opuscar) · [Video Use](#video-use) · [Video Shotcraft](#video-shotcraft) · [Brag](#brag) · [Claude Video (Watch)](#claude-video-watch) · [Rea Video](#rea-video) · [OpenMotion](#openmotion) · [Wan 2.2](#wan-2-2) · [GSAP Skills](#gsap-skills) · [FFmpeg Skill](#ffmpeg-skill) · [Stickman Video Director](#stickman-video-director) · [Cinetic](#cinetic) · [Remotion Skills](#remotion-skills) · [Earshot](#earshot) · [Claude Animated Shorts](#claude-animated-shorts) · [Explainer Video](#explainer-video) · [OneTake](#onetake) · [Motion Design Skill](#motion-design-skill) · [Reanimate](#reanimate) · [Anything2Explainer](#anything2explainer) · [Bang Motion](#bang-motion) · [Claude Animation Base](#claude-animation-base) · [Motion Skills](#motion-skills) · [Collage B-Roll](#collage-b-roll) · [Ghost Editor](#ghost-editor) · [Manim Skill](#manim-skill) · [Sfxwright](#sfxwright) |
 | 🖥️ **[Website & Cloning](#websites)** | [AI Website Cloner](#ai-website-cloner) · [Replica](#replica) · [Scroll World](#scroll-world) · [Scroll Craft](#scroll-craft) · [Pagination Independence](#pagination-independence) |
 
 ## Most starred
@@ -57,8 +57,8 @@ New here? Start with these. The order is a snapshot, the badges are live.
 | 16 | [Impeccable](#impeccable) | ![Stars](https://img.shields.io/github/stars/pbakaus/impeccable?style=flat&label=%E2%98%85&color=d97757) | A design vocabulary of 24 commands such as `polish`, `bolder`, `critique` and `audit`, plus a detector with 62 fixed rules that finds typical AI design tells without calling a model. |
 | 17 | [Caveman](#caveman) | ![Stars](https://img.shields.io/github/stars/JuliusBrussee/caveman?style=flat&label=%E2%98%85&color=d97757) | Claude answers in short caveman sentences and reads less tool output, which cuts token use while keeping the technical content. |
 | 18 | [Addy Osmani Agent Skills](#addy-osmani-agent-skills) | ![Stars](https://img.shields.io/github/stars/addyosmani/agent-skills?style=flat&label=%E2%98%85&color=d97757) | Engineering workflows with quality gates, driven by commands such as /spec, /plan, /build, /test, /review and /ship. |
-| 19 | [Claude Mem](#claude-mem) | ![Stars](https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat&label=%E2%98%85&color=d97757) | Records what happens in your sessions, compresses it and brings the relevant parts back in the next one. |
-| 20 | [Agent Reach](#agent-reach) | ![Stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat&label=%E2%98%85&color=d97757) | Lets your agent read places it normally cannot: YouTube and Bilibili subtitles, Reddit, X, LinkedIn, Xiaohongshu, V2EX and GitHub, all through one command line. |
+| 19 | [Agent Reach](#agent-reach) | ![Stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat&label=%E2%98%85&color=d97757) | Lets your agent read places it normally cannot: YouTube and Bilibili subtitles, Reddit, X, LinkedIn, Xiaohongshu, V2EX and GitHub, all through one command line. |
+| 20 | [Claude Mem](#claude-mem) | ![Stars](https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat&label=%E2%98%85&color=d97757) | Records what happens in your sessions, compresses it and brings the relevant parts back in the next one. |
 
 ## How to install a skill
 
@@ -128,6 +128,42 @@ Current three.js and React Three Fiber knowledge, so Claude writes code for the 
 
 ```bash
 npx skills add cloudai-x/threejs-skills
+```
+
+<a id="blender-anything"></a>
+
+### [Blender Anything](https://github.com/TiElixir/blender-anything)
+
+![Stars](https://img.shields.io/github/stars/TiElixir/blender-anything?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+Film a room or place on your phone and Claude rebuilds it in Blender at real size. It tells you what it measured and what it guessed.
+
+- **Use it when:** You want a 3D model of a real place without modelling it by hand.
+- **Good to know:** Scripts run on your computer, but the frames Claude looks at are sent to the model.
+- **Source:** [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)
+
+**Install**
+
+```bash
+/plugin marketplace add TiElixir/blender-anything
+/plugin install blender-anything@blender-anything
+```
+
+<a id="shader-skills"></a>
+
+### [Shader Skills](https://github.com/gokayfem/shader-skills)
+
+![Stars](https://img.shields.io/github/stars/gokayfem/shader-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** MIT
+
+Helps Claude write, fix and speed up GLSL shaders for Shadertoy and WebGL2, with 43 interactive examples to start from.
+
+- **Use it when:** You want procedural landscapes, materials or effects drawn entirely in code.
+- **Source:** [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills)
+
+**Install**
+
+```bash
+npx skills add gokayfem/shader-skills
 ```
 
 [↑ Back to top](#top)
@@ -304,6 +340,24 @@ npx skills add Paramchoudhary/ResumeSkills
 curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/ai-legal-claude/main/install.sh | bash
 ```
 
+<a id="paywall-expert"></a>
+
+### [Paywall Expert](https://github.com/adaptyteam/paywall-expert)
+
+![Stars](https://img.shields.io/github/stars/adaptyteam/paywall-expert?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+Reads the results of a price or paywall test in a subscription app and advises whether to ship, wait or roll back, with the revenue behind the advice.
+
+- **Use it when:** You run a subscription app and are testing prices.
+- **Source:** [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert)
+
+**Install**
+
+```bash
+/plugin marketplace add adaptyteam/paywall-expert
+/plugin install paywall-expert@paywall-expert
+```
+
 <a id="power-bi-agentic-development"></a>
 
 ### [Power BI Agentic Development](https://github.com/data-goblin/power-bi-agentic-development)
@@ -422,25 +476,6 @@ Claude answers in short caveman sentences and reads less tool output, which cuts
 npx skills add JuliusBrussee/caveman -g
 ```
 
-<a id="claude-mem"></a>
-
-### [Claude Mem](https://github.com/thedotmack/claude-mem)
-
-![Stars](https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** Apache-2.0
-
-Records what happens in your sessions, compresses it and brings the relevant parts back in the next one.
-
-- **Use it when:** You explain the same project to Claude every morning.
-- **Good to know:** It stores session content, so keep secrets out of your prompts.
-- **Source:** [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
-
-**Install**
-
-```bash
-/plugin marketplace add thedotmack/claude-mem
-/plugin install claude-mem
-```
-
 <a id="agent-reach"></a>
 
 ### [Agent Reach](https://github.com/Panniantong/Agent-Reach)
@@ -458,6 +493,25 @@ Lets your agent read places it normally cannot: YouTube and Bilibili subtitles, 
 ```bash
 # Paste this to your agent:
 Install Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md
+```
+
+<a id="claude-mem"></a>
+
+### [Claude Mem](https://github.com/thedotmack/claude-mem)
+
+![Stars](https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** Apache-2.0
+
+Records what happens in your sessions, compresses it and brings the relevant parts back in the next one.
+
+- **Use it when:** You explain the same project to Claude every morning.
+- **Good to know:** It stores session content, so keep secrets out of your prompts.
+- **Source:** [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
+
+**Install**
+
+```bash
+/plugin marketplace add thedotmack/claude-mem
+/plugin install claude-mem
 ```
 
 <a id="rtk"></a>
@@ -496,6 +550,25 @@ An agent harness for Claude Code and Codex, formerly claude-flow. It coordinates
 ```bash
 /plugin marketplace add ruvnet/ruflo
 /plugin install ruflo-core@ruflo
+```
+
+<a id="headroom"></a>
+
+### [Headroom](https://github.com/headroomlabs-ai/headroom)
+
+![Stars](https://img.shields.io/github/stars/headroomlabs-ai/headroom?style=flat&label=%E2%98%85&color=d97757) **Type:** CLI tool + MCP · **Licence:** Apache-2.0
+
+Compresses tool output, logs and files before they reach the model, so long sessions use fewer tokens. Originals stay in a local cache and can be fetched back.
+
+- **Use it when:** Your Claude Code sessions fill up with long logs and command output.
+- **Good to know:** Your Claude traffic passes through a local proxy it starts. Telemetry can be turned off with HEADROOM_TELEMETRY=off.
+- **Source:** [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)
+
+**Install**
+
+```bash
+uv tool install --python 3.13 "headroom-ai[all]"
+headroom wrap claude
 ```
 
 <a id="i-have-adhd"></a>
@@ -694,6 +767,24 @@ Designs a process as numbered folders and plain Markdown files, so one agent can
 npx skills add RinDig/icm-architect
 ```
 
+<a id="autoresearch"></a>
+
+### [Autoresearch](https://github.com/uditgoenka/autoresearch)
+
+![Stars](https://img.shields.io/github/stars/uditgoenka/autoresearch?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** MIT
+
+Give it a goal and a number to improve, and Claude keeps trying changes, measuring each one and keeping what helps. Based on Karpathy's autoresearch idea.
+
+- **Use it when:** You have something measurable to improve, such as speed, test coverage or file size.
+- **Good to know:** Long loops can use a lot of tokens, so set a limit on the number of rounds.
+- **Source:** [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch)
+
+**Install**
+
+```bash
+npx skills add uditgoenka/autoresearch
+```
+
 <a id="n8n-skills"></a>
 
 ### [n8n Skills](https://github.com/czlonkowski/n8n-skills)
@@ -710,6 +801,25 @@ Teaches Claude how n8n nodes, expressions and workflow patterns work so automati
 
 ```bash
 /plugin install czlonkowski/n8n-skills
+```
+
+<a id="clipy-screen-recorder"></a>
+
+### [Clipy Screen Recorder](https://github.com/clipy-recorder/claude-code-screen-recorder)
+
+![Stars](https://img.shields.io/github/stars/clipy-recorder/claude-code-screen-recorder?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** Apache-2.0
+
+Record your screen and voice, then let Claude watch the recording. Handy for showing a bug instead of describing it. Works on macOS and Windows.
+
+- **Use it when:** A problem is easier to show than to write down.
+- **Good to know:** Choose Clipy Local if recordings must stay on your computer.
+- **Source:** [clipy-recorder/claude-code-screen-recorder](https://github.com/clipy-recorder/claude-code-screen-recorder)
+
+**Install**
+
+```bash
+/plugin marketplace add clipy-recorder/claude-code-screen-recorder
+/plugin install clipy-record@claude-code-screen-recorder
 ```
 
 [↑ Back to top](#top)
@@ -1057,6 +1167,27 @@ Plugins that follow a designer's real process: research, UX strategy, design sys
 ```bash
 /plugin marketplace add Owl-Listener/designer-skills
 /plugin install ux-strategy@designer-skills
+```
+
+<a id="line-art-animation"></a>
+
+### [Line-Art Animation](https://github.com/JDhruv14/line-art-animation)
+
+![Stars](https://img.shields.io/github/stars/JDhruv14/line-art-animation?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+Creates animated ink-style drawings in SVG: figures that walk and react, and whole scenes with a day and night cycle.
+
+- **Use it when:** You want a hand-drawn animated illustration on a website.
+- **Good to know:** Needs Node 22.18 or newer.
+- **Source:** [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation)
+
+**Install**
+
+```bash
+git clone https://github.com/JDhruv14/line-art-animation.git
+cd line-art-animation
+claude plugin marketplace add "$PWD"
+claude plugin install line-art-animation@line-art-animation-kit
 ```
 
 <a id="material-3-skill"></a>
@@ -1462,6 +1593,23 @@ Turns any machine into an offline 3D page that you can run, open and take apart.
 npx skills add elvarofficial/teardown -g -a claude-code
 ```
 
+<a id="pretty-mermaid"></a>
+
+### [Pretty Mermaid](https://github.com/imxv/Pretty-mermaid-skills)
+
+![Stars](https://img.shields.io/github/stars/imxv/Pretty-mermaid-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** MIT
+
+Turns Mermaid diagram code into clean SVG, PNG or ASCII output, with 15 themes to choose from.
+
+- **Use it when:** You need good-looking diagrams for a document or README.
+- **Source:** [imxv/Pretty-mermaid-skills](https://github.com/imxv/Pretty-mermaid-skills)
+
+**Install**
+
+```bash
+npx skills add imxv/pretty-mermaid-skills@pretty-mermaid -g -y
+```
+
 <a id="slopmonster"></a>
 
 ### [SlopMonster](https://github.com/ItsssssJack/SlopMonster)
@@ -1479,6 +1627,23 @@ Checks copy for signs of AI writing, cleans it with a different model, then chec
 ```bash
 git clone https://github.com/ItsssssJack/SlopMonster
 cd SlopMonster && python3 tools/deslop.py README.md
+```
+
+<a id="video-to-markdown"></a>
+
+### [Video to Markdown](https://github.com/clipy-recorder/video-to-markdown)
+
+![Stars](https://img.shields.io/github/stars/clipy-recorder/video-to-markdown?style=flat&label=%E2%98%85&color=d97757) **Type:** CLI tool + skill · **Licence:** Apache-2.0
+
+Converts a YouTube, Loom or local video into a Markdown file with transcript, key moments and screenshots that Claude can read.
+
+- **Use it when:** You want Claude to work from the content of a video.
+- **Source:** [clipy-recorder/video-to-markdown](https://github.com/clipy-recorder/video-to-markdown)
+
+**Install**
+
+```bash
+npx @clipy/cli@latest context import "<video-url>"
 ```
 
 [↑ Back to top](#top)
@@ -1621,6 +1786,25 @@ Audits and plans paid campaigns on 12 platforms, including Google, Meta, YouTube
 ```bash
 /plugin marketplace add Jakeschincariol/youtube-agent-skill
 /plugin install youtube-agent
+```
+
+<a id="linkedin-skills"></a>
+
+### [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills)
+
+![Stars](https://img.shields.io/github/stars/sergebulaev/linkedin-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+A set of LinkedIn skills for writing posts, comments and replies. By default it drafts text that you copy and post yourself.
+
+- **Use it when:** You post on LinkedIn often and want help with the writing.
+- **Good to know:** Posting directly from Claude Code is optional and needs a Publora account.
+- **Source:** [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+
+**Install**
+
+```bash
+/plugin marketplace add sergebulaev/linkedin-skills
+/plugin install linkedin-skills@linkedin-skills
 ```
 
 <a id="social-media-skills"></a>
@@ -1859,6 +2043,76 @@ React Native performance and best practice skills from Callstack.
 npx skills add callstackincubator/agent-skills --skill react-native-best-practices
 ```
 
+<a id="swift-concurrency"></a>
+
+### [Swift Concurrency](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill)
+
+![Stars](https://img.shields.io/github/stars/AvdLee/Swift-Concurrency-Agent-Skill?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+Guidance on Swift's async code: actors, tasks, Sendable errors and moving to Swift 6. By Antoine van der Lee of SwiftLee.
+
+- **Use it when:** You get concurrency warnings in Xcode or are migrating to Swift 6.
+- **Source:** [AvdLee/Swift-Concurrency-Agent-Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill)
+
+**Install**
+
+```bash
+/plugin marketplace add AvdLee/Swift-Concurrency-Agent-Skill
+/plugin install swift-concurrency@swift-concurrency-agent-skill
+```
+
+<a id="unity-skills"></a>
+
+### [Unity Skills](https://github.com/Unity-Technologies/skills)
+
+![Stars](https://img.shields.io/github/stars/Unity-Technologies/skills?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** Unity Companion License
+
+Unity's official collection of skills for coding agents working on Unity projects.
+
+- **Use it when:** You make games or apps with Unity.
+- **Good to know:** The licence covers Unity-dependent projects only.
+- **Source:** [Unity-Technologies/skills](https://github.com/Unity-Technologies/skills)
+
+**Install**
+
+```bash
+npx skills add Unity-Technologies/skills
+```
+
+<a id="chris-banes-skills"></a>
+
+### [Chris Banes Skills](https://github.com/chrisbanes/skills)
+
+![Stars](https://img.shields.io/github/stars/chrisbanes/skills?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** Apache-2.0
+
+Skills for Kotlin, Jetpack Compose and Android from Chris Banes, a well-known Android developer.
+
+- **Use it when:** You build Android apps with Compose.
+- **Source:** [chrisbanes/skills](https://github.com/chrisbanes/skills)
+
+**Install**
+
+```bash
+npx skills add chrisbanes/skills --skill '*'
+```
+
+<a id="kotlin-agent-skills"></a>
+
+### [Kotlin Agent Skills](https://github.com/Kotlin/kotlin-agent-skills)
+
+![Stars](https://img.shields.io/github/stars/Kotlin/kotlin-agent-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** Apache-2.0
+
+Official skills from the Kotlin team for common Kotlin development tasks.
+
+- **Use it when:** You write Kotlin and want advice from the language's own team.
+- **Source:** [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills)
+
+**Install**
+
+```bash
+npx skills add Kotlin/kotlin-agent-skills
+```
+
 [↑ Back to top](#top)
 
 <a id="platforms"></a>
@@ -1917,6 +2171,24 @@ Use the Hugging Face Hub from Claude: models, datasets, training, evaluation and
 ```bash
 /plugin marketplace add huggingface/skills
 /plugin install hf-cli@huggingface-skills
+```
+
+<a id="gemini-skills"></a>
+
+### [Gemini Skills](https://github.com/google-gemini/gemini-skills)
+
+![Stars](https://img.shields.io/github/stars/google-gemini/gemini-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** Apache-2.0
+
+Google's official skills for building with the Gemini API, so Claude uses current models and SDK calls.
+
+- **Use it when:** You are writing an app that calls the Gemini API.
+- **Source:** [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+
+**Install**
+
+```bash
+/plugin marketplace add google-gemini/gemini-skills
+/plugin install gemini-skills@gemini-skills
 ```
 
 <a id="nvidia-skills"></a>
@@ -2061,6 +2333,41 @@ Stripe's own skills and tools for adding payments and billing correctly.
 
 ```bash
 claude plugin install stripe@claude-plugins-official
+```
+
+<a id="salesforce-skills"></a>
+
+### [Salesforce Skills](https://github.com/forcedotcom/sf-skills)
+
+![Stars](https://img.shields.io/github/stars/forcedotcom/sf-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** Apache-2.0
+
+Salesforce's own skills for developing on its platform with coding agents.
+
+- **Use it when:** You build or maintain Salesforce projects.
+- **Source:** [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
+
+**Install**
+
+```bash
+npx skills add forcedotcom/sf-skills
+```
+
+<a id="azure-skills"></a>
+
+### [Azure Skills](https://github.com/microsoft/azure-skills)
+
+![Stars](https://img.shields.io/github/stars/microsoft/azure-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+Microsoft's official Azure plugin. It gives Claude skills and tools for working with Azure services.
+
+- **Use it when:** Your app runs on Azure or you are moving it there.
+- **Good to know:** It collects telemetry, which can be turned off. Review commands that create paid resources.
+- **Source:** [microsoft/azure-skills](https://github.com/microsoft/azure-skills)
+
+**Install**
+
+```bash
+/plugin install azure@claude-plugins-official
 ```
 
 <a id="langchain-skills"></a>
@@ -2248,6 +2555,25 @@ A light spec layer for coding agents. Each change gets a short proposal, spec an
 
 ```bash
 npm install -g @fission-ai/openspec@latest
+```
+
+<a id="cli-anything"></a>
+
+### [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+
+![Stars](https://img.shields.io/github/stars/HKUDS/CLI-Anything?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** Apache-2.0
+
+Builds a command line interface for existing software so Claude can operate it with commands instead of clicking. A hub offers ready-made CLIs from the community.
+
+- **Use it when:** You want Claude to work with a desktop program or codebase that has no usable CLI.
+- **Good to know:** On Windows it needs Git for Windows or WSL.
+- **Source:** [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+
+**Install**
+
+```bash
+/plugin marketplace add HKUDS/CLI-Anything
+/plugin install cli-anything
 ```
 
 <a id="context7"></a>
@@ -2573,6 +2899,23 @@ Terraform and OpenTofu guidance on modules, testing, CI/CD and production patter
 npx skills add https://github.com/antonbabenko/terraform-skill
 ```
 
+<a id="ai-evals-skills"></a>
+
+### [AI Evals Skills](https://github.com/ai-evals-course/evals-skills)
+
+![Stars](https://img.shields.io/github/stars/ai-evals-course/evals-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** Apache-2.0
+
+Skills for testing AI products, from auditing an existing evaluation setup to finding the errors that matter. By the team behind the AI Evals course.
+
+- **Use it when:** You are building an AI feature and need to know whether it really works.
+- **Source:** [ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills)
+
+**Install**
+
+```bash
+npx skills add https://github.com/ai-evals-course/evals-skills
+```
+
 <a id="sentry-skills"></a>
 
 ### [Sentry Skills](https://github.com/getsentry/skills)
@@ -2588,6 +2931,43 @@ The skills Sentry's own engineers use, including commit, review, AGENTS.md and s
 
 ```bash
 npx skills add getsentry/skills
+```
+
+<a id="atlas"></a>
+
+### [Atlas](https://github.com/papapitufo/atlas)
+
+![Stars](https://img.shields.io/github/stars/papapitufo/atlas?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+Draws your codebase as nested boxes grouped by what the code does. Open a box to go deeper, view the real database tables and see what changed.
+
+- **Use it when:** You are new to a repo or want to see what an agent changed.
+- **Source:** [papapitufo/atlas](https://github.com/papapitufo/atlas)
+
+**Install**
+
+```bash
+/plugin marketplace add papapitufo/atlas
+/plugin install atlas@atlas
+```
+
+<a id="super-board"></a>
+
+### [Super Board](https://github.com/EricTechPro/super-board)
+
+![Stars](https://img.shields.io/github/stars/EricTechPro/super-board?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+Runs a GitHub Project board as a work queue: cards placed in Ready are built, tested and reviewed, then come back as pull requests.
+
+- **Use it when:** You keep tasks on a GitHub board and want Claude to work through them.
+- **Good to know:** It works autonomously and needs the gh CLI with access to your boards and repos. Try it on a test repo first.
+- **Source:** [EricTechPro/super-board](https://github.com/EricTechPro/super-board)
+
+**Install**
+
+```bash
+/plugin marketplace add EricTechPro/super-board
+/plugin install super-board@super-board
 ```
 
 [↑ Back to top](#top)
@@ -2722,6 +3102,42 @@ Turns a codebase into an interactive one-page course with animations, quizzes an
 npx skills add zarazhangrui/codebase-to-course
 ```
 
+<a id="paper2code"></a>
+
+### [paper2code](https://github.com/PrathamLearnsToCode/paper2code)
+
+![Stars](https://img.shields.io/github/stars/PrathamLearnsToCode/paper2code?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** MIT
+
+Turns an arXiv paper into a code implementation whose parts are tied back to the sections of the paper.
+
+- **Use it when:** You want to try a method from a paper and check each step against the text.
+- **Source:** [PrathamLearnsToCode/paper2code](https://github.com/PrathamLearnsToCode/paper2code)
+
+**Install**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code/skills/paper2code
+```
+
+<a id="matlab-agentic-toolkit"></a>
+
+### [MATLAB Agentic Toolkit](https://github.com/matlab/matlab-agentic-toolkit)
+
+![Stars](https://img.shields.io/github/stars/matlab/matlab-agentic-toolkit?style=flat&label=%E2%98%85&color=d97757) **Type:** skill + MCP · **Licence:** MathWorks (see repo)
+
+Official MathWorks toolkit that connects Claude to MATLAB and adds skills for its toolboxes and workflows.
+
+- **Use it when:** You do engineering or scientific work in MATLAB.
+- **Good to know:** Needs MATLAB, and the licence allows use only with MathWorks products. The installer replaces earlier versions of the toolkits.
+- **Source:** [matlab/matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit)
+
+**Install**
+
+```bash
+# Download and run the official installer:
+# https://github.com/matlab/agentic-toolkit-installer#download-the-installer
+```
+
 <a id="claude-deep-research"></a>
 
 ### [Claude Deep Research](https://github.com/199-biotechnologies/claude-deep-research-skill)
@@ -2817,6 +3233,24 @@ Skills from a well-known security firm for code audits, smart contracts, static 
 
 ```bash
 /plugin marketplace add trailofbits/skills
+```
+
+<a id="skill-scanner"></a>
+
+### [Skill Scanner](https://github.com/cisco-ai-defense/skill-scanner)
+
+![Stars](https://img.shields.io/github/stars/cisco-ai-defense/skill-scanner?style=flat&label=%E2%98%85&color=d97757) **Type:** CLI tool · **Licence:** Apache-2.0
+
+Cisco's scanner checks a skill for prompt injection, data theft and harmful code before you install it.
+
+- **Use it when:** You are about to install a skill from someone you do not know.
+- **Good to know:** A clean result does not guarantee that a skill is safe.
+- **Source:** [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner)
+
+**Install**
+
+```bash
+uv tool install cisco-ai-skill-scanner
 ```
 
 <a id="vibesec"></a>
@@ -3285,6 +3719,60 @@ Development skills for frontend, full-stack, Android, iOS and shader work.
 ```bash
 claude plugin marketplace add https://github.com/MiniMax-AI/skills
 claude plugin install minimax-skills
+```
+
+<a id="awesome-claude-skills-behisecc"></a>
+
+### [Awesome Claude Skills (BehiSecc)](https://github.com/BehiSecc/awesome-claude-skills)
+
+![Stars](https://img.shields.io/github/stars/BehiSecc/awesome-claude-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** collection · **Licence:** See repo
+
+A long-running curated list of Claude skills, sorted by topic.
+
+- **Use it when:** You want another place to browse for skills.
+- **Good to know:** The page also carries sponsor adverts.
+- **Source:** [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills)
+
+**Install**
+
+```bash
+# Nothing to install, browse the list:
+# https://github.com/BehiSecc/awesome-claude-skills
+```
+
+<a id="agent-skills-registry-tech-leads-club"></a>
+
+### [Agent Skills Registry (Tech Leads Club)](https://github.com/tech-leads-club/agent-skills)
+
+![Stars](https://img.shields.io/github/stars/tech-leads-club/agent-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** collection · **Licence:** MIT, skills CC BY 4.0
+
+A managed library of skills that are checked automatically before they are published, with an installer for Claude Code and other agents.
+
+- **Use it when:** You prefer skills that went through a security check.
+- **Source:** [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills)
+
+**Install**
+
+```bash
+npx @tech-leads-club/agent-skills
+```
+
+<a id="awesome-claude-video-skills"></a>
+
+### [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills)
+
+![Stars](https://img.shields.io/github/stars/zhuyansen/awesome-claude-video-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** collection · **Licence:** See repo
+
+A list of skills and tools for making video with Claude, grouped by type, each with a security grade.
+
+- **Use it when:** You are choosing between video skills.
+- **Source:** [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills)
+
+**Install**
+
+```bash
+# Nothing to install, browse the list:
+# https://github.com/zhuyansen/awesome-claude-video-skills
 ```
 
 [↑ Back to top](#top)
@@ -3787,6 +4275,25 @@ Turns a five-second voiceover line into a halftone paper-collage clip. You appro
 
 ```bash
 git clone https://github.com/pyang5166/gbro-collage-broll.git ~/.claude/skills/gbro-collage-broll
+```
+
+<a id="ghost-editor"></a>
+
+### [Ghost Editor](https://github.com/kurbaitaev/ghost-editor)
+
+![Stars](https://img.shields.io/github/stars/kurbaitaev/ghost-editor?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** MIT
+
+Turns a raw talking-head phone recording into a vertical reel. It picks the best takes, adds captions and motion graphics, and offers 21 styles.
+
+- **Use it when:** You film yourself talking and want finished reels without an editor.
+- **Good to know:** Needs a Mac with Apple silicon.
+- **Source:** [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor)
+
+**Install**
+
+```bash
+git clone https://github.com/kurbaitaev/ghost-editor ~/.claude/skills/ghost-editor
+# Then ask Claude to follow docs/INSTALL.md in that folder
 ```
 
 <a id="manim-skill"></a>
