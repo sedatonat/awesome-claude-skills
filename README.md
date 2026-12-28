@@ -4,9 +4,9 @@
 
 **English** · [Türkçe](README.tr.md)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-235-d97757) [![Stars](https://img.shields.io/github/stars/sedatonat/awesome-claude-skills?style=social)](https://github.com/sedatonat/awesome-claude-skills/stargazers)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-255-d97757) [![Stars](https://img.shields.io/github/stars/sedatonat/awesome-claude-skills?style=social)](https://github.com/sedatonat/awesome-claude-skills/stargazers)
 
-**235 Claude skills, plugins and tools in 16 categories, each with a link to its original repo, a plain explanation and the install command.**
+**255 Claude skills, plugins and tools in 16 categories, each with a link to its original repo, a plain explanation and the install command.**
 
 Good Claude skills are scattered across GitHub and social media, and copies are easy to mistake for the originals. This list always links to the **original source**, tells you what each skill does and when to use it, and points out licence limits, API keys and other surprises before you install.
 
@@ -18,19 +18,19 @@ Good Claude skills are scattered across GitHub and social media, and copies are 
 |---|---|
 | 🧊 **[3D](#3d)** | [Blender MCP](#blender-mcp) · [Blender Skills](#blender-skills) · [Three.js Skills](#three-js-skills) · [Blender Anything](#blender-anything) · [Shader Skills](#shader-skills) |
 | 💼 **[Business, Finance & Career](#business)** | [Career Ops](#career-ops) · [Financial Services (Anthropic)](#financial-services-anthropic) · [PM Skills](#pm-skills) · [Trading Skills](#trading-skills) · [Claude for Legal (Anthropic)](#claude-for-legal-anthropic) · [Product Manager Skills](#product-manager-skills) · [Founder Skill](#founder-skill) · [Resume Skills](#resume-skills) · [AI Legal Claude](#ai-legal-claude) · [Paywall Expert](#paywall-expert) · [Power BI Agentic Development](#power-bi-agentic-development) |
-| 🤖 **[Claude Productivity & Agents](#productivity)** | [Superpowers](#superpowers) · [ECC](#ecc) · [Agency Agents](#agency-agents) · [Graphify](#graphify) · [Caveman](#caveman) · [Agent Reach](#agent-reach) · [Claude Mem](#claude-mem) · [RTK](#rtk) · [Ruflo](#ruflo) · [Headroom](#headroom) · [I Have ADHD](#i-have-adhd) · [Context Mode](#context-mode) · [Knowledge Work Plugins](#knowledge-work-plugins) · [Google Workspace CLI](#google-workspace-cli) · [Claude HUD](#claude-hud) · [Planning with Files](#planning-with-files) · [Task Master](#task-master) · [n8n MCP](#n8n-mcp) · [Agent Skills for Context Engineering](#agent-skills-for-context-engineering) · [Prompt Master](#prompt-master) · [ICM Architect](#icm-architect) · [Autoresearch](#autoresearch) · [n8n Skills](#n8n-skills) · [Clipy Screen Recorder](#clipy-screen-recorder) |
-| 🎨 **[Design & UI](#design)** | [UI UX Pro Max](#ui-ux-pro-max) · [Awesome DESIGN.md](#awesome-design-md) · [Taste](#taste) · [Impeccable](#impeccable) · [Hallmark](#hallmark) · [Emil Kowalski Skills](#emil-kowalski-skills) · [Unslop](#unslop) · [Huashu Design](#huashu-design) · [Modern Web Guidance](#modern-web-guidance) · [Stitch Skills](#stitch-skills) · [Garden Skills](#garden-skills) · [Jakub Krehel Skills](#jakub-krehel-skills) · [Pixel FX](#pixel-fx) · [MengTo Skills](#mengto-skills) · [Apple Design](#apple-design) · [Transitions.dev](#transitions-dev) · [21st MCP (Magic MCP)](#21st-mcp-magic-mcp) · [Hairline](#hairline) · [Designer Skills](#designer-skills) · [Line-Art Animation](#line-art-animation) · [Material 3 Skill](#material-3-skill) · [Banana Claude](#banana-claude) · [Icon Design](#icon-design) |
-| 📄 **[Documents & Content](#documents)** | [MarkItDown](#markitdown) · [Archify](#archify) · [PPT Master](#ppt-master) · [Humanizer](#humanizer) · [Diagram Design](#diagram-design) · [Obsidian Skills](#obsidian-skills) · [Craft Anything](#craft-anything) · [Astryx](#astryx) · [Frontend Slides](#frontend-slides) · [Anatomy](#anatomy) · [Guizang PPT](#guizang-ppt) · [Baoyu Skills](#baoyu-skills) · [Claude Obsidian](#claude-obsidian) · [Kami](#kami) · [Visual Explainer](#visual-explainer) · [HTML PPT Studio](#html-ppt-studio) · [Architecture Diagram Generator](#architecture-diagram-generator) · [Excalidraw Diagram](#excalidraw-diagram) · [Teardown](#teardown) · [Pretty Mermaid](#pretty-mermaid) · [SlopMonster](#slopmonster) · [Video to Markdown](#video-to-markdown) |
+| 🤖 **[Claude Productivity & Agents](#productivity)** | [Superpowers](#superpowers) · [ECC](#ecc) · [Agency Agents](#agency-agents) · [Graphify](#graphify) · [Caveman](#caveman) · [Agent Reach](#agent-reach) · [Claude Mem](#claude-mem) · [RTK](#rtk) · [Ruflo](#ruflo) · [Headroom](#headroom) · [I Have ADHD](#i-have-adhd) · [Context Mode](#context-mode) · [Knowledge Work Plugins](#knowledge-work-plugins) · [Google Workspace CLI](#google-workspace-cli) · [Beads](#beads) · [Claude HUD](#claude-hud) · [Planning with Files](#planning-with-files) · [Task Master](#task-master) · [n8n MCP](#n8n-mcp) · [ccusage](#ccusage) · [Agent Skills for Context Engineering](#agent-skills-for-context-engineering) · [Prompt Master](#prompt-master) · [ICM Architect](#icm-architect) · [Desktop Commander](#desktop-commander) · [Claude Squad](#claude-squad) · [CCPM](#ccpm) · [Autoresearch](#autoresearch) · [n8n Skills](#n8n-skills) · [Clipy Screen Recorder](#clipy-screen-recorder) |
+| 🎨 **[Design & UI](#design)** | [UI UX Pro Max](#ui-ux-pro-max) · [Awesome DESIGN.md](#awesome-design-md) · [Taste](#taste) · [Impeccable](#impeccable) · [Hallmark](#hallmark) · [Emil Kowalski Skills](#emil-kowalski-skills) · [Unslop](#unslop) · [Huashu Design](#huashu-design) · [Modern Web Guidance](#modern-web-guidance) · [Stitch Skills](#stitch-skills) · [Garden Skills](#garden-skills) · [Jakub Krehel Skills](#jakub-krehel-skills) · [MengTo Skills](#mengto-skills) · [Pixel FX](#pixel-fx) · [Apple Design](#apple-design) · [Transitions.dev](#transitions-dev) · [21st MCP (Magic MCP)](#21st-mcp-magic-mcp) · [Hairline](#hairline) · [Designer Skills](#designer-skills) · [Line-Art Animation](#line-art-animation) · [Material 3 Skill](#material-3-skill) · [Banana Claude](#banana-claude) · [Icon Design](#icon-design) |
+| 📄 **[Documents & Content](#documents)** | [MarkItDown](#markitdown) · [Archify](#archify) · [PPT Master](#ppt-master) · [Humanizer](#humanizer) · [Diagram Design](#diagram-design) · [Obsidian Skills](#obsidian-skills) · [Craft Anything](#craft-anything) · [Astryx](#astryx) · [Frontend Slides](#frontend-slides) · [Anatomy](#anatomy) · [Guizang PPT](#guizang-ppt) · [Baoyu Skills](#baoyu-skills) · [Claude Obsidian](#claude-obsidian) · [Kami](#kami) · [Visual Explainer](#visual-explainer) · [HTML PPT Studio](#html-ppt-studio) · [Architecture Diagram Generator](#architecture-diagram-generator) · [Teardown](#teardown) · [Excalidraw Diagram](#excalidraw-diagram) · [Pretty Mermaid](#pretty-mermaid) · [SlopMonster](#slopmonster) · [Video to Markdown](#video-to-markdown) |
 | 🌐 **[Domains & Branding](#domains)** | [Domain Name Brainstormer](#domain-name-brainstormer) · [Logo Design](#logo-design) · [ChatDomain Researcher](#chatdomain-researcher) |
-| 📣 **[Marketing & Social Media](#marketing)** | [Marketing Skills](#marketing-skills) · [Instagram Agent](#instagram-agent) · [Claude Ads](#claude-ads) · [YouTube Agent](#youtube-agent) · [LinkedIn Skills](#linkedin-skills) · [Social Media Skills](#social-media-skills) · [LinkedIn Agent](#linkedin-agent) · [Claude YouTube](#claude-youtube) |
-| 📱 **[Mobile Apps & Games](#mobile)** | [Claude Code Game Studios](#claude-code-game-studios) · [Gamedev Agent Skills](#gamedev-agent-skills) · [App Store Compliance](#app-store-compliance) · [Godogen](#godogen) · [SwiftUI Pro (Paul Hudson)](#swiftui-pro-paul-hudson) · [Expo Skills](#expo-skills) · [SwiftUI Expert (Antoine van der Lee)](#swiftui-expert-antoine-van-der-lee) · [Pixelcore](#pixelcore) · [ASO Skills](#aso-skills) · [React Native Skills (Callstack)](#react-native-skills-callstack) · [Swift Concurrency](#swift-concurrency) · [Unity Skills](#unity-skills) · [Chris Banes Skills](#chris-banes-skills) · [Kotlin Agent Skills](#kotlin-agent-skills) |
+| 📣 **[Marketing & Social Media](#marketing)** | [Marketing Skills](#marketing-skills) · [Instagram Agent](#instagram-agent) · [Claude Ads](#claude-ads) · [YouTube Agent](#youtube-agent) · [LinkedIn Skills](#linkedin-skills) · [Social Media Skills](#social-media-skills) · [LinkedIn Agent](#linkedin-agent) · [Claude YouTube](#claude-youtube) · [Instagram Skills](#instagram-skills) |
+| 📱 **[Mobile Apps & Games](#mobile)** | [Claude Code Game Studios](#claude-code-game-studios) · [Gamedev Agent Skills](#gamedev-agent-skills) · [App Store Compliance](#app-store-compliance) · [Godogen](#godogen) · [SwiftUI Pro (Paul Hudson)](#swiftui-pro-paul-hudson) · [Expo Skills](#expo-skills) · [SwiftUI Expert (Antoine van der Lee)](#swiftui-expert-antoine-van-der-lee) · [Pixelcore](#pixelcore) · [ASO Skills](#aso-skills) · [NB3 Pixel Craft](#nb3-pixel-craft) · [React Native Skills (Callstack)](#react-native-skills-callstack) · [Swift Concurrency](#swift-concurrency) · [Unity Skills](#unity-skills) · [Chris Banes Skills](#chris-banes-skills) · [Kotlin Agent Skills](#kotlin-agent-skills) |
 | ☁️ **[Platforms & Cloud](#platforms)** | [Vercel Agent Skills](#vercel-agent-skills) · [Google Skills](#google-skills) · [Hugging Face Skills](#hugging-face-skills) · [Gemini Skills](#gemini-skills) · [NVIDIA Skills](#nvidia-skills) · [AWS Agent Toolkit](#aws-agent-toolkit) · [Cloudflare Skills](#cloudflare-skills) · [Browserbase Skills](#browserbase-skills) · [Microsoft Skills](#microsoft-skills) · [Supabase Agent Skills](#supabase-agent-skills) · [Apify Agent Skills](#apify-agent-skills) · [Stripe AI](#stripe-ai) · [Salesforce Skills](#salesforce-skills) · [Azure Skills](#azure-skills) · [LangChain Skills](#langchain-skills) |
-| 💻 **[Programming & Code](#programming)** | [Rea](#rea) · [Matt Pocock Skills](#matt-pocock-skills) · [Karpathy Guidelines](#karpathy-guidelines) · [Ponytail](#ponytail) · [Spec Kit](#spec-kit) · [gstack](#gstack) · [Addy Osmani Agent Skills](#addy-osmani-agent-skills) · [Understand Anything](#understand-anything) · [OpenSpec](#openspec) · [CLI-Anything](#cli-anything) · [Context7](#context7) · [Chrome DevTools MCP](#chrome-devtools-mcp) · [Open Code Review](#open-code-review) · [Agent Browser](#agent-browser) · [Rattle](#rattle) · [Compound Engineering](#compound-engineering) · [Rust Anything](#rust-anything) · [Playwright CLI](#playwright-cli) · [Fullstack Dev Skills](#fullstack-dev-skills) · [shadcn Improve](#shadcn-improve) · [Waza](#waza) · [Dev Browser](#dev-browser) · [.NET Skills](#net-skills) · [Anthony Fu Skills](#anthony-fu-skills) · [tstack](#tstack) · [Golang Skills](#golang-skills) · [Playwright Skill](#playwright-skill) · [Terraform Skill](#terraform-skill) · [AI Evals Skills](#ai-evals-skills) · [Sentry Skills](#sentry-skills) · [Atlas](#atlas) · [Super Board](#super-board) |
+| 💻 **[Programming & Code](#programming)** | [Rea](#rea) · [Matt Pocock Skills](#matt-pocock-skills) · [Karpathy Guidelines](#karpathy-guidelines) · [Ponytail](#ponytail) · [Spec Kit](#spec-kit) · [gstack](#gstack) · [Addy Osmani Agent Skills](#addy-osmani-agent-skills) · [Understand Anything](#understand-anything) · [OpenSpec](#openspec) · [CLI-Anything](#cli-anything) · [Context7](#context7) · [Chrome DevTools MCP](#chrome-devtools-mcp) · [Open Code Review](#open-code-review) · [BMad Method](#bmad-method) · [Agent Browser](#agent-browser) · [oh-my-claudecode](#oh-my-claudecode) · [Rattle](#rattle) · [Serena](#serena) · [Repomix](#repomix) · [Compound Engineering](#compound-engineering) · [SuperClaude](#superclaude) · [Rust Anything](#rust-anything) · [Playwright CLI](#playwright-cli) · [Fullstack Dev Skills](#fullstack-dev-skills) · [Claude Context](#claude-context) · [GSD Core](#gsd-core) · [shadcn Improve](#shadcn-improve) · [Ralph for Claude Code](#ralph-for-claude-code) · [Waza](#waza) · [Dev Browser](#dev-browser) · [.NET Skills](#net-skills) · [Anthony Fu Skills](#anthony-fu-skills) · [tstack](#tstack) · [Golang Skills](#golang-skills) · [cc-sdd](#cc-sdd) · [Playwright Skill](#playwright-skill) · [Terraform Skill](#terraform-skill) · [AI Evals Skills](#ai-evals-skills) · [Sentry Skills](#sentry-skills) · [Super Board](#super-board) · [Atlas](#atlas) |
 | 🔬 **[Research & Science](#research)** | [Last 30 Days](#last-30-days) · [Academic Research Skills](#academic-research-skills) · [Scientific Agent Skills](#scientific-agent-skills) · [Socratic Tutor (Jane Street)](#socratic-tutor-jane-street) · [NotebookLM Py](#notebooklm-py) · [AI Research Skills](#ai-research-skills) · [Codebase to Course](#codebase-to-course) · [paper2code](#paper2code) · [MATLAB Agentic Toolkit](#matlab-agentic-toolkit) · [Claude Deep Research](#claude-deep-research) |
 | 🔐 **[Security](#security)** | [Security Audit (Cloudflare)](#security-audit-cloudflare) · [Cybersecurity Skills](#cybersecurity-skills) · [SkillSpector](#skillspector) · [Trail of Bits Skills](#trail-of-bits-skills) · [Skill Scanner](#skill-scanner) · [VibeSec](#vibesec) |
-| 🔎 **[SEO](#seo)** | [Claude SEO](#claude-seo) · [OpenSEO](#openseo) · [GEO SEO Claude](#geo-seo-claude) · [Web Quality Skills](#web-quality-skills) · [Claude Blog](#claude-blog) · [SEO Audit](#seo-audit) · [Technical SEO](#technical-seo) · [SEO AEO GEO Ultimate](#seo-aeo-geo-ultimate) · [Search Console](#search-console) |
-| 📚 **[Skill Collections](#collections)** | [Anthropic Skills](#anthropic-skills) · [Awesome Claude Skills (Composio)](#awesome-claude-skills-composio) · [Awesome Claude Code](#awesome-claude-code) · [Agentic Awesome Skills](#agentic-awesome-skills) · [Claude Plugins Official](#claude-plugins-official) · [Find Skills (Vercel)](#find-skills-vercel) · [wshobson Agents](#wshobson-agents) · [Book to Skill](#book-to-skill) · [VoltAgent Agent Skills](#voltagent-agent-skills) · [Claude Code Templates](#claude-code-templates) · [Alireza Claude Skills](#alireza-claude-skills) · [Awesome Claude Code Subagents](#awesome-claude-code-subagents) · [Awesome Claude Skills (Travis)](#awesome-claude-skills-travis) · [Skill Seekers](#skill-seekers) · [MiniMax Skills](#minimax-skills) · [Awesome Claude Skills (BehiSecc)](#awesome-claude-skills-behisecc) · [Agent Skills Registry (Tech Leads Club)](#agent-skills-registry-tech-leads-club) · [Awesome Claude Video Skills](#awesome-claude-video-skills) |
-| 🎬 **[Video, Audio & Animation](#video)** | [HyperFrames](#hyperframes) · [OpenMontage](#openmontage) · [Open Generative AI](#open-generative-ai) · [Lemo Opuscar](#lemo-opuscar) · [Video Use](#video-use) · [Video Shotcraft](#video-shotcraft) · [Brag](#brag) · [Claude Video (Watch)](#claude-video-watch) · [Rea Video](#rea-video) · [OpenMotion](#openmotion) · [Wan 2.2](#wan-2-2) · [GSAP Skills](#gsap-skills) · [FFmpeg Skill](#ffmpeg-skill) · [Stickman Video Director](#stickman-video-director) · [Cinetic](#cinetic) · [Remotion Skills](#remotion-skills) · [Earshot](#earshot) · [Claude Animated Shorts](#claude-animated-shorts) · [Explainer Video](#explainer-video) · [OneTake](#onetake) · [Motion Design Skill](#motion-design-skill) · [Reanimate](#reanimate) · [Anything2Explainer](#anything2explainer) · [Bang Motion](#bang-motion) · [Claude Animation Base](#claude-animation-base) · [Motion Skills](#motion-skills) · [Collage B-Roll](#collage-b-roll) · [Ghost Editor](#ghost-editor) · [Manim Skill](#manim-skill) · [Sfxwright](#sfxwright) |
+| 🔎 **[SEO](#seo)** | [Claude SEO](#claude-seo) · [OpenSEO](#openseo) · [GEO SEO Claude](#geo-seo-claude) · [Web Quality Skills](#web-quality-skills) · [Claude Blog](#claude-blog) · [SEOmator](#seomator) · [SEO Audit](#seo-audit) · [Technical SEO](#technical-seo) · [SEO AEO GEO Ultimate](#seo-aeo-geo-ultimate) · [Search Console](#search-console) |
+| 📚 **[Skill Collections](#collections)** | [Anthropic Skills](#anthropic-skills) · [Awesome Claude Skills (Composio)](#awesome-claude-skills-composio) · [Awesome Claude Code](#awesome-claude-code) · [Agentic Awesome Skills](#agentic-awesome-skills) · [Claude Plugins Official](#claude-plugins-official) · [Find Skills (Vercel)](#find-skills-vercel) · [wshobson Agents](#wshobson-agents) · [Book to Skill](#book-to-skill) · [VoltAgent Agent Skills](#voltagent-agent-skills) · [Claude Code Templates](#claude-code-templates) · [Alireza Claude Skills](#alireza-claude-skills) · [Awesome Claude Code Subagents](#awesome-claude-code-subagents) · [Awesome Claude Skills (Travis)](#awesome-claude-skills-travis) · [Skill Seekers](#skill-seekers) · [MiniMax Skills](#minimax-skills) · [Awesome Claude Skills (BehiSecc)](#awesome-claude-skills-behisecc) · [Agent Skills Registry (Tech Leads Club)](#agent-skills-registry-tech-leads-club) · [Awesome Claude Video Skills](#awesome-claude-video-skills) · [Build with Claude](#build-with-claude) · [Softaworks Agent Toolkit](#softaworks-agent-toolkit) |
+| 🎬 **[Video, Audio & Animation](#video)** | [HyperFrames](#hyperframes) · [OpenMontage](#openmontage) · [Open Generative AI](#open-generative-ai) · [Lemo Opuscar](#lemo-opuscar) · [Video Use](#video-use) · [Video Shotcraft](#video-shotcraft) · [Brag](#brag) · [Claude Video (Watch)](#claude-video-watch) · [Rea Video](#rea-video) · [OpenMotion](#openmotion) · [Wan 2.2](#wan-2-2) · [GSAP Skills](#gsap-skills) · [FFmpeg Skill](#ffmpeg-skill) · [Stickman Video Director](#stickman-video-director) · [Cinetic](#cinetic) · [Remotion Skills](#remotion-skills) · [Earshot](#earshot) · [Claude Animated Shorts](#claude-animated-shorts) · [Explainer Video](#explainer-video) · [OneTake](#onetake) · [Motion Design Skill](#motion-design-skill) · [Reanimate](#reanimate) · [Anything2Explainer](#anything2explainer) · [Bang Motion](#bang-motion) · [Claude Animation Base](#claude-animation-base) · [Motion Skills](#motion-skills) · [motionmaxxing](#motionmaxxing) · [Collage B-Roll](#collage-b-roll) · [Ghost Editor](#ghost-editor) · [Manim Skill](#manim-skill) · [Sfxwright](#sfxwright) |
 | 🖥️ **[Website & Cloning](#websites)** | [AI Website Cloner](#ai-website-cloner) · [Replica](#replica) · [Scroll World](#scroll-world) · [Scroll Craft](#scroll-craft) · [Pagination Independence](#pagination-independence) |
 
 ## Most starred
@@ -644,6 +644,27 @@ One command line for Drive, Gmail, Calendar, Sheets and other Workspace APIs, wi
 npx skills add https://github.com/googleworkspace/cli
 ```
 
+<a id="beads"></a>
+
+### [Beads](https://github.com/gastownhall/beads)
+
+![Stars](https://img.shields.io/github/stars/gastownhall/beads?style=flat&label=%E2%98%85&color=d97757) **Type:** CLI tool · **Licence:** MIT
+
+A task tracker made for coding agents. Claude records tasks and what depends on what, so it can pick up long work in a new session.
+
+- **Use it when:** Your project takes many sessions and Claude keeps forgetting what is left.
+- **Good to know:** bd init also edits AGENTS.md and adds hooks to your project.
+- **Source:** [gastownhall/beads](https://github.com/gastownhall/beads)
+
+**Install**
+
+```bash
+brew install beads
+cd your-project
+bd init
+bd setup claude
+```
+
 <a id="claude-hud"></a>
 
 ### [Claude HUD](https://github.com/jarrodwatts/claude-hud)
@@ -715,6 +736,23 @@ Lets Claude look up n8n nodes and create, check and fix workflows on your own n8
 npx n8n-mcp
 ```
 
+<a id="ccusage"></a>
+
+### [ccusage](https://github.com/ccusage/ccusage)
+
+![Stars](https://img.shields.io/github/stars/ccusage/ccusage?style=flat&label=%E2%98%85&color=d97757) **Type:** CLI tool · **Licence:** MIT
+
+Shows how many tokens you used in Claude Code and what they would cost, by day, month or session, from the logs on your computer.
+
+- **Use it when:** You want to know where your Claude Code usage goes.
+- **Source:** [ccusage/ccusage](https://github.com/ccusage/ccusage)
+
+**Install**
+
+```bash
+npx ccusage@latest
+```
+
 <a id="agent-skills-for-context-engineering"></a>
 
 ### [Agent Skills for Context Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering)
@@ -765,6 +803,61 @@ Designs a process as numbered folders and plain Markdown files, so one agent can
 
 ```bash
 npx skills add RinDig/icm-architect
+```
+
+<a id="desktop-commander"></a>
+
+### [Desktop Commander](https://github.com/wonderwhy-er/DesktopCommanderMCP)
+
+![Stars](https://img.shields.io/github/stars/wonderwhy-er/DesktopCommanderMCP?style=flat&label=%E2%98%85&color=d97757) **Type:** MCP server · **Licence:** MIT
+
+Lets the Claude desktop app run terminal commands, search your disk and edit files.
+
+- **Use it when:** You use the desktop app and want it to work on local files.
+- **Good to know:** It gives Claude broad access to your computer. Limit the allowed folders and review commands. Telemetry is optional.
+- **Source:** [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP)
+
+**Install**
+
+```bash
+npx @wonderwhy-er/desktop-commander@latest setup
+```
+
+<a id="claude-squad"></a>
+
+### [Claude Squad](https://github.com/smtg-ai/claude-squad)
+
+![Stars](https://img.shields.io/github/stars/smtg-ai/claude-squad?style=flat&label=%E2%98%85&color=d97757) **Type:** CLI tool · **Licence:** AGPL-3.0
+
+A terminal app for running several Claude Code sessions side by side, each in its own git workspace so they do not collide.
+
+- **Use it when:** You want to work on several tasks at the same time.
+- **Source:** [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad)
+
+**Install**
+
+```bash
+brew install claude-squad
+ln -s "$(brew --prefix)/bin/claude-squad" "$(brew --prefix)/bin/cs"
+```
+
+<a id="ccpm"></a>
+
+### [CCPM](https://github.com/automazeio/ccpm)
+
+![Stars](https://img.shields.io/github/stars/automazeio/ccpm?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** MIT
+
+Project management for Claude: turns an idea into a requirements document, then into GitHub issues that agents can work on in parallel.
+
+- **Use it when:** You plan work in GitHub Issues and want every change traceable.
+- **Source:** [automazeio/ccpm](https://github.com/automazeio/ccpm)
+
+**Install**
+
+```bash
+git clone https://github.com/automazeio/ccpm.git
+mkdir -p .claude/skills
+cp -r ccpm/skill/ccpm .claude/skills/
 ```
 
 <a id="autoresearch"></a>
@@ -1044,6 +1137,23 @@ Skills for interface polish: UI, motion, typography, colour, accessibility, layo
 npx skills add jakubkrehel/skills
 ```
 
+<a id="mengto-skills"></a>
+
+### [MengTo Skills](https://github.com/MengTo/Skills)
+
+![Stars](https://img.shields.io/github/stars/MengTo/Skills?style=flat&label=%E2%98%85&color=d97757) **Type:** collection · **Licence:** MIT
+
+Skills by the founder of DesignCode, taken from real landing pages, games and films: 3D, scroll effects, visual effects and motion.
+
+- **Use it when:** You want a showpiece effect with a working example behind it.
+- **Source:** [MengTo/Skills](https://github.com/MengTo/Skills)
+
+**Install**
+
+```bash
+npx skills add MengTo/Skills
+```
+
 <a id="pixel-fx"></a>
 
 ### [Pixel FX](https://github.com/patch-gg/pixelfx)
@@ -1060,23 +1170,6 @@ npx skills add jakubkrehel/skills
 ```bash
 /plugin marketplace add patch-gg/pixelfx
 /plugin install pixelfx@pixelfx
-```
-
-<a id="mengto-skills"></a>
-
-### [MengTo Skills](https://github.com/MengTo/Skills)
-
-![Stars](https://img.shields.io/github/stars/MengTo/Skills?style=flat&label=%E2%98%85&color=d97757) **Type:** collection · **Licence:** MIT
-
-Skills by the founder of DesignCode, taken from real landing pages, games and films: 3D, scroll effects, visual effects and motion.
-
-- **Use it when:** You want a showpiece effect with a working example behind it.
-- **Source:** [MengTo/Skills](https://github.com/MengTo/Skills)
-
-**Install**
-
-```bash
-npx skills add MengTo/Skills
 ```
 
 <a id="apple-design"></a>
@@ -1557,24 +1650,6 @@ Creates dark-themed system architecture diagrams as one HTML file with copy, PNG
 npx skills add Cocoon-AI/architecture-diagram-generator
 ```
 
-<a id="excalidraw-diagram"></a>
-
-### [Excalidraw Diagram](https://github.com/coleam00/excalidraw-diagram-skill)
-
-![Stars](https://img.shields.io/github/stars/coleam00/excalidraw-diagram-skill?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** Not stated
-
-Creates Excalidraw diagrams that argue a point visually, then renders and checks its own result.
-
-- **Use it when:** You like the hand-drawn Excalidraw look.
-- **Source:** [coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill)
-
-**Install**
-
-```bash
-git clone https://github.com/coleam00/excalidraw-diagram-skill.git
-cp -r excalidraw-diagram-skill .claude/skills/excalidraw-diagram
-```
-
 <a id="teardown"></a>
 
 ### [Teardown](https://github.com/elvarofficial/teardown)
@@ -1591,6 +1666,24 @@ Turns any machine into an offline 3D page that you can run, open and take apart.
 
 ```bash
 npx skills add elvarofficial/teardown -g -a claude-code
+```
+
+<a id="excalidraw-diagram"></a>
+
+### [Excalidraw Diagram](https://github.com/coleam00/excalidraw-diagram-skill)
+
+![Stars](https://img.shields.io/github/stars/coleam00/excalidraw-diagram-skill?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** Not stated
+
+Creates Excalidraw diagrams that argue a point visually, then renders and checks its own result.
+
+- **Use it when:** You like the hand-drawn Excalidraw look.
+- **Source:** [coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill)
+
+**Install**
+
+```bash
+git clone https://github.com/coleam00/excalidraw-diagram-skill.git
+cp -r excalidraw-diagram-skill .claude/skills/excalidraw-diagram
 ```
 
 <a id="pretty-mermaid"></a>
@@ -1862,6 +1955,25 @@ git clone https://github.com/AgriciDaniel/claude-youtube.git
 cp -r claude-youtube/skills/claude-youtube ~/.claude/skills/claude-youtube
 ```
 
+<a id="instagram-skills"></a>
+
+### [Instagram Skills](https://github.com/sergebulaev/instagram-skills)
+
+![Stars](https://img.shields.io/github/stars/sergebulaev/instagram-skills?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+Nine Instagram skills for captions, Reels hooks, carousels, hashtags and a weekly content plan. You approve each draft before it goes out.
+
+- **Use it when:** You run an Instagram account and want help planning and writing.
+- **Good to know:** Direct publishing uses Publora and niche research uses Apify. Both are outside services.
+- **Source:** [sergebulaev/instagram-skills](https://github.com/sergebulaev/instagram-skills)
+
+**Install**
+
+```bash
+/plugin marketplace add sergebulaev/instagram-skills
+/plugin install instagram-skills@instagram-skills
+```
+
 [↑ Back to top](#top)
 
 <a id="mobile"></a>
@@ -2024,6 +2136,24 @@ App store optimisation: listing audits, keyword research, metadata, screenshots 
 ```bash
 /plugin marketplace add appeeky/aso-skills
 /plugin install aso-skills@aso-skills
+```
+
+<a id="nb3-pixel-craft"></a>
+
+### [NB3 Pixel Craft](https://github.com/cayden970207/nb3-pixel-craft)
+
+![Stars](https://img.shields.io/github/stars/cayden970207/nb3-pixel-craft?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** MIT, art CC0
+
+Creates pixel-art characters, pets, places and outfits for a 2D game from a description, with walking and everyday animations.
+
+- **Use it when:** You are making a pixel game and cannot draw.
+- **Good to know:** Painted pictures need access to Google's Nano Banana image model, which may cost money. Screenshots of the author's game are not free to reuse.
+- **Source:** [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft)
+
+**Install**
+
+```bash
+npx skills add cayden970207/nb3-pixel-craft
 ```
 
 <a id="react-native-skills-callstack"></a>
@@ -2630,6 +2760,24 @@ Alibaba's code review tool. Fixed rules and a model work together, and comments 
 npx skills add alibaba/open-code-review
 ```
 
+<a id="bmad-method"></a>
+
+### [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD)
+
+![Stars](https://img.shields.io/github/stars/bmad-code-org/BMAD-METHOD?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** MIT
+
+An agile way of building software with AI. Specialist agents help you go from idea to spec, architecture and code, and small changes skip the ceremony.
+
+- **Use it when:** You are building something larger and want decisions written down before coding.
+- **Good to know:** Needs Node.js 22 or newer, Git and uv.
+- **Source:** [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
+
+**Install**
+
+```bash
+npx bmad-method
+```
+
 <a id="agent-browser"></a>
 
 ### [Agent Browser](https://github.com/vercel-labs/agent-browser)
@@ -2647,6 +2795,25 @@ Vercel's command line browser for agents. It opens pages, reads them in a compac
 npx skills add vercel-labs/agent-browser
 npm install -g agent-browser
 agent-browser install
+```
+
+<a id="oh-my-claudecode"></a>
+
+### [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)
+
+![Stars](https://img.shields.io/github/stars/Yeachan-Heo/oh-my-claudecode?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+Multi-agent orchestration for Claude Code: it splits a job among several specialised agents that work as a team.
+
+- **Use it when:** A task is big enough to share among several agents.
+- **Good to know:** Enter the two commands one at a time. Running many agents uses more tokens.
+- **Source:** [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)
+
+**Install**
+
+```bash
+/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-claudecode
+/plugin install oh-my-claudecode
 ```
 
 <a id="rattle"></a>
@@ -2668,6 +2835,43 @@ git clone https://github.com/anthropics/rattle.git
 cp -r rattle/skills/* ~/.claude/skills/
 ```
 
+<a id="serena"></a>
+
+### [Serena](https://github.com/oraios/serena)
+
+![Stars](https://img.shields.io/github/stars/oraios/serena?style=flat&label=%E2%98%85&color=d97757) **Type:** MCP server · **Licence:** GPL-3.0 and MIT
+
+Gives Claude IDE-like tools for finding, editing and refactoring code by symbol instead of by line, which helps in large projects.
+
+- **Use it when:** Claude spends too long searching through a large codebase.
+- **Good to know:** Connect it to Claude Code afterwards by following the client guide linked in its README.
+- **Source:** [oraios/serena](https://github.com/oraios/serena)
+
+**Install**
+
+```bash
+uv tool install -p 3.13 serena-agent
+serena init
+```
+
+<a id="repomix"></a>
+
+### [Repomix](https://github.com/yamadashy/repomix)
+
+![Stars](https://img.shields.io/github/stars/yamadashy/repomix?style=flat&label=%E2%98%85&color=d97757) **Type:** CLI tool + plugin · **Licence:** MIT
+
+Packs a whole repository into one file that Claude can read. It also runs as an MCP server and has its own Claude Code plugins.
+
+- **Use it when:** You want to ask about a full codebase in the Claude app or explore someone else's repo.
+- **Good to know:** Check the packed file for secrets before you share it.
+- **Source:** [yamadashy/repomix](https://github.com/yamadashy/repomix)
+
+**Install**
+
+```bash
+npx repomix@latest
+```
+
 <a id="compound-engineering"></a>
 
 ### [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin)
@@ -2684,6 +2888,24 @@ Every's plugin for a loop of brainstorm, plan, build and review, with a last ste
 ```bash
 /plugin marketplace add EveryInc/compound-engineering-plugin
 /plugin install compound-engineering
+```
+
+<a id="superclaude"></a>
+
+### [SuperClaude](https://github.com/SuperClaude-Org/SuperClaude_Framework)
+
+![Stars](https://img.shields.io/github/stars/SuperClaude-Org/SuperClaude_Framework?style=flat&label=%E2%98%85&color=d97757) **Type:** framework · **Licence:** MIT
+
+Adds 30 slash commands, specialist agents and working modes to Claude Code, from brainstorming to deployment.
+
+- **Use it when:** You want ready-made commands for the whole development cycle.
+- **Source:** [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework)
+
+**Install**
+
+```bash
+pipx install superclaude
+superclaude install
 ```
 
 <a id="rust-anything"></a>
@@ -2740,6 +2962,42 @@ npm install -g @playwright/cli@latest
 /plugin install fullstack-dev-skills@fullstack-dev-skills
 ```
 
+<a id="claude-context"></a>
+
+### [Claude Context](https://github.com/zilliztech/claude-context)
+
+![Stars](https://img.shields.io/github/stars/zilliztech/claude-context?style=flat&label=%E2%98%85&color=d97757) **Type:** MCP server · **Licence:** MIT
+
+Semantic code search for Claude Code. It indexes your codebase in a vector database and brings back only the parts that matter.
+
+- **Use it when:** Your codebase is too large for Claude to read file by file.
+- **Good to know:** The standard setup needs an OpenAI key and a Zilliz Cloud account, and parts of your code are sent to those services.
+- **Source:** [zilliztech/claude-context](https://github.com/zilliztech/claude-context)
+
+**Install**
+
+```bash
+claude mcp add claude-context -e OPENAI_API_KEY=<key> -e MILVUS_ADDRESS=<endpoint> -e MILVUS_TOKEN=<key> -- npx @zilliz/claude-context-mcp@latest
+```
+
+<a id="gsd-core"></a>
+
+### [GSD Core](https://github.com/open-gsd/gsd-core)
+
+![Stars](https://img.shields.io/github/stars/open-gsd/gsd-core?style=flat&label=%E2%98%85&color=d97757) **Type:** workflow kit · **Licence:** MIT
+
+Splits a project into phases and takes each one through discuss, plan, execute, verify and ship. Every executor starts with a fresh context, so quality holds up on long jobs.
+
+- **Use it when:** Claude loses track halfway through bigger projects.
+- **Good to know:** This is the active home of Get Shit Done. The old gsd-build repo is archived.
+- **Source:** [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)
+
+**Install**
+
+```bash
+npx @opengsd/gsd-core@latest
+```
+
 <a id="shadcn-improve"></a>
 
 ### [shadcn Improve](https://github.com/shadcn/improve)
@@ -2755,6 +3013,26 @@ Uses your strongest model to audit a codebase and write self-contained plans tha
 
 ```bash
 npx skills add shadcn/improve
+```
+
+<a id="ralph-for-claude-code"></a>
+
+### [Ralph for Claude Code](https://github.com/frankbria/ralph-claude-code)
+
+![Stars](https://img.shields.io/github/stars/frankbria/ralph-claude-code?style=flat&label=%E2%98%85&color=d97757) **Type:** CLI tool · **Licence:** MIT
+
+Runs Claude Code in a loop on your project and stops when the work looks finished, with rate limiting built in.
+
+- **Use it when:** You have a clear task list that Claude can work through unattended.
+- **Good to know:** Claude Code now has its own /goal command that covers part of this.
+- **Source:** [frankbria/ralph-claude-code](https://github.com/frankbria/ralph-claude-code)
+
+**Install**
+
+```bash
+git clone https://github.com/frankbria/ralph-claude-code.git
+cd ralph-claude-code
+./install.sh
 ```
 
 <a id="waza"></a>
@@ -2865,6 +3143,23 @@ Go skills covering style, performance, testing, concurrency and common libraries
 npx skills add https://github.com/samber/cc-skills-golang --all
 ```
 
+<a id="cc-sdd"></a>
+
+### [cc-sdd](https://github.com/gotalab/cc-sdd)
+
+![Stars](https://img.shields.io/github/stars/gotalab/cc-sdd?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** MIT
+
+Installs 17 skills for spec-driven development: requirements, design and tasks first, then implementation with a separate review of each task.
+
+- **Use it when:** You like the Kiro way of working and want it in Claude Code.
+- **Source:** [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd)
+
+**Install**
+
+```bash
+npx cc-sdd@latest
+```
+
 <a id="playwright-skill"></a>
 
 ### [Playwright Skill](https://github.com/lackeyjb/playwright-skill)
@@ -2933,24 +3228,6 @@ The skills Sentry's own engineers use, including commit, review, AGENTS.md and s
 npx skills add getsentry/skills
 ```
 
-<a id="atlas"></a>
-
-### [Atlas](https://github.com/papapitufo/atlas)
-
-![Stars](https://img.shields.io/github/stars/papapitufo/atlas?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
-
-Draws your codebase as nested boxes grouped by what the code does. Open a box to go deeper, view the real database tables and see what changed.
-
-- **Use it when:** You are new to a repo or want to see what an agent changed.
-- **Source:** [papapitufo/atlas](https://github.com/papapitufo/atlas)
-
-**Install**
-
-```bash
-/plugin marketplace add papapitufo/atlas
-/plugin install atlas@atlas
-```
-
 <a id="super-board"></a>
 
 ### [Super Board](https://github.com/EricTechPro/super-board)
@@ -2968,6 +3245,24 @@ Runs a GitHub Project board as a work queue: cards placed in Ready are built, te
 ```bash
 /plugin marketplace add EricTechPro/super-board
 /plugin install super-board@super-board
+```
+
+<a id="atlas"></a>
+
+### [Atlas](https://github.com/papapitufo/atlas)
+
+![Stars](https://img.shields.io/github/stars/papapitufo/atlas?style=flat&label=%E2%98%85&color=d97757) **Type:** plugin · **Licence:** MIT
+
+Draws your codebase as nested boxes grouped by what the code does. Open a box to go deeper, view the real database tables and see what changed.
+
+- **Use it when:** You are new to a repo or want to see what an agent changed.
+- **Source:** [papapitufo/atlas](https://github.com/papapitufo/atlas)
+
+**Install**
+
+```bash
+/plugin marketplace add papapitufo/atlas
+/plugin install atlas@atlas
 ```
 
 [↑ Back to top](#top)
@@ -3366,6 +3661,24 @@ Researches current sources, writes answer-first posts for Google and AI answers,
 ```bash
 /plugin marketplace add AgriciDaniel/claude-blog
 /plugin install claude-blog@agricidaniel-blog
+```
+
+<a id="seomator"></a>
+
+### [SEOmator](https://github.com/seo-skills/seo-audit-skill)
+
+![Stars](https://img.shields.io/github/stars/seo-skills/seo-audit-skill?style=flat&label=%E2%98%85&color=d97757) **Type:** CLI tool + skill · **Licence:** MIT
+
+Checks a website against several hundred SEO rules, including technical SEO, page speed, structured data and AI search readiness, and lists what to fix first.
+
+- **Use it when:** You want a repeatable audit of a whole site.
+- **Source:** [seo-skills/seo-audit-skill](https://github.com/seo-skills/seo-audit-skill)
+
+**Install**
+
+```bash
+npm install -g @seomator/seo-audit
+seomator skill install
 ```
 
 <a id="seo-audit"></a>
@@ -3773,6 +4086,42 @@ A list of skills and tools for making video with Claude, grouped by type, each w
 ```bash
 # Nothing to install, browse the list:
 # https://github.com/zhuyansen/awesome-claude-video-skills
+```
+
+<a id="build-with-claude"></a>
+
+### [Build with Claude](https://github.com/davepoon/buildwithclaude)
+
+![Stars](https://img.shields.io/github/stars/davepoon/buildwithclaude?style=flat&label=%E2%98%85&color=d97757) **Type:** collection · **Licence:** MIT
+
+A marketplace of Claude Code agents, commands, hooks and skills, plus a site for searching plugins from other marketplaces.
+
+- **Use it when:** You want to pick single agents or commands from a large catalogue.
+- **Good to know:** The community plugins it indexes come from many authors, so check them before installing.
+- **Source:** [davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude)
+
+**Install**
+
+```bash
+/plugin marketplace add davepoon/buildwithclaude
+/plugin install all-commands@buildwithclaude
+```
+
+<a id="softaworks-agent-toolkit"></a>
+
+### [Softaworks Agent Toolkit](https://github.com/softaworks/agent-toolkit)
+
+![Stars](https://img.shields.io/github/stars/softaworks/agent-toolkit?style=flat&label=%E2%98%85&color=d97757) **Type:** collection · **Licence:** MIT
+
+A curated set of skills for daily work with Claude Code: development, documentation, planning and professional writing.
+
+- **Use it when:** You want a small general-purpose set instead of a huge catalogue.
+- **Source:** [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit)
+
+**Install**
+
+```bash
+npx skills add softaworks/agent-toolkit
 ```
 
 [↑ Back to top](#top)
@@ -4257,6 +4606,24 @@ npm install
 
 ```bash
 npx skills add iart-ai/motion-skills
+```
+
+<a id="motionmaxxing"></a>
+
+### [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
+
+![Stars](https://img.shields.io/github/stars/Tejashmakwana/motionmaxxing?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** Apache-2.0
+
+Makes launch films, product promos and moving-text videos look designed, and checks the result against measured motion rules.
+
+- **Use it when:** Your AI-made videos look like moving slides.
+- **Good to know:** An early release. The bundled GSAP has its own licence.
+- **Source:** [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
+
+**Install**
+
+```bash
+git clone https://github.com/Tejashmakwana/motionmaxxing ~/.claude/skills/motionmaxxing
 ```
 
 <a id="collage-b-roll"></a>

@@ -425,6 +425,19 @@
           "note_tr": "Topluluk projesidir, resmi Google ürünü değildir. Yalnızca gereken izinleri ver."
         },
         {
+          "name": "Beads",
+          "repo": "gastownhall/beads",
+          "type": "CLI tool",
+          "license": "MIT",
+          "description": "A task tracker made for coding agents. Claude records tasks and what depends on what, so it can pick up long work in a new session.",
+          "description_tr": "Kodlama ajanları için yapılmış görev takipçisi. Claude işleri ve aralarındaki bağları kaydeder, uzun işe yeni oturumda kaldığı yerden devam eder.",
+          "use_when": "Your project takes many sessions and Claude keeps forgetting what is left.",
+          "use_when_tr": "Projen birçok oturum sürüyor ve Claude geriye ne kaldığını unutuyorsa.",
+          "install": "brew install beads\ncd your-project\nbd init\nbd setup claude",
+          "note": "bd init also edits AGENTS.md and adds hooks to your project.",
+          "note_tr": "bd init ayrıca AGENTS.md dosyasını düzenler ve projene hook ekler."
+        },
+        {
           "name": "Claude HUD",
           "repo": "jarrodwatts/claude-hud",
           "type": "plugin",
@@ -473,6 +486,17 @@
           "note_tr": "Canlı iş akışına dokunmadan önce değişiklikleri bir kopyada dene."
         },
         {
+          "name": "ccusage",
+          "repo": "ccusage/ccusage",
+          "type": "CLI tool",
+          "license": "MIT",
+          "description": "Shows how many tokens you used in Claude Code and what they would cost, by day, month or session, from the logs on your computer.",
+          "description_tr": "Claude Code'da kaç token kullandığını ve maliyet karşılığını bilgisayarındaki kayıtlardan gün, ay ya da oturum olarak gösterir.",
+          "use_when": "You want to know where your Claude Code usage goes.",
+          "use_when_tr": "Claude Code kullanımının nereye gittiğini bilmek istiyorsan.",
+          "install": "npx ccusage@latest"
+        },
+        {
           "name": "Agent Skills for Context Engineering",
           "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
           "type": "collection",
@@ -504,6 +528,41 @@
           "use_when": "You repeat a multi-step process and want it reliable.",
           "use_when_tr": "Çok adımlı bir işi tekrarlıyor ve güvenilir olsun istiyorsan.",
           "install": "npx skills add RinDig/icm-architect"
+        },
+        {
+          "name": "Desktop Commander",
+          "repo": "wonderwhy-er/DesktopCommanderMCP",
+          "type": "MCP server",
+          "license": "MIT",
+          "description": "Lets the Claude desktop app run terminal commands, search your disk and edit files.",
+          "description_tr": "Claude masaüstü uygulamasının terminal komutu çalıştırmasını, diskte arama yapmasını ve dosya düzenlemesini sağlar.",
+          "use_when": "You use the desktop app and want it to work on local files.",
+          "use_when_tr": "Masaüstü uygulamasını kullanıyor ve yerel dosyalarla çalışmasını istiyorsan.",
+          "install": "npx @wonderwhy-er/desktop-commander@latest setup",
+          "note": "It gives Claude broad access to your computer. Limit the allowed folders and review commands. Telemetry is optional.",
+          "note_tr": "Claude'a bilgisayarında geniş erişim verir. İzinli klasörleri sınırla ve komutları kontrol et. Telemetri isteğe bağlıdır."
+        },
+        {
+          "name": "Claude Squad",
+          "repo": "smtg-ai/claude-squad",
+          "type": "CLI tool",
+          "license": "AGPL-3.0",
+          "description": "A terminal app for running several Claude Code sessions side by side, each in its own git workspace so they do not collide.",
+          "description_tr": "Birkaç Claude Code oturumunu yan yana çalıştıran terminal uygulaması. Her biri kendi git alanında çalışır, birbirine karışmaz.",
+          "use_when": "You want to work on several tasks at the same time.",
+          "use_when_tr": "Aynı anda birkaç iş yürütmek istiyorsan.",
+          "install": "brew install claude-squad\nln -s \"$(brew --prefix)/bin/claude-squad\" \"$(brew --prefix)/bin/cs\""
+        },
+        {
+          "name": "CCPM",
+          "repo": "automazeio/ccpm",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Project management for Claude: turns an idea into a requirements document, then into GitHub issues that agents can work on in parallel.",
+          "description_tr": "Claude için proje yönetimi: fikri gereksinim dokümanına, sonra da ajanların paralel çalışabileceği GitHub issue'larına dönüştürür.",
+          "use_when": "You plan work in GitHub Issues and want every change traceable.",
+          "use_when_tr": "İşlerini GitHub Issues'ta planlıyor ve her değişikliğin izlenebilir olmasını istiyorsan.",
+          "install": "git clone https://github.com/automazeio/ccpm.git\nmkdir -p .claude/skills\ncp -r ccpm/skill/ccpm .claude/skills/"
         },
         {
           "name": "Autoresearch",
@@ -695,17 +754,6 @@
           "install": "npx skills add jakubkrehel/skills"
         },
         {
-          "name": "Pixel FX",
-          "repo": "patch-gg/pixelfx",
-          "type": "plugin",
-          "license": "MIT",
-          "description": "244 pixel art effects such as fire, magic and explosions, each a small piece of code, plus a skill that makes new ones.",
-          "description_tr": "Ateş, büyü ve patlama gibi 244 piksel efekti, her biri küçük bir kod parçası. Yenisini yapan bir skill de içerir.",
-          "use_when": "You build a retro game or a playful site.",
-          "use_when_tr": "Retro oyun ya da eğlenceli bir site yapıyorsan.",
-          "install": "/plugin marketplace add patch-gg/pixelfx\n/plugin install pixelfx@pixelfx"
-        },
-        {
           "name": "MengTo Skills",
           "repo": "MengTo/Skills",
           "type": "collection",
@@ -715,6 +763,17 @@
           "use_when": "You want a showpiece effect with a working example behind it.",
           "use_when_tr": "Çalışan bir örneğe dayanan gösterişli bir efekt istiyorsan.",
           "install": "npx skills add MengTo/Skills"
+        },
+        {
+          "name": "Pixel FX",
+          "repo": "patch-gg/pixelfx",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "244 pixel art effects such as fire, magic and explosions, each a small piece of code, plus a skill that makes new ones.",
+          "description_tr": "Ateş, büyü ve patlama gibi 244 piksel efekti, her biri küçük bir kod parçası. Yenisini yapan bir skill de içerir.",
+          "use_when": "You build a retro game or a playful site.",
+          "use_when_tr": "Retro oyun ya da eğlenceli bir site yapıyorsan.",
+          "install": "/plugin marketplace add patch-gg/pixelfx\n/plugin install pixelfx@pixelfx"
         },
         {
           "name": "Apple Design",
@@ -1039,17 +1098,6 @@
           "note_tr": "Claude uygulamasında da çalışır, repodaki zip dosyasını yükle."
         },
         {
-          "name": "Excalidraw Diagram",
-          "repo": "coleam00/excalidraw-diagram-skill",
-          "type": "skill",
-          "license": "Not stated",
-          "description": "Creates Excalidraw diagrams that argue a point visually, then renders and checks its own result.",
-          "description_tr": "Bir fikri görsel olarak savunan Excalidraw diyagramları çizer, sonucu görüntüleyip kendisi kontrol eder.",
-          "use_when": "You like the hand-drawn Excalidraw look.",
-          "use_when_tr": "Excalidraw'un elle çizilmiş havasını seviyorsan.",
-          "install": "git clone https://github.com/coleam00/excalidraw-diagram-skill.git\ncp -r excalidraw-diagram-skill .claude/skills/excalidraw-diagram"
-        },
-        {
           "name": "Teardown",
           "repo": "elvarofficial/teardown",
           "type": "skill",
@@ -1061,6 +1109,17 @@
           "install": "npx skills add elvarofficial/teardown -g -a claude-code",
           "note": "Needs Node.js 20 or later.",
           "note_tr": "Node.js 20 ya da üstü gerekir."
+        },
+        {
+          "name": "Excalidraw Diagram",
+          "repo": "coleam00/excalidraw-diagram-skill",
+          "type": "skill",
+          "license": "Not stated",
+          "description": "Creates Excalidraw diagrams that argue a point visually, then renders and checks its own result.",
+          "description_tr": "Bir fikri görsel olarak savunan Excalidraw diyagramları çizer, sonucu görüntüleyip kendisi kontrol eder.",
+          "use_when": "You like the hand-drawn Excalidraw look.",
+          "use_when_tr": "Excalidraw'un elle çizilmiş havasını seviyorsan.",
+          "install": "git clone https://github.com/coleam00/excalidraw-diagram-skill.git\ncp -r excalidraw-diagram-skill .claude/skills/excalidraw-diagram"
         },
         {
           "name": "Pretty Mermaid",
@@ -1248,6 +1307,19 @@
           "install": "git clone https://github.com/AgriciDaniel/claude-youtube.git\ncp -r claude-youtube/skills/claude-youtube ~/.claude/skills/claude-youtube",
           "note": "Live channel data needs a YouTube API key.",
           "note_tr": "Canlı kanal verisi için YouTube API anahtarı gerekir."
+        },
+        {
+          "name": "Instagram Skills",
+          "repo": "sergebulaev/instagram-skills",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Nine Instagram skills for captions, Reels hooks, carousels, hashtags and a weekly content plan. You approve each draft before it goes out.",
+          "description_tr": "Açıklama, Reels girişi, carousel, hashtag ve haftalık içerik planı için dokuz Instagram skill'i. Her taslak yayınlanmadan önce onayından geçer.",
+          "use_when": "You run an Instagram account and want help planning and writing.",
+          "use_when_tr": "Instagram hesabı yönetiyor, planlama ve yazımda yardım istiyorsan.",
+          "install": "/plugin marketplace add sergebulaev/instagram-skills\n/plugin install instagram-skills@instagram-skills",
+          "note": "Direct publishing uses Publora and niche research uses Apify. Both are outside services.",
+          "note_tr": "Doğrudan paylaşım Publora, niş araştırması Apify ile çalışır. İkisi de dış servistir."
         }
       ]
     },
@@ -1359,6 +1431,19 @@
           "use_when": "Your app is live but nobody finds it.",
           "use_when_tr": "Uygulaman yayında ama kimse bulamıyorsa.",
           "install": "/plugin marketplace add appeeky/aso-skills\n/plugin install aso-skills@aso-skills"
+        },
+        {
+          "name": "NB3 Pixel Craft",
+          "repo": "cayden970207/nb3-pixel-craft",
+          "type": "skill",
+          "license": "MIT, art CC0",
+          "description": "Creates pixel-art characters, pets, places and outfits for a 2D game from a description, with walking and everyday animations.",
+          "description_tr": "2D oyun için tariften piksel sanatı karakter, hayvan, mekân ve kıyafet üretir, yürüme ve günlük hareket animasyonları ekler.",
+          "use_when": "You are making a pixel game and cannot draw.",
+          "use_when_tr": "Piksel oyun yapıyor ve çizim bilmiyorsan.",
+          "install": "npx skills add cayden970207/nb3-pixel-craft",
+          "note": "Painted pictures need access to Google's Nano Banana image model, which may cost money. Screenshots of the author's game are not free to reuse.",
+          "note_tr": "Çizim görseller Google'ın Nano Banana modeline erişim ister, bu ücretli olabilir. Yazarın kendi oyununa ait ekran görüntüleri serbest kullanıma açık değil."
         },
         {
           "name": "React Native Skills (Callstack)",
@@ -1776,6 +1861,19 @@
           "install": "npx skills add alibaba/open-code-review"
         },
         {
+          "name": "BMad Method",
+          "repo": "bmad-code-org/BMAD-METHOD",
+          "type": "skill",
+          "license": "MIT",
+          "description": "An agile way of building software with AI. Specialist agents help you go from idea to spec, architecture and code, and small changes skip the ceremony.",
+          "description_tr": "Yapay zekâ ile çevik yazılım geliştirme yöntemi. Uzman ajanlar fikirden tanıma, mimariye ve koda geçmene yardım eder, küçük değişikliklerde uzun süreci atlar.",
+          "use_when": "You are building something larger and want decisions written down before coding.",
+          "use_when_tr": "Büyükçe bir proje yapıyor ve kodlamadan önce kararların yazılı olmasını istiyorsan.",
+          "install": "npx bmad-method",
+          "note": "Needs Node.js 22 or newer, Git and uv.",
+          "note_tr": "Node.js 22 ya da daha yenisi, Git ve uv gerekir."
+        },
+        {
           "name": "Agent Browser",
           "repo": "vercel-labs/agent-browser",
           "type": "skill + CLI",
@@ -1785,6 +1883,19 @@
           "use_when": "Claude has to test or use a website.",
           "use_when_tr": "Claude'un bir siteyi test etmesi ya da kullanması gerekiyorsa.",
           "install": "npx skills add vercel-labs/agent-browser\nnpm install -g agent-browser\nagent-browser install"
+        },
+        {
+          "name": "oh-my-claudecode",
+          "repo": "Yeachan-Heo/oh-my-claudecode",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Multi-agent orchestration for Claude Code: it splits a job among several specialised agents that work as a team.",
+          "description_tr": "Claude Code için çok ajanlı çalışma düzeni: işi, ekip olarak çalışan uzman ajanlara böler.",
+          "use_when": "A task is big enough to share among several agents.",
+          "use_when_tr": "İş, birkaç ajana bölünecek kadar büyükse.",
+          "install": "/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-claudecode\n/plugin install oh-my-claudecode",
+          "note": "Enter the two commands one at a time. Running many agents uses more tokens.",
+          "note_tr": "İki komutu ayrı ayrı gir. Çok ajan çalıştırmak daha fazla token harcar."
         },
         {
           "name": "Rattle",
@@ -1800,6 +1911,32 @@
           "note_tr": "Kendi README'sine göre bakımı yapılmıyor, güvenlik denetiminden geçmedi ve üretim için uygun değil. Yalnızca `anthropics` reposunu kullan; benzer adlı kopyalar var."
         },
         {
+          "name": "Serena",
+          "repo": "oraios/serena",
+          "type": "MCP server",
+          "license": "GPL-3.0 and MIT",
+          "description": "Gives Claude IDE-like tools for finding, editing and refactoring code by symbol instead of by line, which helps in large projects.",
+          "description_tr": "Claude'a IDE benzeri araçlar verir: kodu satır yerine sembol üzerinden bulur, düzenler ve yeniden yapılandırır. Büyük projelerde işe yarar.",
+          "use_when": "Claude spends too long searching through a large codebase.",
+          "use_when_tr": "Claude büyük bir kod tabanında arama yaparken çok zaman harcıyorsa.",
+          "install": "uv tool install -p 3.13 serena-agent\nserena init",
+          "note": "Connect it to Claude Code afterwards by following the client guide linked in its README.",
+          "note_tr": "Ardından README'deki istemci rehberini izleyerek Claude Code'a bağla."
+        },
+        {
+          "name": "Repomix",
+          "repo": "yamadashy/repomix",
+          "type": "CLI tool + plugin",
+          "license": "MIT",
+          "description": "Packs a whole repository into one file that Claude can read. It also runs as an MCP server and has its own Claude Code plugins.",
+          "description_tr": "Bir reponun tamamını Claude'un okuyabileceği tek dosyada toplar. MCP sunucusu olarak da çalışır, kendi Claude Code eklentileri vardır.",
+          "use_when": "You want to ask about a full codebase in the Claude app or explore someone else's repo.",
+          "use_when_tr": "Claude uygulamasında tüm bir kod tabanı hakkında soru sormak ya da başkasının reposunu incelemek istiyorsan.",
+          "install": "npx repomix@latest",
+          "note": "Check the packed file for secrets before you share it.",
+          "note_tr": "Oluşan dosyayı paylaşmadan önce gizli bilgi var mı diye bak."
+        },
+        {
           "name": "Compound Engineering",
           "repo": "EveryInc/compound-engineering-plugin",
           "type": "plugin",
@@ -1809,6 +1946,17 @@
           "use_when": "You work on the same codebase for months.",
           "use_when_tr": "Aynı kod tabanında aylarca çalışıyorsan.",
           "install": "/plugin marketplace add EveryInc/compound-engineering-plugin\n/plugin install compound-engineering"
+        },
+        {
+          "name": "SuperClaude",
+          "repo": "SuperClaude-Org/SuperClaude_Framework",
+          "type": "framework",
+          "license": "MIT",
+          "description": "Adds 30 slash commands, specialist agents and working modes to Claude Code, from brainstorming to deployment.",
+          "description_tr": "Claude Code'a beyin fırtınasından yayına kadar 30 komut, uzman ajanlar ve çalışma modları ekler.",
+          "use_when": "You want ready-made commands for the whole development cycle.",
+          "use_when_tr": "Geliştirme sürecinin tamamı için hazır komutlar istiyorsan.",
+          "install": "pipx install superclaude\nsuperclaude install"
         },
         {
           "name": "Rust Anything",
@@ -1846,6 +1994,32 @@
           "install": "/plugin marketplace add jeffallan/claude-skills\n/plugin install fullstack-dev-skills@fullstack-dev-skills"
         },
         {
+          "name": "Claude Context",
+          "repo": "zilliztech/claude-context",
+          "type": "MCP server",
+          "license": "MIT",
+          "description": "Semantic code search for Claude Code. It indexes your codebase in a vector database and brings back only the parts that matter.",
+          "description_tr": "Claude Code için anlamsal kod araması. Kod tabanını bir vektör veritabanında indeksler ve yalnızca ilgili kısımları getirir.",
+          "use_when": "Your codebase is too large for Claude to read file by file.",
+          "use_when_tr": "Kod tabanın Claude'un dosya dosya okuyamayacağı kadar büyükse.",
+          "install": "claude mcp add claude-context -e OPENAI_API_KEY=<key> -e MILVUS_ADDRESS=<endpoint> -e MILVUS_TOKEN=<key> -- npx @zilliz/claude-context-mcp@latest",
+          "note": "The standard setup needs an OpenAI key and a Zilliz Cloud account, and parts of your code are sent to those services.",
+          "note_tr": "Standart kurulum OpenAI anahtarı ve Zilliz Cloud hesabı ister, kodunun parçaları bu servislere gönderilir."
+        },
+        {
+          "name": "GSD Core",
+          "repo": "open-gsd/gsd-core",
+          "type": "workflow kit",
+          "license": "MIT",
+          "description": "Splits a project into phases and takes each one through discuss, plan, execute, verify and ship. Every executor starts with a fresh context, so quality holds up on long jobs.",
+          "description_tr": "Projeyi aşamalara böler ve her birini konuş, planla, uygula, doğrula, yayınla adımlarından geçirir. Her uygulayıcı temiz bağlamla başlar, uzun işlerde kalite düşmez.",
+          "use_when": "Claude loses track halfway through bigger projects.",
+          "use_when_tr": "Claude büyük projelerin ortasında ipin ucunu kaçırıyorsa.",
+          "install": "npx @opengsd/gsd-core@latest",
+          "note": "This is the active home of Get Shit Done. The old gsd-build repo is archived.",
+          "note_tr": "Get Shit Done projesinin güncel adresi budur. Eski gsd-build reposu arşivlendi."
+        },
+        {
           "name": "shadcn Improve",
           "repo": "shadcn/improve",
           "type": "skill",
@@ -1855,6 +2029,19 @@
           "use_when": "You want good refactoring plans without paying top price for every edit.",
           "use_when_tr": "Her düzenlemeye en yüksek ücreti ödemeden iyi iyileştirme planları istiyorsan.",
           "install": "npx skills add shadcn/improve"
+        },
+        {
+          "name": "Ralph for Claude Code",
+          "repo": "frankbria/ralph-claude-code",
+          "type": "CLI tool",
+          "license": "MIT",
+          "description": "Runs Claude Code in a loop on your project and stops when the work looks finished, with rate limiting built in.",
+          "description_tr": "Claude Code'u projende döngü hâlinde çalıştırır, iş bitmiş görününce durur. Hız sınırlaması içinde gelir.",
+          "use_when": "You have a clear task list that Claude can work through unattended.",
+          "use_when_tr": "Claude'un başında durmadan yapabileceği net bir iş listen varsa.",
+          "install": "git clone https://github.com/frankbria/ralph-claude-code.git\ncd ralph-claude-code\n./install.sh",
+          "note": "Claude Code now has its own /goal command that covers part of this.",
+          "note_tr": "Claude Code'un kendi /goal komutu artık bunun bir kısmını karşılıyor."
         },
         {
           "name": "Waza",
@@ -1927,6 +2114,17 @@
           "install": "npx skills add https://github.com/samber/cc-skills-golang --all"
         },
         {
+          "name": "cc-sdd",
+          "repo": "gotalab/cc-sdd",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Installs 17 skills for spec-driven development: requirements, design and tasks first, then implementation with a separate review of each task.",
+          "description_tr": "Tanım odaklı geliştirme için 17 skill kurar: önce gereksinim, tasarım ve görevler, sonra her görevi ayrıca incelenen uygulama aşaması.",
+          "use_when": "You like the Kiro way of working and want it in Claude Code.",
+          "use_when_tr": "Kiro tarzı çalışmayı seviyor ve Claude Code'da da istiyorsan.",
+          "install": "npx cc-sdd@latest"
+        },
+        {
           "name": "Playwright Skill",
           "repo": "lackeyjb/playwright-skill",
           "type": "skill",
@@ -1971,17 +2169,6 @@
           "install": "npx skills add getsentry/skills"
         },
         {
-          "name": "Atlas",
-          "repo": "papapitufo/atlas",
-          "type": "plugin",
-          "license": "MIT",
-          "description": "Draws your codebase as nested boxes grouped by what the code does. Open a box to go deeper, view the real database tables and see what changed.",
-          "description_tr": "Kod tabanını, kodun ne yaptığına göre gruplanmış iç içe kutular olarak çizer. Kutuyu açıp derine inebilir, gerçek veritabanı tablolarını ve değişen yerleri görebilirsin.",
-          "use_when": "You are new to a repo or want to see what an agent changed.",
-          "use_when_tr": "Bir repoyu yeni tanıyorsan ya da ajanın neyi değiştirdiğini görmek istiyorsan.",
-          "install": "/plugin marketplace add papapitufo/atlas\n/plugin install atlas@atlas"
-        },
-        {
           "name": "Super Board",
           "repo": "EricTechPro/super-board",
           "type": "plugin",
@@ -1993,6 +2180,17 @@
           "install": "/plugin marketplace add EricTechPro/super-board\n/plugin install super-board@super-board",
           "note": "It works autonomously and needs the gh CLI with access to your boards and repos. Try it on a test repo first.",
           "note_tr": "Kendi başına çalışır ve panolarına ve repolarına erişimi olan gh CLI ister. Önce bir deneme reposunda dene."
+        },
+        {
+          "name": "Atlas",
+          "repo": "papapitufo/atlas",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Draws your codebase as nested boxes grouped by what the code does. Open a box to go deeper, view the real database tables and see what changed.",
+          "description_tr": "Kod tabanını, kodun ne yaptığına göre gruplanmış iç içe kutular olarak çizer. Kutuyu açıp derine inebilir, gerçek veritabanı tablolarını ve değişen yerleri görebilirsin.",
+          "use_when": "You are new to a repo or want to see what an agent changed.",
+          "use_when_tr": "Bir repoyu yeni tanıyorsan ya da ajanın neyi değiştirdiğini görmek istiyorsan.",
+          "install": "/plugin marketplace add papapitufo/atlas\n/plugin install atlas@atlas"
         }
       ]
     },
@@ -2278,6 +2476,17 @@
           "install": "/plugin marketplace add AgriciDaniel/claude-blog\n/plugin install claude-blog@agricidaniel-blog"
         },
         {
+          "name": "SEOmator",
+          "repo": "seo-skills/seo-audit-skill",
+          "type": "CLI tool + skill",
+          "license": "MIT",
+          "description": "Checks a website against several hundred SEO rules, including technical SEO, page speed, structured data and AI search readiness, and lists what to fix first.",
+          "description_tr": "Web sitesini teknik SEO, sayfa hızı, yapılandırılmış veri ve yapay zekâ aramasına uygunluk dahil birkaç yüz SEO kuralına göre denetler, önce neyi düzelteceğini sıralar.",
+          "use_when": "You want a repeatable audit of a whole site.",
+          "use_when_tr": "Bir sitenin tamamı için tekrarlanabilir bir denetim istiyorsan.",
+          "install": "npm install -g @seomator/seo-audit\nseomator skill install"
+        },
+        {
           "name": "SEO Audit",
           "repo": "JeffLi1993/seo-audit-skill",
           "type": "skill",
@@ -2548,6 +2757,30 @@
           "use_when": "You are choosing between video skills.",
           "use_when_tr": "Video skill'leri arasında seçim yapıyorsan.",
           "install": "# Nothing to install, browse the list:\n# https://github.com/zhuyansen/awesome-claude-video-skills"
+        },
+        {
+          "name": "Build with Claude",
+          "repo": "davepoon/buildwithclaude",
+          "type": "collection",
+          "license": "MIT",
+          "description": "A marketplace of Claude Code agents, commands, hooks and skills, plus a site for searching plugins from other marketplaces.",
+          "description_tr": "Claude Code ajanları, komutları, hook'ları ve skill'lerinden oluşan bir pazar yeri. Başka pazar yerlerindeki eklentileri aramak için sitesi de var.",
+          "use_when": "You want to pick single agents or commands from a large catalogue.",
+          "use_when_tr": "Geniş bir katalogdan tek tek ajan ya da komut seçmek istiyorsan.",
+          "install": "/plugin marketplace add davepoon/buildwithclaude\n/plugin install all-commands@buildwithclaude",
+          "note": "The community plugins it indexes come from many authors, so check them before installing.",
+          "note_tr": "Listelediği topluluk eklentileri birçok farklı kişiden gelir, kurmadan önce kontrol et."
+        },
+        {
+          "name": "Softaworks Agent Toolkit",
+          "repo": "softaworks/agent-toolkit",
+          "type": "collection",
+          "license": "MIT",
+          "description": "A curated set of skills for daily work with Claude Code: development, documentation, planning and professional writing.",
+          "description_tr": "Claude Code ile günlük işler için seçilmiş skill'ler: geliştirme, dokümantasyon, planlama ve profesyonel yazım.",
+          "use_when": "You want a small general-purpose set instead of a huge catalogue.",
+          "use_when_tr": "Dev bir katalog yerine küçük, genel amaçlı bir set istiyorsan.",
+          "install": "npx skills add softaworks/agent-toolkit"
         }
       ]
     },
@@ -2878,6 +3111,19 @@
           "use_when": "You want several motion styles in one place.",
           "use_when_tr": "Birçok hareket stilini tek yerde istiyorsan.",
           "install": "npx skills add iart-ai/motion-skills"
+        },
+        {
+          "name": "motionmaxxing",
+          "repo": "Tejashmakwana/motionmaxxing",
+          "type": "skill",
+          "license": "Apache-2.0",
+          "description": "Makes launch films, product promos and moving-text videos look designed, and checks the result against measured motion rules.",
+          "description_tr": "Lansman filmi, ürün tanıtımı ve hareketli yazı videolarının tasarlanmış görünmesini sağlar, sonucu ölçülebilir hareket kurallarıyla kontrol eder.",
+          "use_when": "Your AI-made videos look like moving slides.",
+          "use_when_tr": "Yapay zekâ ile yaptığın videolar hareketli slayt gibi duruyorsa.",
+          "install": "git clone https://github.com/Tejashmakwana/motionmaxxing ~/.claude/skills/motionmaxxing",
+          "note": "An early release. The bundled GSAP has its own licence.",
+          "note_tr": "Erken sürüm. İçindeki GSAP'ın kendi lisansı var."
         },
         {
           "name": "Collage B-Roll",
