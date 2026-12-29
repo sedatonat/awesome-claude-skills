@@ -4,9 +4,9 @@
 
 [English](README.md) · **Türkçe**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-274-d97757) [![Stars](https://img.shields.io/github/stars/sedatonat/awesome-claude-skills?style=social)](https://github.com/sedatonat/awesome-claude-skills/stargazers)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-275-d97757) [![Stars](https://img.shields.io/github/stars/sedatonat/awesome-claude-skills?style=social)](https://github.com/sedatonat/awesome-claude-skills/stargazers)
 
-**16 kategoride 274 Claude skill'i, eklentisi ve aracı. Her birinin orijinal repo bağlantısı, sade açıklaması ve kurulum komutu burada.**
+**16 kategoride 275 Claude skill'i, eklentisi ve aracı. Her birinin orijinal repo bağlantısı, sade açıklaması ve kurulum komutu burada.**
 
 İyi Claude skill'leri GitHub'a ve sosyal medyaya dağılmış durumda, kopyaları da aslıyla karıştırmak kolay. Bu liste her zaman **orijinal kaynağa** bağlantı verir, skill'in ne yaptığını ve ne zaman işe yaradığını anlatır; lisans kısıtı, API anahtarı gibi sürprizleri kurmadan önce söyler.
 
@@ -18,7 +18,7 @@
 |---|---|
 | 🧊 **[3D](#3d)** | [Blender MCP](#blender-mcp) · [Blender Skills](#blender-skills) · [Three.js Skills](#three-js-skills) · [KiCAD MCP Server](#kicad-mcp-server) · [Blender Anything](#blender-anything) · [CozyClay](#cozyclay) · [Shader Skills](#shader-skills) |
 | 💼 **[İş, Finans ve Kariyer](#business)** | [Career Ops](#career-ops) · [AI Job Search](#ai-job-search) · [Financial Services (Anthropic)](#financial-services-anthropic) · [PM Skills](#pm-skills) · [Trading Skills](#trading-skills) · [Claude for Legal (Anthropic)](#claude-for-legal-anthropic) · [Product Manager Skills](#product-manager-skills) · [Founder Skill](#founder-skill) · [Resume Skills](#resume-skills) · [AI Legal Claude](#ai-legal-claude) · [Paywall Expert](#paywall-expert) · [Power BI Agentic Development](#power-bi-agentic-development) |
-| 🤖 **[Claude Verimlilik ve Ajanlar](#productivity)** | [Superpowers](#superpowers) · [ECC](#ecc) · [Agency Agents](#agency-agents) · [Graphify](#graphify) · [Caveman](#caveman) · [Agent Reach](#agent-reach) · [Claude Mem](#claude-mem) · [RTK](#rtk) · [Ruflo](#ruflo) · [Headroom](#headroom) · [I Have ADHD](#i-have-adhd) · [Context Mode](#context-mode) · [Knowledge Work Plugins](#knowledge-work-plugins) · [Google Workspace CLI](#google-workspace-cli) · [Beads](#beads) · [Claude HUD](#claude-hud) · [Planning with Files](#planning-with-files) · [Task Master](#task-master) · [n8n MCP](#n8n-mcp) · [ccusage](#ccusage) · [Agent Skills for Context Engineering](#agent-skills-for-context-engineering) · [Prompt Master](#prompt-master) · [ICM Architect](#icm-architect) · [ccstatusline](#ccstatusline) · [Desktop Commander](#desktop-commander) · [Claude Squad](#claude-squad) · [CCPM](#ccpm) · [Autoresearch](#autoresearch) · [n8n Skills](#n8n-skills) · [memsearch](#memsearch) · [Prompt Improver](#prompt-improver) · [Obsidian Claude PKM](#obsidian-claude-pkm) · [Clipy Screen Recorder](#clipy-screen-recorder) |
+| 🤖 **[Claude Verimlilik ve Ajanlar](#productivity)** | [Superpowers](#superpowers) · [ECC](#ecc) · [Skill Creator](#skill-creator) · [Agency Agents](#agency-agents) · [Graphify](#graphify) · [Caveman](#caveman) · [Agent Reach](#agent-reach) · [Claude Mem](#claude-mem) · [RTK](#rtk) · [Ruflo](#ruflo) · [Headroom](#headroom) · [I Have ADHD](#i-have-adhd) · [Context Mode](#context-mode) · [Knowledge Work Plugins](#knowledge-work-plugins) · [Google Workspace CLI](#google-workspace-cli) · [Beads](#beads) · [Claude HUD](#claude-hud) · [Planning with Files](#planning-with-files) · [Task Master](#task-master) · [n8n MCP](#n8n-mcp) · [ccusage](#ccusage) · [Agent Skills for Context Engineering](#agent-skills-for-context-engineering) · [Prompt Master](#prompt-master) · [ICM Architect](#icm-architect) · [ccstatusline](#ccstatusline) · [Desktop Commander](#desktop-commander) · [Claude Squad](#claude-squad) · [CCPM](#ccpm) · [Autoresearch](#autoresearch) · [n8n Skills](#n8n-skills) · [memsearch](#memsearch) · [Prompt Improver](#prompt-improver) · [Obsidian Claude PKM](#obsidian-claude-pkm) · [Clipy Screen Recorder](#clipy-screen-recorder) |
 | 🎨 **[Tasarım ve Arayüz](#design)** | [UI UX Pro Max](#ui-ux-pro-max) · [Awesome DESIGN.md](#awesome-design-md) · [Taste](#taste) · [Impeccable](#impeccable) · [Hallmark](#hallmark) · [Emil Kowalski Skills](#emil-kowalski-skills) · [Unslop](#unslop) · [Huashu Design](#huashu-design) · [Modern Web Guidance](#modern-web-guidance) · [Stitch Skills](#stitch-skills) · [Garden Skills](#garden-skills) · [Jakub Krehel Skills](#jakub-krehel-skills) · [MengTo Skills](#mengto-skills) · [Pixel FX](#pixel-fx) · [Apple Design](#apple-design) · [Transitions.dev](#transitions-dev) · [21st MCP (Magic MCP)](#21st-mcp-magic-mcp) · [Hairline](#hairline) · [Designer Skills](#designer-skills) · [Figwright](#figwright) · [Line-Art Animation](#line-art-animation) · [Material 3 Skill](#material-3-skill) · [Banana Claude](#banana-claude) · [Icon Design](#icon-design) |
 | 📄 **[Doküman ve İçerik](#documents)** | [MarkItDown](#markitdown) · [Archify](#archify) · [PPT Master](#ppt-master) · [Humanizer](#humanizer) · [Diagram Design](#diagram-design) · [Obsidian Skills](#obsidian-skills) · [Craft Anything](#craft-anything) · [Astryx](#astryx) · [Frontend Slides](#frontend-slides) · [Anatomy](#anatomy) · [Guizang PPT](#guizang-ppt) · [Baoyu Skills](#baoyu-skills) · [Claude Obsidian](#claude-obsidian) · [Kami](#kami) · [Visual Explainer](#visual-explainer) · [HTML PPT Studio](#html-ppt-studio) · [Architecture Diagram Generator](#architecture-diagram-generator) · [Teardown](#teardown) · [Excalidraw Diagram](#excalidraw-diagram) · [Excel MCP Server](#excel-mcp-server) · [Pretty Mermaid](#pretty-mermaid) · [SlopMonster](#slopmonster) · [slides-grab](#slides-grab) · [Video to Markdown](#video-to-markdown) |
 | 🌐 **[Alan Adı ve Marka](#domains)** | [Domain Name Brainstormer](#domain-name-brainstormer) · [Logo Design](#logo-design) · [ChatDomain Researcher](#chatdomain-researcher) |
@@ -45,7 +45,7 @@ Yeni mi başlıyorsun? Buradan başla. Sıralama eklenme anındaki duruma göre,
 | 4 | [ECC](#ecc) | ![Stars](https://img.shields.io/github/stars/affaan-m/ECC?style=flat&label=%E2%98%85&color=d97757) | Ajanlar için geniş bir mühendislik araç kutusu: planlama, inceleme, test, güvenlik, doküman ve veri için 72 ajan ve 328 skill; ayrıca hook'lar, kurallar, kalıcı hafıza ve AgentShield güvenlik taraması. |
 | 5 | [Karpathy Guidelines](#karpathy-guidelines) | ![Stars](https://img.shields.io/github/stars/multica-ai/andrej-karpathy-skills?style=flat&label=%E2%98%85&color=d97757) | Andrej Karpathy'nin kod modellerinin nerede hata yaptığına dair notlarından çıkarılmış kısa bir kural seti: önce düşün, basit tut, yalnızca gerekeni değiştir, ölçülebilir hedefe çalış. |
 | 6 | [Ponytail](#ponytail) | ![Stars](https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat&label=%E2%98%85&color=d97757) | Ajanı odadaki en tembel kıdemli geliştirici gibi düşündürür: var olanı kullan, sorunu çözen en az kodu yaz, gerisini atla. |
-| 7 | [Anthropic Skills](#anthropic-skills) | ![Stars](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=%E2%98%85&color=d97757) | Anthropic'in resmi örnekleri. |
+| 7 | [Skill Creator](#skill-creator) | ![Stars](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=%E2%98%85&color=d97757) | Anthropic'in skill yazma skill'i. |
 | 8 | [MarkItDown](#markitdown) | ![Stars](https://img.shields.io/github/stars/microsoft/markitdown?style=flat&label=%E2%98%85&color=d97757) | Microsoft'un PDF, Word, PowerPoint, Excel ve diğer biçimleri modelin okuyabileceği temiz Markdown'a çeviren aracı. |
 | 9 | [Agency Agents](#agency-agents) | ![Stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=flat&label=%E2%98%85&color=d97757) | Frontend geliştiriciden topluluk yöneticisine geniş bir ajan rolü seti. |
 | 10 | [UI UX Pro Max](#ui-ux-pro-max) | ![Stars](https://img.shields.io/github/stars/nextlevelbuilder/ui-ux-pro-max-skill?style=flat&label=%E2%98%85&color=d97757) | 80 arayüz stili içeren aranabilir bir tasarım kütüphanesi. |
@@ -480,6 +480,23 @@ Ajanlar için geniş bir mühendislik araç kutusu: planlama, inceleme, test, g�
 
 ```bash
 npx ecc-universal setup
+```
+
+<a id="skill-creator"></a>
+
+### [Skill Creator](https://github.com/anthropics/skills/tree/HEAD/skills/skill-creator)
+
+![Stars](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill · **Lisans:** Apache-2.0
+
+Anthropic'in skill yazma skill'i. Ne istediğini anlatırsın, Claude skill'i yazar, dener ve seninle birlikte geliştirir.
+
+- **Ne zaman kullanılır:** Aynı talimatları sık sık tekrarlıyor ve bunları kendi skill'ine dönüştürmek istiyorsan.
+- **Kaynak:** [anthropics/skills/skills/skill-creator](https://github.com/anthropics/skills/tree/HEAD/skills/skill-creator)
+
+**Kurulum**
+
+```bash
+npx skills add anthropics/skills --skill skill-creator
 ```
 
 <a id="agency-agents"></a>
@@ -1561,7 +1578,7 @@ Doküman ya da konuyu gerçek PowerPoint dosyasına çevirir. Şekil, grafik, ta
 
 ![Stars](https://img.shields.io/github/stars/blader/humanizer?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill · **Lisans:** MIT
 
-Metni makine yazmış gibi gösteren kalıpları bulur ve doğal bir dille yeniden yazar.
+Metni makine yazmış gibi gösteren kalıpları bulur ve doğal bir dille yeniden yazar. Kalıplar Wikipedia'nın "Signs of AI writing" sayfasından geliyor.
 
 - **Ne zaman kullanılır:** Taslağın sohbet botu yazmış gibi duruyorsa.
 - **Kaynak:** [blader/humanizer](https://github.com/blader/humanizer)

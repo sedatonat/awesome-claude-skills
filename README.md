@@ -4,9 +4,9 @@
 
 **English** · [Türkçe](README.tr.md)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-274-d97757) [![Stars](https://img.shields.io/github/stars/sedatonat/awesome-claude-skills?style=social)](https://github.com/sedatonat/awesome-claude-skills/stargazers)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-275-d97757) [![Stars](https://img.shields.io/github/stars/sedatonat/awesome-claude-skills?style=social)](https://github.com/sedatonat/awesome-claude-skills/stargazers)
 
-**274 Claude skills, plugins and tools in 16 categories, each with a link to its original repo, a plain explanation and the install command.**
+**275 Claude skills, plugins and tools in 16 categories, each with a link to its original repo, a plain explanation and the install command.**
 
 Good Claude skills are scattered across GitHub and social media, and copies are easy to mistake for the originals. This list always links to the **original source**, tells you what each skill does and when to use it, and points out licence limits, API keys and other surprises before you install.
 
@@ -18,7 +18,7 @@ Good Claude skills are scattered across GitHub and social media, and copies are 
 |---|---|
 | 🧊 **[3D](#3d)** | [Blender MCP](#blender-mcp) · [Blender Skills](#blender-skills) · [Three.js Skills](#three-js-skills) · [KiCAD MCP Server](#kicad-mcp-server) · [Blender Anything](#blender-anything) · [CozyClay](#cozyclay) · [Shader Skills](#shader-skills) |
 | 💼 **[Business, Finance & Career](#business)** | [Career Ops](#career-ops) · [AI Job Search](#ai-job-search) · [Financial Services (Anthropic)](#financial-services-anthropic) · [PM Skills](#pm-skills) · [Trading Skills](#trading-skills) · [Claude for Legal (Anthropic)](#claude-for-legal-anthropic) · [Product Manager Skills](#product-manager-skills) · [Founder Skill](#founder-skill) · [Resume Skills](#resume-skills) · [AI Legal Claude](#ai-legal-claude) · [Paywall Expert](#paywall-expert) · [Power BI Agentic Development](#power-bi-agentic-development) |
-| 🤖 **[Claude Productivity & Agents](#productivity)** | [Superpowers](#superpowers) · [ECC](#ecc) · [Agency Agents](#agency-agents) · [Graphify](#graphify) · [Caveman](#caveman) · [Agent Reach](#agent-reach) · [Claude Mem](#claude-mem) · [RTK](#rtk) · [Ruflo](#ruflo) · [Headroom](#headroom) · [I Have ADHD](#i-have-adhd) · [Context Mode](#context-mode) · [Knowledge Work Plugins](#knowledge-work-plugins) · [Google Workspace CLI](#google-workspace-cli) · [Beads](#beads) · [Claude HUD](#claude-hud) · [Planning with Files](#planning-with-files) · [Task Master](#task-master) · [n8n MCP](#n8n-mcp) · [ccusage](#ccusage) · [Agent Skills for Context Engineering](#agent-skills-for-context-engineering) · [Prompt Master](#prompt-master) · [ICM Architect](#icm-architect) · [ccstatusline](#ccstatusline) · [Desktop Commander](#desktop-commander) · [Claude Squad](#claude-squad) · [CCPM](#ccpm) · [Autoresearch](#autoresearch) · [n8n Skills](#n8n-skills) · [memsearch](#memsearch) · [Prompt Improver](#prompt-improver) · [Obsidian Claude PKM](#obsidian-claude-pkm) · [Clipy Screen Recorder](#clipy-screen-recorder) |
+| 🤖 **[Claude Productivity & Agents](#productivity)** | [Superpowers](#superpowers) · [ECC](#ecc) · [Skill Creator](#skill-creator) · [Agency Agents](#agency-agents) · [Graphify](#graphify) · [Caveman](#caveman) · [Agent Reach](#agent-reach) · [Claude Mem](#claude-mem) · [RTK](#rtk) · [Ruflo](#ruflo) · [Headroom](#headroom) · [I Have ADHD](#i-have-adhd) · [Context Mode](#context-mode) · [Knowledge Work Plugins](#knowledge-work-plugins) · [Google Workspace CLI](#google-workspace-cli) · [Beads](#beads) · [Claude HUD](#claude-hud) · [Planning with Files](#planning-with-files) · [Task Master](#task-master) · [n8n MCP](#n8n-mcp) · [ccusage](#ccusage) · [Agent Skills for Context Engineering](#agent-skills-for-context-engineering) · [Prompt Master](#prompt-master) · [ICM Architect](#icm-architect) · [ccstatusline](#ccstatusline) · [Desktop Commander](#desktop-commander) · [Claude Squad](#claude-squad) · [CCPM](#ccpm) · [Autoresearch](#autoresearch) · [n8n Skills](#n8n-skills) · [memsearch](#memsearch) · [Prompt Improver](#prompt-improver) · [Obsidian Claude PKM](#obsidian-claude-pkm) · [Clipy Screen Recorder](#clipy-screen-recorder) |
 | 🎨 **[Design & UI](#design)** | [UI UX Pro Max](#ui-ux-pro-max) · [Awesome DESIGN.md](#awesome-design-md) · [Taste](#taste) · [Impeccable](#impeccable) · [Hallmark](#hallmark) · [Emil Kowalski Skills](#emil-kowalski-skills) · [Unslop](#unslop) · [Huashu Design](#huashu-design) · [Modern Web Guidance](#modern-web-guidance) · [Stitch Skills](#stitch-skills) · [Garden Skills](#garden-skills) · [Jakub Krehel Skills](#jakub-krehel-skills) · [MengTo Skills](#mengto-skills) · [Pixel FX](#pixel-fx) · [Apple Design](#apple-design) · [Transitions.dev](#transitions-dev) · [21st MCP (Magic MCP)](#21st-mcp-magic-mcp) · [Hairline](#hairline) · [Designer Skills](#designer-skills) · [Figwright](#figwright) · [Line-Art Animation](#line-art-animation) · [Material 3 Skill](#material-3-skill) · [Banana Claude](#banana-claude) · [Icon Design](#icon-design) |
 | 📄 **[Documents & Content](#documents)** | [MarkItDown](#markitdown) · [Archify](#archify) · [PPT Master](#ppt-master) · [Humanizer](#humanizer) · [Diagram Design](#diagram-design) · [Obsidian Skills](#obsidian-skills) · [Craft Anything](#craft-anything) · [Astryx](#astryx) · [Frontend Slides](#frontend-slides) · [Anatomy](#anatomy) · [Guizang PPT](#guizang-ppt) · [Baoyu Skills](#baoyu-skills) · [Claude Obsidian](#claude-obsidian) · [Kami](#kami) · [Visual Explainer](#visual-explainer) · [HTML PPT Studio](#html-ppt-studio) · [Architecture Diagram Generator](#architecture-diagram-generator) · [Teardown](#teardown) · [Excalidraw Diagram](#excalidraw-diagram) · [Excel MCP Server](#excel-mcp-server) · [Pretty Mermaid](#pretty-mermaid) · [SlopMonster](#slopmonster) · [slides-grab](#slides-grab) · [Video to Markdown](#video-to-markdown) |
 | 🌐 **[Domains & Branding](#domains)** | [Domain Name Brainstormer](#domain-name-brainstormer) · [Logo Design](#logo-design) · [ChatDomain Researcher](#chatdomain-researcher) |
@@ -45,7 +45,7 @@ New here? Start with these. The order is a snapshot, the badges are live.
 | 4 | [ECC](#ecc) | ![Stars](https://img.shields.io/github/stars/affaan-m/ECC?style=flat&label=%E2%98%85&color=d97757) | A large engineering toolbox for agents: 72 agents and 328 skills for planning, review, testing, security, docs and data, plus hooks, rules, persistent memory and AgentShield security scanning. |
 | 5 | [Karpathy Guidelines](#karpathy-guidelines) | ![Stars](https://img.shields.io/github/stars/multica-ai/andrej-karpathy-skills?style=flat&label=%E2%98%85&color=d97757) | One short set of rules based on Andrej Karpathy's notes about how coding models go wrong: think first, keep it simple, change only what is needed, and work toward a checkable goal. |
 | 6 | [Ponytail](#ponytail) | ![Stars](https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat&label=%E2%98%85&color=d97757) | Makes the agent think like the laziest senior developer in the room: reuse what exists, write the least code that solves the problem, and skip the rest. |
-| 7 | [Anthropic Skills](#anthropic-skills) | ![Stars](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=%E2%98%85&color=d97757) | Anthropic's official examples, including the Word, PowerPoint, Excel and PDF skills, frontend-design, canvas-design and skill-creator. |
+| 7 | [Skill Creator](#skill-creator) | ![Stars](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=%E2%98%85&color=d97757) | Anthropic's own skill for making skills. |
 | 8 | [MarkItDown](#markitdown) | ![Stars](https://img.shields.io/github/stars/microsoft/markitdown?style=flat&label=%E2%98%85&color=d97757) | Microsoft's converter from PDF, Word, PowerPoint, Excel and other formats to clean Markdown that a model can read. |
 | 9 | [Agency Agents](#agency-agents) | ![Stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=flat&label=%E2%98%85&color=d97757) | A large set of agent roles, from frontend developer to community manager, each with its own workflow, deliverables and tone. |
 | 10 | [UI UX Pro Max](#ui-ux-pro-max) | ![Stars](https://img.shields.io/github/stars/nextlevelbuilder/ui-ux-pro-max-skill?style=flat&label=%E2%98%85&color=d97757) | A searchable design library with 80 UI styles, plus a generator that reads your brief and produces a complete design system: page pattern, style, colours, type and things to avoid. |
@@ -480,6 +480,23 @@ A large engineering toolbox for agents: 72 agents and 328 skills for planning, r
 
 ```bash
 npx ecc-universal setup
+```
+
+<a id="skill-creator"></a>
+
+### [Skill Creator](https://github.com/anthropics/skills/tree/HEAD/skills/skill-creator)
+
+![Stars](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** Apache-2.0
+
+Anthropic's own skill for making skills. Describe what you want, and Claude writes the skill, tests it and improves it with you.
+
+- **Use it when:** You repeat the same instructions often and want to turn them into your own skill.
+- **Source:** [anthropics/skills/skills/skill-creator](https://github.com/anthropics/skills/tree/HEAD/skills/skill-creator)
+
+**Install**
+
+```bash
+npx skills add anthropics/skills --skill skill-creator
 ```
 
 <a id="agency-agents"></a>
@@ -1561,7 +1578,7 @@ Turns documents or topics into real PowerPoint files with native shapes, charts,
 
 ![Stars](https://img.shields.io/github/stars/blader/humanizer?style=flat&label=%E2%98%85&color=d97757) **Type:** skill · **Licence:** MIT
 
-Finds the patterns that make text sound machine-written and rewrites them in a natural voice.
+Finds the patterns that make text sound machine-written and rewrites them in a natural voice. The patterns come from Wikipedia's "Signs of AI writing" page.
 
 - **Use it when:** Your draft reads like a chatbot wrote it.
 - **Source:** [blader/humanizer](https://github.com/blader/humanizer)

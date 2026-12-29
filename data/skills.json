@@ -310,6 +310,18 @@
           "note_tr": "Yazar kopyalara karşı uyarıyor: yalnızca resmi repo, npm paketi veya `ecc@ecc` eklentisinden kur."
         },
         {
+          "name": "Skill Creator",
+          "repo": "anthropics/skills",
+          "type": "skill",
+          "license": "Apache-2.0",
+          "description": "Anthropic's own skill for making skills. Describe what you want, and Claude writes the skill, tests it and improves it with you.",
+          "description_tr": "Anthropic'in skill yazma skill'i. Ne istediğini anlatırsın, Claude skill'i yazar, dener ve seninle birlikte geliştirir.",
+          "use_when": "You repeat the same instructions often and want to turn them into your own skill.",
+          "use_when_tr": "Aynı talimatları sık sık tekrarlıyor ve bunları kendi skill'ine dönüştürmek istiyorsan.",
+          "install": "npx skills add anthropics/skills --skill skill-creator",
+          "path": "skills/skill-creator"
+        },
+        {
           "name": "Agency Agents",
           "repo": "msitarzewski/agency-agents",
           "type": "collection",
@@ -1036,8 +1048,8 @@
           "repo": "blader/humanizer",
           "type": "skill",
           "license": "MIT",
-          "description": "Finds the patterns that make text sound machine-written and rewrites them in a natural voice.",
-          "description_tr": "Metni makine yazmış gibi gösteren kalıpları bulur ve doğal bir dille yeniden yazar.",
+          "description": "Finds the patterns that make text sound machine-written and rewrites them in a natural voice. The patterns come from Wikipedia's \"Signs of AI writing\" page.",
+          "description_tr": "Metni makine yazmış gibi gösteren kalıpları bulur ve doğal bir dille yeniden yazar. Kalıplar Wikipedia'nın \"Signs of AI writing\" sayfasından geliyor.",
           "use_when": "Your draft reads like a chatbot wrote it.",
           "use_when_tr": "Taslağın sohbet botu yazmış gibi duruyorsa.",
           "install": "npx skills add blader/humanizer"
