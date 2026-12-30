@@ -16,8 +16,8 @@
     "garrytan/gstack",
     "Leonxlnx/taste-skill",
     "pbakaus/impeccable",
-    "JuliusBrussee/caveman",
     "Panniantong/Agent-Reach",
+    "JuliusBrussee/caveman",
     "addyosmani/agent-skills",
     "thedotmack/claude-mem"
   ],
@@ -92,6 +92,19 @@
           "install": "/plugin marketplace add TiElixir/blender-anything\n/plugin install blender-anything@blender-anything",
           "note": "Scripts run on your computer, but the frames Claude looks at are sent to the model.",
           "note_tr": "Betikler bilgisayarında çalışır, ama Claude'un baktığı kareler modele gönderilir."
+        },
+        {
+          "name": "Claymation",
+          "repo": "fournarin/claymation",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Turns a description or a drawing into a stop-motion clay scene made in code with three.js, and renders it as a video.",
+          "description_tr": "Bir tarifi ya da çizimi three.js ile kodla yapılmış stop-motion kil sahnesine çevirir ve video olarak kaydeder.",
+          "use_when": "You want a playful clay character, loop or greeting without a 3D program.",
+          "use_when_tr": "3D programı kullanmadan sevimli bir kil karakter, döngü ya da kutlama videosu istiyorsan.",
+          "install": "npx skills add fournarin/claymation",
+          "note": "Needs Node 22.20 or newer, and ffmpeg for video.",
+          "note_tr": "Node 22.20 ya da daha yenisi, video için de ffmpeg gerekir."
         },
         {
           "name": "CozyClay",
@@ -274,6 +287,19 @@
           "use_when": "You build Power BI reports.",
           "use_when_tr": "Power BI raporu hazırlıyorsan.",
           "install": "claude plugin marketplace add data-goblin/power-bi-agentic-development\nclaude plugin install tabular-editor@power-bi-agentic-development"
+        },
+        {
+          "name": "Amazon Skills",
+          "repo": "nexscope-ai/Amazon-Skills",
+          "type": "collection",
+          "license": "MIT",
+          "description": "A set of 52 skills for Amazon sellers, covering keyword research, listings, FBA fees and ad campaigns.",
+          "description_tr": "Amazon satıcıları için 52 skill: anahtar kelime araştırması, ürün sayfaları, FBA ücretleri ve reklam kampanyaları.",
+          "use_when": "You sell on Amazon or are weighing up a product idea.",
+          "use_when_tr": "Amazon'da satış yapıyor ya da bir ürün fikrini tartıyorsan.",
+          "install": "npx skills add nexscope-ai/Amazon-Skills -g",
+          "note": "Made by Nexscope, and the pages also promote its own data service. Check fees and search figures against Amazon.",
+          "note_tr": "Nexscope hazırladı, sayfalarda kendi veri servisini de tanıtıyor. Ücret ve arama rakamlarını Amazon'dan doğrula."
         }
       ]
     },
@@ -348,19 +374,6 @@
           "note_tr": "Python paketinin adı gerçekten iki y ile `graphifyy` şeklindedir."
         },
         {
-          "name": "Caveman",
-          "repo": "JuliusBrussee/caveman",
-          "type": "plugin",
-          "license": "Apache-2.0",
-          "description": "Claude answers in short caveman sentences and reads less tool output, which cuts token use while keeping the technical content.",
-          "description_tr": "Claude kısa, mağara adamı cümleleriyle yanıt verir ve daha az araç çıktısı okur. Teknik içerik kalır, token kullanımı düşer.",
-          "use_when": "You hit usage limits or are tired of long answers.",
-          "use_when_tr": "Kullanım sınırına takılıyor ya da uzun yanıtlardan sıkılıyorsan.",
-          "install": "npx skills add JuliusBrussee/caveman -g",
-          "note": "The full installer also runs a local proxy. The command here adds only the skill.",
-          "note_tr": "Tam kurulum yerel bir proxy de çalıştırır. Buradaki komut yalnızca skill'i ekler."
-        },
-        {
           "name": "Agent Reach",
           "repo": "Panniantong/Agent-Reach",
           "type": "skill + CLI",
@@ -372,6 +385,19 @@
           "install": "# Paste this to your agent:\nInstall Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md",
           "note": "For sites that need a login it copies that site's session from your Chrome. The author suggests using a secondary account. The docs are mainly in Chinese.",
           "note_tr": "Giriş isteyen sitelerde Chrome'undaki oturumu kopyalar. Yazar ikinci bir hesap kullanmayı öneriyor. Dokümanlar ağırlıklı olarak Çince."
+        },
+        {
+          "name": "Caveman",
+          "repo": "JuliusBrussee/caveman",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "Claude answers in short caveman sentences and reads less tool output, which cuts token use while keeping the technical content.",
+          "description_tr": "Claude kısa, mağara adamı cümleleriyle yanıt verir ve daha az araç çıktısı okur. Teknik içerik kalır, token kullanımı düşer.",
+          "use_when": "You hit usage limits or are tired of long answers.",
+          "use_when_tr": "Kullanım sınırına takılıyor ya da uzun yanıtlardan sıkılıyorsan.",
+          "install": "npx skills add JuliusBrussee/caveman -g",
+          "note": "The full installer also runs a local proxy. The command here adds only the skill.",
+          "note_tr": "Tam kurulum yerel bir proxy de çalıştırır. Buradaki komut yalnızca skill'i ekler."
         },
         {
           "name": "Claude Mem",
@@ -688,6 +714,19 @@
           "install": "git clone https://github.com/ballred/obsidian-claude-pkm.git\ncd obsidian-claude-pkm\nchmod +x scripts/setup.sh && ./scripts/setup.sh",
           "note": "Back up an existing vault before running /adopt in it.",
           "note_tr": "Var olan kasanda /adopt çalıştırmadan önce yedek al."
+        },
+        {
+          "name": "Claude Code Transcripts",
+          "repo": "simonw/claude-code-transcripts",
+          "type": "CLI tool",
+          "license": "Apache-2.0",
+          "description": "Turns your Claude Code sessions into clean web pages that are easy to read and share. By Simon Willison.",
+          "description_tr": "Claude Code oturumlarını okuması ve paylaşması kolay, sade web sayfalarına çevirir. Simon Willison hazırladı.",
+          "use_when": "You want to keep or show how a piece of work was done with Claude.",
+          "use_when_tr": "Bir işin Claude ile nasıl yapıldığını saklamak ya da göstermek istiyorsan.",
+          "install": "uv tool install claude-code-transcripts\nclaude-code-transcripts",
+          "note": "Local sessions work, but the web session commands are currently broken. Check for private details before sharing a page.",
+          "note_tr": "Yerel oturumlar çalışır, web oturumu komutları şu an bozuk. Sayfayı paylaşmadan önce özel bilgi var mı diye bak."
         },
         {
           "name": "Clipy Screen Recorder",
@@ -1210,6 +1249,19 @@
           "note_tr": "Claude uygulamasında da çalışır, repodaki zip dosyasını yükle."
         },
         {
+          "name": "draw.io MCP",
+          "repo": "jgraph/drawio-mcp",
+          "type": "plugin + MCP",
+          "license": "AGPL-3.0",
+          "description": "The official draw.io tools for Claude. Describe a diagram and get a real draw.io file whose shapes and connectors you can keep editing.",
+          "description_tr": "draw.io'nun Claude için resmi araçları. Diyagramı tarif edersin, şekillerini ve bağlantılarını düzenlemeye devam edebileceğin gerçek bir draw.io dosyası alırsın.",
+          "use_when": "You need flowcharts, ER or sequence diagrams that others can edit later.",
+          "use_when_tr": "Başkalarının da sonradan düzenleyebileceği akış, ER ya da sıralama diyagramı gerekiyorsa.",
+          "install": "/plugin marketplace add jgraph/drawio-mcp\n/plugin install drawio@drawio",
+          "note": "Exporting to PNG, SVG or PDF needs draw.io Desktop. The Claude app can use the hosted server at mcp.draw.io instead.",
+          "note_tr": "PNG, SVG ya da PDF çıktısı için draw.io Desktop gerekir. Claude uygulaması bunun yerine mcp.draw.io adresindeki sunucuyu kullanabilir."
+        },
+        {
           "name": "Teardown",
           "repo": "elvarofficial/teardown",
           "type": "skill",
@@ -1410,17 +1462,6 @@
           "note_tr": "Claude Code'dan doğrudan paylaşım isteğe bağlıdır ve Publora hesabı ister."
         },
         {
-          "name": "Social Media Skills",
-          "repo": "charlie947/social-media-skills",
-          "type": "collection",
-          "license": "MIT",
-          "description": "17 skills by Charlie Hills for finding your voice, LinkedIn writing, research, analytics, Reel scripts and image prompts.",
-          "description_tr": "Charlie Hills'ten 17 skill: kendi sesini bulma, LinkedIn yazıları, araştırma, analiz, Reels senaryosu ve görsel prompt'ları.",
-          "use_when": "You want posts that sound like you.",
-          "use_when_tr": "Paylaşımların senin gibi duyulsun istiyorsan.",
-          "install": "/plugin marketplace add charlie947/social-media-skills\n/plugin install social-media-skills"
-        },
-        {
           "name": "LinkedIn Agent",
           "repo": "Jakeschincariol/linkedin-agent-skill",
           "type": "plugin",
@@ -1430,6 +1471,17 @@
           "use_when": "You build a professional audience.",
           "use_when_tr": "Mesleki bir takipçi kitlesi oluşturuyorsan.",
           "install": "/plugin marketplace add Jakeschincariol/linkedin-agent-skill\n/plugin install linkedin-agent"
+        },
+        {
+          "name": "Social Media Skills",
+          "repo": "charlie947/social-media-skills",
+          "type": "collection",
+          "license": "MIT",
+          "description": "17 skills by Charlie Hills for finding your voice, LinkedIn writing, research, analytics, Reel scripts and image prompts.",
+          "description_tr": "Charlie Hills'ten 17 skill: kendi sesini bulma, LinkedIn yazıları, araştırma, analiz, Reels senaryosu ve görsel prompt'ları.",
+          "use_when": "You want posts that sound like you.",
+          "use_when_tr": "Paylaşımların senin gibi duyulsun istiyorsan.",
+          "install": "/plugin marketplace add charlie947/social-media-skills\n/plugin install social-media-skills"
         },
         {
           "name": "Google Analytics MCP",
@@ -2383,6 +2435,17 @@
           "install": "npx skills add getsentry/skills"
         },
         {
+          "name": "Atlas",
+          "repo": "papapitufo/atlas",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Draws your codebase as nested boxes grouped by what the code does. Open a box to go deeper, view the real database tables and see what changed.",
+          "description_tr": "Kod tabanını, kodun ne yaptığına göre gruplanmış iç içe kutular olarak çizer. Kutuyu açıp derine inebilir, gerçek veritabanı tablolarını ve değişen yerleri görebilirsin.",
+          "use_when": "You are new to a repo or want to see what an agent changed.",
+          "use_when_tr": "Bir repoyu yeni tanıyorsan ya da ajanın neyi değiştirdiğini görmek istiyorsan.",
+          "install": "/plugin marketplace add papapitufo/atlas\n/plugin install atlas@atlas"
+        },
+        {
           "name": "Super Board",
           "repo": "EricTechPro/super-board",
           "type": "plugin",
@@ -2394,17 +2457,6 @@
           "install": "/plugin marketplace add EricTechPro/super-board\n/plugin install super-board@super-board",
           "note": "It works autonomously and needs the gh CLI with access to your boards and repos. Try it on a test repo first.",
           "note_tr": "Kendi başına çalışır ve panolarına ve repolarına erişimi olan gh CLI ister. Önce bir deneme reposunda dene."
-        },
-        {
-          "name": "Atlas",
-          "repo": "papapitufo/atlas",
-          "type": "plugin",
-          "license": "MIT",
-          "description": "Draws your codebase as nested boxes grouped by what the code does. Open a box to go deeper, view the real database tables and see what changed.",
-          "description_tr": "Kod tabanını, kodun ne yaptığına göre gruplanmış iç içe kutular olarak çizer. Kutuyu açıp derine inebilir, gerçek veritabanı tablolarını ve değişen yerleri görebilirsin.",
-          "use_when": "You are new to a repo or want to see what an agent changed.",
-          "use_when_tr": "Bir repoyu yeni tanıyorsan ya da ajanın neyi değiştirdiğini görmek istiyorsan.",
-          "install": "/plugin marketplace add papapitufo/atlas\n/plugin install atlas@atlas"
         }
       ]
     },
@@ -2524,6 +2576,19 @@
           "install": "/plugin marketplace add jordan-gibbs/hyperresearch\n/plugin install hyperresearch@hyperresearch",
           "note": "Long runs use many subagents and tokens.",
           "note_tr": "Uzun çalışmalar çok alt ajan ve token kullanır."
+        },
+        {
+          "name": "Autoresearch Genealogy",
+          "repo": "mattprusak/autoresearch-genealogy",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "A family history toolkit for Claude Code with research steps, archive guides and checks that show how far each link in your tree can be trusted.",
+          "description_tr": "Claude Code için aile tarihi araç seti: araştırma adımları, arşiv rehberleri ve soy ağacındaki her bağın ne kadar güvenilir olduğunu gösteren kontroller.",
+          "use_when": "You are building a family tree and want evidence behind each name.",
+          "use_when_tr": "Soy ağacı çıkarıyor ve her ismin arkasında kanıt istiyorsan.",
+          "install": "/plugin marketplace add mattprusak/autoresearch-genealogy\n/plugin install genealogy@autoresearch-genealogy\n/genealogy:family-history",
+          "note": "Leave living relatives out of what you share with an AI tool. The project has a guide for this.",
+          "note_tr": "Yapay zekâ aracına verdiğin bilgilerden yaşayan akrabaları çıkar. Projede bunun için bir rehber var."
         },
         {
           "name": "paper2code",
@@ -3146,19 +3211,6 @@
           "note_tr": "Tekniği öğren, başkasının görüntüsünü kopyalama."
         },
         {
-          "name": "Wan 2.2",
-          "repo": "Wan-Video/Wan2.2",
-          "type": "video model",
-          "license": "Apache-2.0",
-          "description": "An open video generation model for text-to-video and image-to-video. The 5B version produces 720p at 24 fps and can run on a consumer card such as an RTX 4090.",
-          "description_tr": "Metinden ve görselden video üreten açık bir model. 5B sürümü saniyede 24 kareyle 720p üretir ve RTX 4090 gibi bir tüketici kartında çalışabilir.",
-          "use_when": "You want to generate video on your own hardware.",
-          "use_when_tr": "Videoyu kendi donanımında üretmek istiyorsan.",
-          "install": "git clone https://github.com/Wan-Video/Wan2.2.git\ncd Wan2.2\npip install -r requirements.txt",
-          "note": "This is a model rather than a skill, and it needs a strong GPU.",
-          "note_tr": "Bu bir skill değil, modeldir ve güçlü bir ekran kartı ister."
-        },
-        {
           "name": "OpenMotion",
           "repo": "nexu-io/openmotion",
           "type": "app",
@@ -3170,6 +3222,19 @@
           "install": "npx skills add nexu-io/openmotion --skill openmotion",
           "note": "Some features need your own API keys. Use only reference videos you have the right to rework.",
           "note_tr": "Bazı özellikler kendi API anahtarını ister. Yalnızca yeniden işleme hakkın olan videoları kullan."
+        },
+        {
+          "name": "Wan 2.2",
+          "repo": "Wan-Video/Wan2.2",
+          "type": "video model",
+          "license": "Apache-2.0",
+          "description": "An open video generation model for text-to-video and image-to-video. The 5B version produces 720p at 24 fps and can run on a consumer card such as an RTX 4090.",
+          "description_tr": "Metinden ve görselden video üreten açık bir model. 5B sürümü saniyede 24 kareyle 720p üretir ve RTX 4090 gibi bir tüketici kartında çalışabilir.",
+          "use_when": "You want to generate video on your own hardware.",
+          "use_when_tr": "Videoyu kendi donanımında üretmek istiyorsan.",
+          "install": "git clone https://github.com/Wan-Video/Wan2.2.git\ncd Wan2.2\npip install -r requirements.txt",
+          "note": "This is a model rather than a skill, and it needs a strong GPU.",
+          "note_tr": "Bu bir skill değil, modeldir ve güçlü bir ekran kartı ister."
         },
         {
           "name": "GSAP Skills",
@@ -3194,6 +3259,17 @@
           "install": "claude plugin marketplace add kajisho5/ffmpeg-skill --sparse .claude-plugin\nclaude plugin install ffmpeg-skill@ffmpeg-skill"
         },
         {
+          "name": "Cinetic",
+          "repo": "Leonxlnx/cinetic",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "A motion design skill for launch films, feature demos and explainers: script, animation, cuts to music and a final check.",
+          "description_tr": "Lansman filmi, özellik tanıtımı ve anlatım için hareketli tasarım skill'i: senaryo, animasyon, müziğe göre kesim ve son kontrol.",
+          "use_when": "You need a polished product film made from code.",
+          "use_when_tr": "Kodla yapılmış özenli bir ürün filmi gerekiyorsa.",
+          "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
+        },
+        {
           "name": "Stickman Video Director",
           "repo": "doorlessai/stickman-video-director",
           "type": "skill",
@@ -3205,17 +3281,6 @@
           "install": "git clone https://github.com/doorlessai/stickman-video-director.git\ncp -r stickman-video-director/skills/directing-stickman-videos ~/.claude/skills/",
           "note": "Needs Python, Node.js and ffmpeg.",
           "note_tr": "Python, Node.js ve ffmpeg gerekir."
-        },
-        {
-          "name": "Cinetic",
-          "repo": "Leonxlnx/cinetic",
-          "type": "plugin",
-          "license": "MIT",
-          "description": "A motion design skill for launch films, feature demos and explainers: script, animation, cuts to music and a final check.",
-          "description_tr": "Lansman filmi, özellik tanıtımı ve anlatım için hareketli tasarım skill'i: senaryo, animasyon, müziğe göre kesim ve son kontrol.",
-          "use_when": "You need a polished product film made from code.",
-          "use_when_tr": "Kodla yapılmış özenli bir ürün filmi gerekiyorsa.",
-          "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
         },
         {
           "name": "Remotion Skills",
@@ -3401,6 +3466,19 @@
           "use_when": "You explain maths or algorithms on video.",
           "use_when_tr": "Videoda matematik ya da algoritma anlatıyorsan.",
           "install": "npx skills add adithya-s-k/manim_skill"
+        },
+        {
+          "name": "GenMedia Creative Studio",
+          "repo": "GoogleCloudPlatform/genmedia-creative-studio",
+          "type": "plugin + MCP",
+          "license": "Apache-2.0",
+          "description": "Lets Claude create images, video, music and speech with Google Cloud models such as Veo, Nano Banana and Lyria, with skills for the creative steps.",
+          "description_tr": "Claude'un Veo, Nano Banana ve Lyria gibi Google Cloud modelleriyle görsel, video, müzik ve ses üretmesini sağlar. Yaratıcı adımlar için skill'ler içerir.",
+          "use_when": "You already use Google Cloud and want media made from Claude Code.",
+          "use_when_tr": "Google Cloud kullanıyor ve medyayı Claude Code'dan üretmek istiyorsan.",
+          "install": "claude plugin marketplace add GoogleCloudPlatform/genmedia-creative-studio\nclaude plugin install genmedia@genmedia-creative-studio",
+          "note": "Needs a Google Cloud project, and generation is billed there. Not an officially supported Google product.",
+          "note_tr": "Google Cloud projesi gerekir ve üretim oradan ücretlendirilir. Google'ın resmi destek verdiği bir ürün değildir."
         },
         {
           "name": "Video Explainer",
