@@ -57,6 +57,19 @@
           "note_tr": "Blender ve [BlenderMCP eklentisi](https://github.com/ahujasid/blender-mcp) gerekir."
         },
         {
+          "name": "Blender Agent Skills",
+          "repo": "EL4CTEO/blender-skills",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "28 skills and 45 tools for building, animating, rendering and checking Blender scenes, in the background or in an open session.",
+          "description_tr": "Blender sahnelerini arka planda ya da açık oturumda kurmak, canlandırmak, render almak ve denetlemek için 28 skill ve 45 araç.",
+          "use_when": "You want Claude to do real work in Blender and verify the result.",
+          "use_when_tr": "Claude'un Blender'da iş yapıp sonucu kontrol etmesini istiyorsan.",
+          "install": "/plugin marketplace add EL4CTEO/blender-skills\n/plugin install blender-agent-skills@blender-agent-skills",
+          "note": "Needs Python 3.9+ and Blender 5.2 LTS or 5.3.",
+          "note_tr": "Python 3.9+ ve Blender 5.2 LTS ya da 5.3 gerekir."
+        },
+        {
           "name": "Three.js Skills",
           "repo": "CloudAI-X/threejs-skills",
           "type": "collection",
@@ -241,6 +254,19 @@
           "install": "/plugin marketplace add Jakeschincariol/founder-skill\n/plugin install founder-skill@founder-skill",
           "note": "Simulated customers do not replace real ones. The advisers are imitations, not the real people.",
           "note_tr": "Canlandırılmış müşteri gerçeğinin yerini tutmaz. Danışmanlar taklittir, gerçek kişiler değildir."
+        },
+        {
+          "name": "Wondel.ai Skills",
+          "repo": "wondelai/skills",
+          "type": "collection",
+          "license": "MIT",
+          "description": "67 skills that apply the methods of well-known business, design and coding books to your own problem.",
+          "description_tr": "Tanınmış iş, tasarım ve yazılım kitaplarının yöntemlerini kendi sorununa uygulayan 67 skill.",
+          "use_when": "You want a proven framework for pricing, positioning or product decisions.",
+          "use_when_tr": "Fiyat, konumlandırma ya da ürün kararlarında denenmiş bir yöntem istiyorsan.",
+          "install": "/plugin marketplace add wondelai/skills\n/plugin install product-strategy@wondelai-skills",
+          "note": "Skills come in themed packs; install the ones you need.",
+          "note_tr": "Skill'ler konu paketleri halinde; ihtiyacın olanı kur."
         },
         {
           "name": "Resume Skills",
@@ -679,6 +705,19 @@
           "note_tr": "En iyi sonucu n8n MCP ile birlikte verir."
         },
         {
+          "name": "Ars Contexta",
+          "repo": "agenticnotetaking/arscontexta",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Asks how you think and work, then builds a personal knowledge system of folders, templates and note routines.",
+          "description_tr": "Nasıl düşünüp çalıştığını sorar, ardından klasörleri, şablonları ve not akışıyla sana özel bir bilgi sistemi kurar.",
+          "use_when": "You want a second brain shaped around you.",
+          "use_when_tr": "Sana göre şekillenmiş bir ikinci beyin istiyorsan.",
+          "install": "/plugin marketplace add agenticnotetaking/arscontexta\n/plugin install arscontexta@agenticnotetaking",
+          "note": "Restart Claude Code after installing and again after setup.",
+          "note_tr": "Kurulumdan sonra ve ilk ayarın ardından Claude Code'u yeniden başlat."
+        },
+        {
           "name": "memsearch",
           "repo": "zilliztech/memsearch",
           "type": "plugin",
@@ -727,6 +766,17 @@
           "install": "uv tool install claude-code-transcripts\nclaude-code-transcripts",
           "note": "Local sessions work, but the web session commands are currently broken. Check for private details before sharing a page.",
           "note_tr": "Yerel oturumlar çalışır, web oturumu komutları şu an bozuk. Sayfayı paylaşmadan önce özel bilgi var mı diye bak."
+        },
+        {
+          "name": "Shortcuts Playground",
+          "repo": "viticci/shortcuts-playground-plugin",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Turns a plain-English description into a real, signed shortcut for Apple's Shortcuts app.",
+          "description_tr": "Düz cümleyle anlattığın fikri Apple Kestirmeler uygulaması için gerçek, imzalı bir kestirmeye çevirir.",
+          "use_when": "You want an Apple shortcut without building it step by step.",
+          "use_when_tr": "Adım adım uğraşmadan bir Apple kestirmesi istiyorsan.",
+          "install": "claude plugin marketplace add https://github.com/viticci/shortcuts-playground-plugin\nclaude plugin install shortcuts-playground@shortcuts-playground"
         },
         {
           "name": "Clipy Screen Recorder",
@@ -953,6 +1003,17 @@
           "note_tr": "Magic MCP'nin yeni adı 21st MCP. Eski paket uyumluluk için çalışmaya devam ediyor."
         },
         {
+          "name": "Papercraft",
+          "repo": "xikhar/papercraft",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Builds games, web pages and animations in a pop-up paper style, with cardstock pieces that fold up from the page.",
+          "description_tr": "Sayfadan katlanarak yükselen karton parçalarla, üç boyutlu kitap tarzında oyun, web sayfası ve animasyon yapar.",
+          "use_when": "You want a handmade look for a page or small game.",
+          "use_when_tr": "Bir sayfa ya da küçük oyun için el yapımı görünüm istiyorsan.",
+          "install": "npx skills add xikhar/papercraft"
+        },
+        {
           "name": "Hairline",
           "repo": "lucasmarkes/hairline",
           "type": "library + skill",
@@ -962,6 +1023,19 @@
           "use_when": "An empty state, feature grid or hero needs a light illustration.",
           "use_when_tr": "Boş ekran, özellik ızgarası ya da giriş alanı için hafif bir illüstrasyon gerekiyorsa.",
           "install": "npx skills add lucasmarkes/hairline\nnpm i @lucasmarkes/hairline"
+        },
+        {
+          "name": "Unslop Anything",
+          "repo": "erkamyaman/unslop-anything",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Finds what makes a mobile app or website look generated and fixes it, starting with what users complain about most.",
+          "description_tr": "Bir mobil uygulamayı ya da siteyi yapay zeka üretimi gösteren noktaları bulur ve kullanıcıların en çok şikayet ettiklerinden başlayarak düzeltir.",
+          "use_when": "Your app works but looks like every other AI-built app.",
+          "use_when_tr": "Uygulaman çalışıyor ama diğer yapay zeka uygulamalarına benziyorsa.",
+          "install": "/plugin marketplace add erkamyaman/unslop-anything\n/plugin install unslop-anything@unslop-anything",
+          "note": "The skill is free; the Deep Clean add-on is paid.",
+          "note_tr": "Skill ücretsiz, Deep Clean eklentisi ücretli."
         },
         {
           "name": "Designer Skills",
@@ -1034,6 +1108,28 @@
           "use_when": "One icon is missing and nothing online matches.",
           "use_when_tr": "Bir ikon eksik ve internettekiler uymuyorsa.",
           "install": "npx skills add Jaksenc/icon-design -g"
+        },
+        {
+          "name": "Deslop UI",
+          "repo": "gwevans/skills",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Rules that strip the needless labels, badges and decoration that make an interface look AI-made.",
+          "description_tr": "Bir arayüzü yapay zeka işi gibi gösteren gereksiz etiket, rozet ve süsleri temizleyen kurallar.",
+          "use_when": "Your interface feels cluttered and generic.",
+          "use_when_tr": "Arayüzün kalabalık ve sıradan duruyorsa.",
+          "install": "npx skills add gwevans/skills --skill deslop-ui"
+        },
+        {
+          "name": "Hue",
+          "repo": "dominikmartn/hue",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Learns a brand from a link, a name or a screenshot and turns it into a full design system skill with light and dark modes.",
+          "description_tr": "Bir markayı bağlantıdan, adından ya da ekran görüntüsünden öğrenip açık ve koyu temalı bir tasarım sistemi skill'ine çevirir.",
+          "use_when": "You want everything Claude designs to match one brand.",
+          "use_when_tr": "Claude'un tasarladığı her şeyin tek bir markaya uymasını istiyorsan.",
+          "install": "git clone https://github.com/dominikmartn/hue ~/.claude/skills/hue"
         }
       ]
     },
@@ -1249,6 +1345,32 @@
           "note_tr": "Claude uygulamasında da çalışır, repodaki zip dosyasını yükle."
         },
         {
+          "name": "Answer Me with HTML",
+          "repo": "QingYunA/answer-me-with-html",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Answers hard questions with a readable one-page HTML; the model writes a short draft and a tool builds the page.",
+          "description_tr": "Zor sorulara okunması kolay tek sayfalık HTML ile cevap verir; model kısa bir taslak yazar, sayfayı araç oluşturur.",
+          "use_when": "Long answers in the terminal are hard to follow.",
+          "use_when_tr": "Terminaldeki uzun cevapları takip etmek zor geliyorsa.",
+          "install": "/plugin marketplace add QingYunA/answer-me-with-html\n/plugin install answer-me-with-html@answer-me-with-html",
+          "note": "Needs Node.js 20 or newer.",
+          "note_tr": "Node.js 20 ya da üstü gerekir."
+        },
+        {
+          "name": "Avoid AI Writing",
+          "repo": "conorbronsdon/avoid-ai-writing",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Finds and rewrites the patterns that make text sound AI-written, using only the facts in your draft.",
+          "description_tr": "Metni yapay zeka yazmış gibi gösteren kalıpları bulur ve yalnızca taslağındaki bilgilerle yeniden yazar.",
+          "use_when": "You edit articles, posts or emails before publishing.",
+          "use_when_tr": "Yazı, gönderi ya da e-postalarını yayınlamadan önce düzeltiyorsan.",
+          "install": "/plugin marketplace add conorbronsdon/avoid-ai-writing\n/plugin install avoid-ai-writing@conorbronsdon-skills",
+          "note": "The rules are tuned for English.",
+          "note_tr": "Kurallar İngilizceye göre ayarlı."
+        },
+        {
           "name": "draw.io MCP",
           "repo": "jgraph/drawio-mcp",
           "type": "plugin + MCP",
@@ -1295,6 +1417,32 @@
           "use_when": "You want Claude Code to work on spreadsheets in a folder.",
           "use_when_tr": "Claude Code'un bir klasördeki tablolarla çalışmasını istiyorsan.",
           "install": "claude mcp add excel --scope user -- uvx excel-mcp-server stdio --allow-dir /path/to/workbooks"
+        },
+        {
+          "name": "Translate Book",
+          "repo": "deusyu/translate-book",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Translates whole books from EPUB, PDF, Word and other formats, with a side-by-side view to check the result.",
+          "description_tr": "EPUB, PDF, Word ve başka biçimlerdeki kitapları baştan sona çevirir, sonucu karşılaştırmalı görünümle kontrol ettirir.",
+          "use_when": "You want to read a book that has no translation.",
+          "use_when_tr": "Çevirisi olmayan bir kitabı okumak istiyorsan.",
+          "install": "npx skills add deusyu/translate-book",
+          "note": "Needs Python 3.9+, Pandoc and Calibre. Mind the copyright of the book.",
+          "note_tr": "Python 3.9+, Pandoc ve Calibre gerekir. Kitabın telif hakkına dikkat et."
+        },
+        {
+          "name": "Excalidraw MCP",
+          "repo": "yctimlin/mcp_excalidraw",
+          "type": "MCP server",
+          "license": "MIT",
+          "description": "Gives Claude a live Excalidraw canvas where it draws diagrams, looks at them and corrects them.",
+          "description_tr": "Claude'a diyagram çizip bakabildiği ve düzeltebildiği canlı bir Excalidraw tuvali verir.",
+          "use_when": "You want hand-drawn style diagrams you can keep editing.",
+          "use_when_tr": "Sonradan düzenleyebileceğin el çizimi tarzı diyagramlar istiyorsan.",
+          "install": "claude mcp add excalidraw --scope user -- npx -y mcp-excalidraw-server",
+          "note": "Needs Node.js 20+. The optional share command uploads an encrypted copy to excalidraw.com.",
+          "note_tr": "Node.js 20+ gerekir. İsteğe bağlı paylaşım komutu şifreli bir kopyayı excalidraw.com'a yükler."
         },
         {
           "name": "Pretty Mermaid",
@@ -1447,6 +1595,19 @@
           "install": "/plugin install paid-ads --marketplace agricidaniel/claude-ads",
           "note": "Review budget changes yourself before applying them.",
           "note_tr": "Bütçe değişikliklerini uygulamadan önce kendin incele."
+        },
+        {
+          "name": "Social Media Research Skills",
+          "repo": "ScrapeCreators/social-media-research-skills",
+          "type": "collection",
+          "license": "MIT",
+          "description": "Finds posts that did unusually well, mines comments and breaks down competitors across TikTok, Instagram, YouTube and more.",
+          "description_tr": "TikTok, Instagram, YouTube ve diğerlerinde öne çıkan gönderileri bulur, yorumları inceler, rakipleri çözümler.",
+          "use_when": "You plan content and want to see what already works.",
+          "use_when_tr": "İçerik planlıyor ve neyin tuttuğunu görmek istiyorsan.",
+          "install": "npx skills add ScrapeCreators/social-media-research-skills",
+          "note": "Needs a ScrapeCreators API key.",
+          "note_tr": "ScrapeCreators API anahtarı gerekir."
         },
         {
           "name": "LinkedIn Skills",
@@ -1614,17 +1775,6 @@
           "install": "claude plugin install expo@claude-plugins-official"
         },
         {
-          "name": "SwiftUI Expert (Antoine van der Lee)",
-          "repo": "AvdLee/SwiftUI-Agent-Skill",
-          "type": "skill",
-          "license": "MIT",
-          "description": "SwiftUI best practices on state, performance, modern APIs and view structure, by the author of SwiftLee.",
-          "description_tr": "SwiftLee'nin yazarından durum yönetimi, performans, güncel API'ler ve görünüm yapısı için SwiftUI önerileri.",
-          "use_when": "You want to modernise SwiftUI code.",
-          "use_when_tr": "SwiftUI kodunu güncellemek istiyorsan.",
-          "install": "/plugin marketplace add AvdLee/SwiftUI-Agent-Skill\n/plugin install swiftui-expert@swiftui-expert-skill"
-        },
-        {
           "name": "Pixelcore",
           "repo": "xikhar/pixelcore",
           "type": "skill",
@@ -1634,6 +1784,17 @@
           "use_when": "You want pixel art with depth.",
           "use_when_tr": "Derinliği olan piksel sanatı istiyorsan.",
           "install": "npx skills add xikhar/pixelcore"
+        },
+        {
+          "name": "SwiftUI Expert (Antoine van der Lee)",
+          "repo": "AvdLee/SwiftUI-Agent-Skill",
+          "type": "skill",
+          "license": "MIT",
+          "description": "SwiftUI best practices on state, performance, modern APIs and view structure, by the author of SwiftLee.",
+          "description_tr": "SwiftLee'nin yazarından durum yönetimi, performans, güncel API'ler ve görünüm yapısı için SwiftUI önerileri.",
+          "use_when": "You want to modernise SwiftUI code.",
+          "use_when_tr": "SwiftUI kodunu güncellemek istiyorsan.",
+          "install": "/plugin marketplace add AvdLee/SwiftUI-Agent-Skill\n/plugin install swiftui-expert@swiftui-expert-skill"
         },
         {
           "name": "ASO Skills",
@@ -1695,6 +1856,30 @@
           "note_tr": "Lisans yalnızca Unity'ye bağlı projeleri kapsar."
         },
         {
+          "name": "iOS Simulator Skill",
+          "repo": "conorluddy/ios-simulator-skill",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Builds, runs and tests iOS apps in the simulator with 31 scripts that keep their output short.",
+          "description_tr": "Çıktısını kısa tutan 31 betikle iOS uygulamalarını simülatörde derler, çalıştırır ve test eder.",
+          "use_when": "You want Claude to try your iOS app by itself.",
+          "use_when_tr": "Claude'un iOS uygulamanı kendi başına denemesini istiyorsan.",
+          "install": "/plugin marketplace add conorluddy/ios-simulator-skill\n/plugin install ios-simulator-skill@conorluddy",
+          "note": "Needs a Mac with Xcode.",
+          "note_tr": "Xcode kurulu bir Mac gerekir."
+        },
+        {
+          "name": "Xcode Build Optimization",
+          "repo": "AvdLee/Xcode-Build-Optimization-Agent-Skill",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Measures Xcode build times, finds what slows them down and plans the fixes, across six linked skills.",
+          "description_tr": "Xcode derleme sürelerini ölçer, neyin yavaşlattığını bulur ve düzeltme planı çıkarır; birbirine bağlı altı skill'den oluşur.",
+          "use_when": "Your Xcode project takes too long to build.",
+          "use_when_tr": "Xcode projen çok uzun sürede derleniyorsa.",
+          "install": "/plugin marketplace add AvdLee/Xcode-Build-Optimization-Agent-Skill\n/plugin install xcode-build-skills@xcode-build-skills"
+        },
+        {
           "name": "Chris Banes Skills",
           "repo": "chrisbanes/skills",
           "type": "skill",
@@ -1715,6 +1900,19 @@
           "use_when": "You write Kotlin and want advice from the language's own team.",
           "use_when_tr": "Kotlin yazıyor ve dilin kendi ekibinin yönlendirmesini istiyorsan.",
           "install": "npx skills add Kotlin/kotlin-agent-skills"
+        },
+        {
+          "name": "Game Dev Agentic Skills",
+          "repo": "thedivergentai/Game-Dev-Agentic-Skills",
+          "type": "collection",
+          "license": "LGPL-3.0",
+          "description": "Detailed Godot and Bevy knowledge for building games, including blueprints for many genres.",
+          "description_tr": "Birçok oyun türü için hazır planlar da içeren, ayrıntılı Godot ve Bevy oyun geliştirme bilgisi.",
+          "use_when": "You are making a game in Godot or Bevy.",
+          "use_when_tr": "Godot ya da Bevy ile oyun yapıyorsan.",
+          "install": "npx skills add thedivergentai/Game-Dev-Agentic-Skills/skills/godot-master",
+          "note": "Do not install with --all, it adds more than 180 skills. For Bevy use bevy-master in the same command.",
+          "note_tr": "--all ile kurma, 180'den fazla skill ekler. Bevy için aynı komutta bevy-master yaz."
         }
       ]
     },
@@ -1893,6 +2091,19 @@
           "install": "/plugin install azure@claude-plugins-official",
           "note": "It collects telemetry, which can be turned off. Review commands that create paid resources.",
           "note_tr": "Telemetri toplar, kapatılabilir. Ücretli kaynak açan komutları onaylamadan önce incele."
+        },
+        {
+          "name": "Microsoft Fabric Skills",
+          "repo": "microsoft/skills-for-fabric",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Microsoft's own skills for working with Fabric data, queries and Power BI reports.",
+          "description_tr": "Fabric verileri, sorguları ve Power BI raporlarıyla çalışmak için Microsoft'un kendi skill'leri.",
+          "use_when": "Your company's data lives in Microsoft Fabric.",
+          "use_when_tr": "Şirketinin verileri Microsoft Fabric'teyse.",
+          "install": "/plugin marketplace add microsoft/skills-for-fabric\n/plugin install fabric-skills@fabric-collection",
+          "note": "Power BI report authoring is a separate plugin: powerbi-authoring@fabric-collection.",
+          "note_tr": "Power BI rapor hazırlama ayrı bir eklenti: powerbi-authoring@fabric-collection."
         },
         {
           "name": "LangChain Skills",
@@ -2190,6 +2401,19 @@
           "note_tr": "Oluşan dosyayı paylaşmadan önce gizli bilgi var mı diye bak."
         },
         {
+          "name": "Elephant Goldfish Model",
+          "repo": "google/elephant-goldfish-model",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "Google's plugin for software design: one agent keeps the full context and writes the spec, others review it with fresh eyes.",
+          "description_tr": "Google'ın yazılım tasarımı eklentisi: bir ajan tüm bağlamı tutup tanımı yazar, diğerleri onu hiç bilmeden taze gözle inceler.",
+          "use_when": "You want a design document challenged before you write code.",
+          "use_when_tr": "Kod yazmadan önce tasarım belgenin sınanmasını istiyorsan.",
+          "install": "claude plugin marketplace add google/elephant-goldfish-model\nclaude plugin install egm@egm",
+          "note": "Start with /egm:egm.",
+          "note_tr": "/egm:egm ile başla."
+        },
+        {
           "name": "Compound Engineering",
           "repo": "EveryInc/compound-engineering-plugin",
           "type": "plugin",
@@ -2295,6 +2519,17 @@
           "install": "git clone https://github.com/frankbria/ralph-claude-code.git\ncd ralph-claude-code\n./install.sh",
           "note": "Claude Code now has its own /goal command that covers part of this.",
           "note_tr": "Claude Code'un kendi /goal komutu artık bunun bir kısmını karşılıyor."
+        },
+        {
+          "name": "Harness",
+          "repo": "revfactory/harness",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "Designs a team of specialist agents for your project from one sentence and writes the skills they use.",
+          "description_tr": "Tek cümleden projene uygun uzman ajan ekibini tasarlar ve kullanacakları skill'leri yazar.",
+          "use_when": "Your project is big enough to split between several agents.",
+          "use_when_tr": "Projen birkaç ajana bölünecek kadar büyükse.",
+          "install": "/plugin marketplace add revfactory/harness\n/plugin install harness@harness-marketplace"
         },
         {
           "name": "Waza",
@@ -2413,6 +2648,17 @@
           "install": "npx skills add https://github.com/antonbabenko/terraform-skill"
         },
         {
+          "name": "Code Review Skill",
+          "repo": "awesome-skills/code-review-skill",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Structured code review with separate guides for more than 20 languages and frameworks, loaded only when needed.",
+          "description_tr": "20'den fazla dil ve framework için yalnızca gerektiğinde yüklenen rehberlerle düzenli kod incelemesi.",
+          "use_when": "You want consistent reviews with clear severity levels.",
+          "use_when_tr": "Önem derecesi belli, tutarlı kod incelemesi istiyorsan.",
+          "install": "npx skills add awesome-skills/code-review-skill"
+        },
+        {
           "name": "AI Evals Skills",
           "repo": "ai-evals-course/evals-skills",
           "type": "skill",
@@ -2422,6 +2668,41 @@
           "use_when": "You are building an AI feature and need to know whether it really works.",
           "use_when_tr": "Yapay zekâ özelliği geliştiriyor ve gerçekten çalışıp çalışmadığını bilmek istiyorsan.",
           "install": "npx skills add https://github.com/ai-evals-course/evals-skills"
+        },
+        {
+          "name": "pg-aiguide",
+          "repo": "timescale/pg-aiguide",
+          "type": "plugin",
+          "license": "Apache-2.0",
+          "description": "Postgres best practices plus search over the official manual, so the database code Claude writes is current.",
+          "description_tr": "Claude'un güncel veritabanı kodu yazması için Postgres iyi uygulamaları ve resmi kılavuzda arama.",
+          "use_when": "You design tables or write queries for Postgres.",
+          "use_when_tr": "Postgres için tablo tasarlıyor ya da sorgu yazıyorsan.",
+          "install": "npx skills add timescale/pg-aiguide",
+          "note": "Made by the TimescaleDB team.",
+          "note_tr": "TimescaleDB ekibi hazırlıyor."
+        },
+        {
+          "name": "Brooks Lint",
+          "repo": "hyhmrright/brooks-lint",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Reviews code changes, architecture, technical debt and tests, and shows a reproducible example for what can break.",
+          "description_tr": "Kod değişikliklerini, mimariyi, teknik borcu ve testleri inceler, neyin bozulabileceğini tekrarlanabilir örnekle gösterir.",
+          "use_when": "You want review findings you can check yourself.",
+          "use_when_tr": "Kendin doğrulayabileceğin inceleme bulguları istiyorsan.",
+          "install": "/plugin marketplace add hyhmrright/brooks-lint\n/plugin install brooks-lint@brooks-lint-marketplace"
+        },
+        {
+          "name": "Aaronontheweb .NET Skills",
+          "repo": "Aaronontheweb/dotnet-skills",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "30 skills and 5 agents for professional .NET work, covering C#, Akka.NET, Aspire, EF Core and testing.",
+          "description_tr": "C#, Akka.NET, Aspire, EF Core ve test konularını kapsayan, profesyonel .NET işleri için 30 skill ve 5 ajan.",
+          "use_when": "You build applications with .NET.",
+          "use_when_tr": ".NET ile uygulama geliştiriyorsan.",
+          "install": "/plugin marketplace add Aaronontheweb/dotnet-skills\n/plugin install dotnet-skills@dotnet-skills"
         },
         {
           "name": "Sentry Skills",
@@ -2615,6 +2896,17 @@
           "note_tr": "MATLAB gerekir ve lisans yalnızca MathWorks ürünleriyle kullanıma izin verir. Kurulum programı eski sürümlerin yerine geçer."
         },
         {
+          "name": "Tutor Skills",
+          "repo": "bevibing/tutor-skills",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Turns PDFs, documents or a codebase into an Obsidian study vault and then quizzes you on it.",
+          "description_tr": "PDF'leri, dokümanları ya da bir kod tabanını Obsidian çalışma notlarına çevirir, sonra seni sınar.",
+          "use_when": "You are studying for an exam or learning a new project.",
+          "use_when_tr": "Sınava çalışıyor ya da yeni bir projeyi öğreniyorsan.",
+          "install": "npx skills add bevibing/tutor-skills"
+        },
+        {
           "name": "Claude Deep Research",
           "repo": "199-biotechnologies/claude-deep-research-skill",
           "type": "skill",
@@ -2710,6 +3002,32 @@
           "use_when": "You build web apps without a security background.",
           "use_when_tr": "Güvenlik bilgin olmadan web uygulaması yapıyorsan.",
           "install": "git clone https://github.com/BehiSecc/VibeSec-Skill ~/.claude/skills/vibesec"
+        },
+        {
+          "name": "Vibe Security",
+          "repo": "raroque/vibe-security-skill",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Checks apps written with AI for common security holes such as exposed keys, open Supabase tables and weak payment checks.",
+          "description_tr": "Yapay zekayla yazılmış uygulamalarda açıkta kalan anahtar, korumasız Supabase tablosu ve zayıf ödeme kontrolü gibi sık görülen açıkları arar.",
+          "use_when": "You built an app with AI and are about to publish it.",
+          "use_when_tr": "Yapay zekayla uygulama yaptın ve yayınlamak üzeresin.",
+          "install": "npx skills add https://github.com/raroque/vibe-security-skill --skill vibe-security",
+          "note": "Not a substitute for a professional audit.",
+          "note_tr": "Profesyonel bir güvenlik denetiminin yerini tutmaz."
+        },
+        {
+          "name": "GRC Skills",
+          "repo": "Sushegaad/Claude-Skills-Governance-Risk-and-Compliance",
+          "type": "collection",
+          "license": "MIT",
+          "description": "Compliance guidance for frameworks such as ISO 27001, SOC 2, GDPR, HIPAA and PCI DSS, one skill per framework.",
+          "description_tr": "ISO 27001, SOC 2, GDPR, HIPAA ve PCI DSS gibi çerçeveler için her biri ayrı skill olan uyum rehberi.",
+          "use_when": "You are preparing policies or evidence for an audit.",
+          "use_when_tr": "Denetim için politika ya da kanıt hazırlıyorsan.",
+          "install": "/plugin marketplace add Sushegaad/Claude-Skills-Governance-Risk-and-Compliance\n/plugin install iso27001@grc-skills",
+          "note": "Install only the frameworks you need. Not legal advice.",
+          "note_tr": "Yalnızca ihtiyacın olan çerçeveleri kur. Hukuki danışmanlık yerine geçmez."
         }
       ]
     },
@@ -2779,6 +3097,17 @@
           "use_when": "You run a blog that has to bring in search traffic.",
           "use_when_tr": "Arama trafiği getirmesi gereken bir blogun varsa.",
           "install": "/plugin marketplace add AgriciDaniel/claude-blog\n/plugin install claude-blog@agricidaniel-blog"
+        },
+        {
+          "name": "Illyism SEO Skills",
+          "repo": "Illyism/seo-skills",
+          "type": "collection",
+          "license": "MIT",
+          "description": "32 skills for technical SEO, on-page work and visibility in AI search.",
+          "description_tr": "Teknik SEO, sayfa içi düzenleme ve yapay zeka aramalarında görünürlük için 32 skill.",
+          "use_when": "You look after a site's search traffic.",
+          "use_when_tr": "Bir sitenin arama trafiğiyle ilgileniyorsan.",
+          "install": "npx skills add Illyism/seo-skills"
         },
         {
           "name": "SEOmator",
@@ -3357,6 +3686,19 @@
           "install": "npx skills add LottieFiles/motion-design-skill"
         },
         {
+          "name": "Claude Animation Skills",
+          "repo": "artemnovitckii/claude-animation-skills",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Turns a one-line idea into a finished vertical animation in styles such as a PS2 game, a life simulator or stick figures.",
+          "description_tr": "Tek satırlık bir fikri PS2 oyunu, yaşam simülasyonu ya da çöp adam gibi tarzlarda bitmiş dikey animasyona çevirir.",
+          "use_when": "You post reels and want animated ones without filming.",
+          "use_when_tr": "Reels paylaşıyor ve çekim yapmadan animasyon istiyorsan.",
+          "install": "/plugin marketplace add artemnovitckii/claude-animation-skills\n/plugin install animation-skills@claude-animation-skills",
+          "note": "macOS or Linux with ffmpeg, Node.js 18+ and Python 3.9+. The author has tested the git clone route in the README most fully.",
+          "note_tr": "macOS ya da Linux, ffmpeg, Node.js 18+ ve Python 3.9+ gerekir. Yazarın baştan sona denediği yol README'deki git clone kurulumu."
+        },
+        {
           "name": "Reanimate",
           "repo": "NiazMorshed2007/reanimate",
           "type": "skill",
@@ -3431,6 +3773,19 @@
           "note_tr": "Erken sürüm. İçindeki GSAP'ın kendi lisansı var."
         },
         {
+          "name": "Cinematic Skill",
+          "repo": "Moh4696/cinematic-skill",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Makes narrated, documentary-style films drawn entirely by code, with a script, a voice, public-domain photos and camera moves.",
+          "description_tr": "Metni, seslendirmesi, telifsiz fotoğrafları ve kamera hareketleriyle tamamen kodla çizilen belgesel tarzı filmler yapar.",
+          "use_when": "You want to tell a true story as a short film without footage.",
+          "use_when_tr": "Elinde görüntü olmadan gerçek bir hikayeyi kısa film olarak anlatmak istiyorsan.",
+          "install": "/plugin marketplace add Moh4696/cinematic-skill\n/plugin install cinematic-skill@cinematic-skill",
+          "note": "Needs ffmpeg and a few Python packages.",
+          "note_tr": "ffmpeg ve birkaç Python paketi gerekir."
+        },
+        {
           "name": "Collage B-Roll",
           "repo": "pyang5166/gbro-collage-broll",
           "type": "skill",
@@ -3457,6 +3812,32 @@
           "note_tr": "Apple silicon işlemcili Mac gerekir."
         },
         {
+          "name": "Claude Video Vision",
+          "repo": "jordanrendric/claude-video-vision",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Lets Claude watch a video by pulling out its frames and turning the sound into text, from a file or a YouTube link.",
+          "description_tr": "Dosyadan ya da YouTube bağlantısından kareleri çıkarıp sesi metne dökerek Claude'un video izlemesini sağlar.",
+          "use_when": "You want Claude to describe, summarise or review a video.",
+          "use_when_tr": "Claude'un bir videoyu anlatmasını, özetlemesini ya da incelemesini istiyorsan.",
+          "install": "/plugin marketplace add https://github.com/jordanrendric/claude-video-vision\n/plugin install claude-video-vision\n/setup-video-vision",
+          "note": "Needs ffmpeg. Gemini and OpenAI modes send data to those services; local Whisper keeps the audio on your computer.",
+          "note_tr": "ffmpeg gerekir. Gemini ve OpenAI seçenekleri veriyi bu servislere gönderir; yerel Whisper sesi bilgisayarında tutar."
+        },
+        {
+          "name": "Motion Video Kit",
+          "repo": "echris6/motion-video-kit",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Produces polished business commercials and has a separate critic review each version before it is called done.",
+          "description_tr": "Şirketler için özenli reklam filmleri üretir ve her sürümü bitti demeden önce ayrı bir eleştirmene inceletir.",
+          "use_when": "You need a business promo that looks professionally made.",
+          "use_when_tr": "Profesyonel görünen bir şirket tanıtımı gerekiyorsa.",
+          "install": "git clone https://github.com/echris6/motion-video-kit.git\ncp -r motion-video-kit/business-motion-film ~/.claude/skills/",
+          "note": "Needs ffmpeg and works best with HyperFrames.",
+          "note_tr": "ffmpeg gerekir, en iyi HyperFrames ile çalışır."
+        },
+        {
           "name": "Manim Skill",
           "repo": "adithya-s-k/manim_skill",
           "type": "collection",
@@ -3479,6 +3860,19 @@
           "install": "claude plugin marketplace add GoogleCloudPlatform/genmedia-creative-studio\nclaude plugin install genmedia@genmedia-creative-studio",
           "note": "Needs a Google Cloud project, and generation is billed there. Not an officially supported Google product.",
           "note_tr": "Google Cloud projesi gerekir ve üretim oradan ücretlendirilir. Google'ın resmi destek verdiği bir ürün değildir."
+        },
+        {
+          "name": "Motion Graphics Skills",
+          "repo": "charlie947/motion-graphics-skills",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Fifteen skills for launch-quality motion graphics made in code, starting from a short brand questionnaire.",
+          "description_tr": "Kısa bir marka anketiyle başlayan, lansman kalitesinde hareketli grafikleri kodla üreten 15 skill.",
+          "use_when": "You want branded motion graphics without After Effects.",
+          "use_when_tr": "After Effects olmadan markana uygun hareketli grafik istiyorsan.",
+          "install": "npx skills add charlie947/motion-graphics-skills",
+          "note": "Start with brand-intake. MP4 export needs HyperFrames, or ffmpeg with Chrome.",
+          "note_tr": "brand-intake ile başla. MP4 çıktısı için HyperFrames ya da ffmpeg ve Chrome gerekir."
         },
         {
           "name": "Video Explainer",
