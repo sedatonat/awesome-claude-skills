@@ -779,6 +779,19 @@
           "install": "claude plugin marketplace add https://github.com/viticci/shortcuts-playground-plugin\nclaude plugin install shortcuts-playground@shortcuts-playground"
         },
         {
+          "name": "Knowledge Compiler",
+          "repo": "GoogleCloudPlatform/knowledge-compiler",
+          "type": "collection",
+          "license": "Apache-2.0",
+          "description": "Turns slide decks, PDFs, Office files and long sessions into linked Markdown notes on your computer, so Claude remembers the project later.",
+          "description_tr": "Sunumları, PDF'leri, Office dosyalarını ve uzun oturumları bilgisayarında birbirine bağlı Markdown notlara çevirir, Claude projeyi sonra da hatırlar.",
+          "use_when": "You keep explaining the same project to Claude.",
+          "use_when_tr": "Aynı projeyi Claude'a tekrar tekrar anlatıyorsan.",
+          "install": "npx skills add GoogleCloudPlatform/knowledge-compiler -g -a claude-code",
+          "note": "Needs Python 3.10+. No account or API key.",
+          "note_tr": "Python 3.10+ gerekir. Hesap ya da API anahtarı istemez."
+        },
+        {
           "name": "Clipy Screen Recorder",
           "repo": "clipy-recorder/claude-code-screen-recorder",
           "type": "plugin",
@@ -931,17 +944,6 @@
           "install": "npx skills add ConardLi/garden-skills"
         },
         {
-          "name": "Jakub Krehel Skills",
-          "repo": "jakubkrehel/skills",
-          "type": "collection",
-          "license": "MIT",
-          "description": "Skills for interface polish: UI, motion, typography, colour, accessibility, layout and product writing, with exact values.",
-          "description_tr": "Arayüz inceliği için skill'ler: UI, hareket, tipografi, renk, erişilebilirlik, yerleşim ve ürün metni. Net değerler verir.",
-          "use_when": "The interface works but does not feel finished.",
-          "use_when_tr": "Arayüz çalışıyor ama bitmiş hissettirmiyorsa.",
-          "install": "npx skills add jakubkrehel/skills"
-        },
-        {
           "name": "MengTo Skills",
           "repo": "MengTo/Skills",
           "type": "collection",
@@ -951,6 +953,17 @@
           "use_when": "You want a showpiece effect with a working example behind it.",
           "use_when_tr": "Çalışan bir örneğe dayanan gösterişli bir efekt istiyorsan.",
           "install": "npx skills add MengTo/Skills"
+        },
+        {
+          "name": "Jakub Krehel Skills",
+          "repo": "jakubkrehel/skills",
+          "type": "collection",
+          "license": "MIT",
+          "description": "Skills for interface polish: UI, motion, typography, colour, accessibility, layout and product writing, with exact values.",
+          "description_tr": "Arayüz inceliği için skill'ler: UI, hareket, tipografi, renk, erişilebilirlik, yerleşim ve ürün metni. Net değerler verir.",
+          "use_when": "The interface works but does not feel finished.",
+          "use_when_tr": "Arayüz çalışıyor ama bitmiş hissettirmiyorsa.",
+          "install": "npx skills add jakubkrehel/skills"
         },
         {
           "name": "Pixel FX",
@@ -1469,6 +1482,17 @@
           "note_tr": "Denetleyici yalnızca Python 3 ister ve tek başına çalışır. Temizleme adımı ikinci bir model kullanır."
         },
         {
+          "name": "SeeCode",
+          "repo": "Aryanutkarsh/SeeCode",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Draws animated diagrams you can click through, in 45 types, and exports them as SVG, PNG, GIF or MP4.",
+          "description_tr": "45 türde, tıklayarak gezilebilen hareketli diyagramlar çizer; SVG, PNG, GIF ya da MP4 olarak dışa aktarır.",
+          "use_when": "You need to explain how a system or process works.",
+          "use_when_tr": "Bir sistemin ya da sürecin nasıl işlediğini anlatman gerekiyorsa.",
+          "install": "/plugin marketplace add Aryanutkarsh/seecode\n/plugin install seecode@seecode"
+        },
+        {
           "name": "slides-grab",
           "repo": "NomaDamas/slides-grab",
           "type": "CLI tool + skills",
@@ -1491,6 +1515,19 @@
           "use_when": "You want Claude to work from the content of a video.",
           "use_when_tr": "Claude'un bir videonun içeriğiyle çalışmasını istiyorsan.",
           "install": "npx @clipy/cli@latest context import \"<video-url>\""
+        },
+        {
+          "name": "Not Just X",
+          "repo": "farrashaykar/not-just-x",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Finds the habits that make text sound machine-made, explains them and rewrites the text without changing the facts.",
+          "description_tr": "Metni makine yazmış gibi gösteren alışkanlıkları bulur, nedenini açıklar ve bilgileri değiştirmeden yeniden yazar.",
+          "use_when": "You polish AI drafts in English, Indonesian or Mandarin.",
+          "use_when_tr": "İngilizce, Endonezce ya da Çince yapay zeka taslaklarını düzeltiyorsan.",
+          "install": "claude plugin marketplace add farrashaykar/not-just-x\nclaude plugin install not-just-x@not-just-x",
+          "note": "Very new project. Japanese, Korean and French are in beta; Turkish is not covered.",
+          "note_tr": "Çok yeni bir proje. Japonca, Korece ve Fransızca beta aşamasında, Türkçe desteği yok."
         }
       ]
     },
@@ -1764,6 +1801,19 @@
           "install": "npx skills add https://github.com/twostraws/swiftui-agent-skill --skill swiftui-pro"
         },
         {
+          "name": "Unity MCP (AI Game Developer)",
+          "repo": "IvanMurzak/Unity-MCP",
+          "type": "MCP server + skills",
+          "license": "Apache-2.0",
+          "description": "Connects Claude to the Unity editor so it can change scenes, assets and C# code, run tests and take screenshots.",
+          "description_tr": "Claude'u Unity editörüne bağlar; sahneleri, varlıkları ve C# kodunu değiştirir, test çalıştırır, ekran görüntüsü alır.",
+          "use_when": "You build games in Unity and want Claude working inside the editor.",
+          "use_when_tr": "Unity ile oyun yapıyor ve Claude'un editörde çalışmasını istiyorsan.",
+          "install": "npm install -g unity-mcp-cli\nunity-mcp-cli install-plugin ./MyUnityProject\nunity-mcp-cli open ./MyUnityProject\nunity-mcp-cli setup-mcp claude-code ./MyUnityProject --transport stdio",
+          "note": "Unity 2022.3 or newer. These commands use the local connection; the default cloud one needs an account and logs technical events.",
+          "note_tr": "Unity 2022.3 ya da üstü. Buradaki komutlar yerel bağlantı kurar; varsayılan bulut bağlantısı hesap ister ve teknik kayıt tutar."
+        },
+        {
           "name": "Expo Skills",
           "repo": "expo/skills",
           "type": "collection",
@@ -1795,6 +1845,19 @@
           "use_when": "You want to modernise SwiftUI code.",
           "use_when_tr": "SwiftUI kodunu güncellemek istiyorsan.",
           "install": "/plugin marketplace add AvdLee/SwiftUI-Agent-Skill\n/plugin install swiftui-expert@swiftui-expert-skill"
+        },
+        {
+          "name": "Wet Pixels",
+          "repo": "DeadInternetStudios/wet-pixels",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Draws and animates 2D pixel art for games and, in Godot, lights it in real time with weather and time of day.",
+          "description_tr": "Oyunlar için 2D piksel çizimi ve animasyonu yapar; Godot'ta gerçek zamanlı ışık, hava durumu ve günün saatini ekler.",
+          "use_when": "You are making a pixel art game and want a consistent look.",
+          "use_when_tr": "Piksel oyun yapıyor ve tutarlı bir görünüm istiyorsan.",
+          "install": "git clone https://github.com/DeadInternetStudios/wet-pixels.git\ncd wet-pixels\npython tools/install_skill.py --project ../MyGame --agent claude",
+          "note": "Alpha version. Replace ../MyGame with your project. Needs Python 3.10+ and Pillow; live lighting needs Godot 4.8.",
+          "note_tr": "Alfa sürümü. ../MyGame yerine kendi projeni yaz. Python 3.10+ ve Pillow, canlı ışık için Godot 4.8 gerekir."
         },
         {
           "name": "ASO Skills",
@@ -2738,6 +2801,19 @@
           "install": "/plugin marketplace add EricTechPro/super-board\n/plugin install super-board@super-board",
           "note": "It works autonomously and needs the gh CLI with access to your boards and repos. Try it on a test repo first.",
           "note_tr": "Kendi başına çalışır ve panolarına ve repolarına erişimi olan gh CLI ister. Önce bir deneme reposunda dene."
+        },
+        {
+          "name": "greeg",
+          "repo": "thiagodmont/greeg",
+          "type": "CLI tool + skill",
+          "license": "MIT",
+          "description": "Code search made for agents: shows definitions first and keeps results short, so Claude spends fewer tokens looking around.",
+          "description_tr": "Ajanlar için kod araması: önce tanımları gösterir ve sonucu kısa tutar, Claude kod ararken daha az token harcar.",
+          "use_when": "You work in a large codebase and searches flood the context.",
+          "use_when_tr": "Büyük bir kod tabanında çalışıyor ve aramalar bağlamı dolduruyorsa.",
+          "install": "brew install thiagodmont/greeg/greeg\ngreeg hook claude",
+          "note": "macOS or Linux. It adds a hook that reroutes Claude's rg and grep commands; remove it with --uninstall.",
+          "note_tr": "macOS ya da Linux. Claude'un rg ve grep komutlarını yönlendiren bir hook ekler; --uninstall ile kaldırılır."
         }
       ]
     },
@@ -3636,19 +3712,6 @@
           "install": "npx skills add Leonxlnx/earshot\npip install \"earshot @ git+https://github.com/Leonxlnx/earshot\""
         },
         {
-          "name": "Claude Animated Shorts",
-          "repo": "mromidev/claude-animated-shorts",
-          "type": "skill",
-          "license": "MIT",
-          "description": "Makes animated story shorts with 2D characters in a 3D world, using three.js and Remotion.",
-          "description_tr": "three.js ve Remotion ile 3D dünyada 2D karakterli kısa hikaye animasyonları yapar.",
-          "use_when": "You want story shorts with a distinct look.",
-          "use_when_tr": "Kendine özgü görünümü olan kısa hikayeler istiyorsan.",
-          "install": "git clone https://github.com/mromidev/claude-animated-shorts.git ~/.claude/skills/cartoon-3d-short",
-          "note": "Needs Remotion, Node.js, Python 3 and ffmpeg.",
-          "note_tr": "Remotion, Node.js, Python 3 ve ffmpeg gerekir."
-        },
-        {
           "name": "Explainer Video",
           "repo": "doorlessai/explainer-video",
           "type": "skill",
@@ -3660,6 +3723,19 @@
           "install": "npx skills add doorlessai/explainer-video",
           "note": "Not affiliated with the channels that inspired the styles.",
           "note_tr": "Stillere ilham veren kanallarla bağlantılı değildir."
+        },
+        {
+          "name": "Claude Animated Shorts",
+          "repo": "mromidev/claude-animated-shorts",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Makes animated story shorts with 2D characters in a 3D world, using three.js and Remotion.",
+          "description_tr": "three.js ve Remotion ile 3D dünyada 2D karakterli kısa hikaye animasyonları yapar.",
+          "use_when": "You want story shorts with a distinct look.",
+          "use_when_tr": "Kendine özgü görünümü olan kısa hikayeler istiyorsan.",
+          "install": "git clone https://github.com/mromidev/claude-animated-shorts.git ~/.claude/skills/cartoon-3d-short",
+          "note": "Needs Remotion, Node.js, Python 3 and ffmpeg.",
+          "note_tr": "Remotion, Node.js, Python 3 ve ffmpeg gerekir."
         },
         {
           "name": "OneTake",
@@ -3786,6 +3862,19 @@
           "note_tr": "ffmpeg ve birkaç Python paketi gerekir."
         },
         {
+          "name": "Higgsfield Skills",
+          "repo": "higgsfield-ai/skills",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Higgsfield's official skills for AI images and video, product photos, brand kits and YouTube thumbnails.",
+          "description_tr": "Higgsfield'ın yapay zeka görseli ve videosu, ürün fotoğrafı, marka kiti ve YouTube kapağı için resmi skill'leri.",
+          "use_when": "You already use Higgsfield and want to run it from Claude.",
+          "use_when_tr": "Higgsfield kullanıyor ve onu Claude'dan yönetmek istiyorsan.",
+          "install": "/plugin marketplace add higgsfield-ai/skills\n/plugin install higgsfield@higgsfield",
+          "note": "Needs a Higgsfield account; generation runs on their service.",
+          "note_tr": "Higgsfield hesabı gerekir, üretim onların servisinde yapılır."
+        },
+        {
           "name": "Collage B-Roll",
           "repo": "pyang5166/gbro-collage-broll",
           "type": "skill",
@@ -3797,6 +3886,17 @@
           "install": "git clone https://github.com/pyang5166/gbro-collage-broll.git ~/.claude/skills/gbro-collage-broll",
           "note": "Needs a paid Gemini API key, and the still-image step relies on Codex's built-in image tool. The docs are mainly in Chinese.",
           "note_tr": "Ücretli Gemini API anahtarı gerekir; durağan kare adımı Codex'in yerleşik görsel aracına dayanır. Dokümanlar ağırlıklı olarak Çince."
+        },
+        {
+          "name": "Bart's Motion Graphics",
+          "repo": "Barty-Bart/motion-graphics",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Six video skills: B-roll timed to your words, background removal, product promos, demos and sound effects.",
+          "description_tr": "Altı video skill'i: sözlerine göre zamanlanan ara görüntü, arka plan ayırma, ürün tanıtımı, demo ve ses efekti.",
+          "use_when": "You edit talking videos or product demos.",
+          "use_when_tr": "Konuşmalı video ya da ürün demosu kurguluyorsan.",
+          "install": "npx skills add Barty-Bart/motion-graphics"
         },
         {
           "name": "Ghost Editor",
