@@ -120,6 +120,17 @@
           "note_tr": "Node 22.20 ya da daha yenisi, video için de ffmpeg gerekir."
         },
         {
+          "name": "3DViz Pro Max",
+          "repo": "viettranx/3dviz-pro-max",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Plans and builds interactive 3D scenes in Three.js or Blender, then checks what really appears on screen.",
+          "description_tr": "Three.js ya da Blender ile etkileşimli 3D sahneler planlayıp kurar, sonra ekranda gerçekten ne göründüğünü denetler.",
+          "use_when": "You want an explorable 3D world or visual from an idea.",
+          "use_when_tr": "Bir fikirden gezilebilir 3D dünya ya da görsel istiyorsan.",
+          "install": "/plugin marketplace add viettranx/3dviz-pro-max\n/plugin install 3dviz-pro-max@3dviz-pro-max"
+        },
+        {
           "name": "CozyClay",
           "repo": "HaD0Yun/CozyClay",
           "type": "plugin",
@@ -291,6 +302,19 @@
           "install": "curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/ai-legal-claude/main/install.sh | bash",
           "note": "Not legal advice. Read the script before you run it.",
           "note_tr": "Hukuki tavsiye değildir. Çalıştırmadan önce betiği oku."
+        },
+        {
+          "name": "Product Engineering",
+          "repo": "phuryn/product-engineering",
+          "type": "collection",
+          "license": "MIT",
+          "description": "39 skills for taking a product from deciding what to build to running it with real users.",
+          "description_tr": "Ne yapılacağına karar vermekten gerçek kullanıcılarla yayında tutmaya kadar ürün geliştirme için 39 skill.",
+          "use_when": "You are a founder or product manager building with Claude.",
+          "use_when_tr": "Claude ile ürün geliştiren bir kurucu ya da ürün yöneticisiysen.",
+          "install": "claude plugin marketplace add phuryn/product-engineering\nclaude plugin install product@product-engineering",
+          "note": "Start with /product:start-here.",
+          "note_tr": "/product:start-here ile başla."
         },
         {
           "name": "Paywall Expert",
@@ -1027,17 +1051,6 @@
           "install": "npx skills add xikhar/papercraft"
         },
         {
-          "name": "Hairline",
-          "repo": "lucasmarkes/hairline",
-          "type": "library + skill",
-          "license": "MIT",
-          "description": "Thirty-three isometric line illustrations that react to the pointer. They work with React or plain DOM, have no dependencies, and come with an agent skill.",
-          "description_tr": "İmlece tepki veren otuz üç izometrik çizgi illüstrasyon. React ya da düz DOM ile çalışır, bağımlılığı yoktur ve bir ajan skill'iyle birlikte gelir.",
-          "use_when": "An empty state, feature grid or hero needs a light illustration.",
-          "use_when_tr": "Boş ekran, özellik ızgarası ya da giriş alanı için hafif bir illüstrasyon gerekiyorsa.",
-          "install": "npx skills add lucasmarkes/hairline\nnpm i @lucasmarkes/hairline"
-        },
-        {
           "name": "Unslop Anything",
           "repo": "erkamyaman/unslop-anything",
           "type": "plugin",
@@ -1051,6 +1064,17 @@
           "note_tr": "Skill ücretsiz, Deep Clean eklentisi ücretli."
         },
         {
+          "name": "Hairline",
+          "repo": "lucasmarkes/hairline",
+          "type": "library + skill",
+          "license": "MIT",
+          "description": "Thirty-three isometric line illustrations that react to the pointer. They work with React or plain DOM, have no dependencies, and come with an agent skill.",
+          "description_tr": "İmlece tepki veren otuz üç izometrik çizgi illüstrasyon. React ya da düz DOM ile çalışır, bağımlılığı yoktur ve bir ajan skill'iyle birlikte gelir.",
+          "use_when": "An empty state, feature grid or hero needs a light illustration.",
+          "use_when_tr": "Boş ekran, özellik ızgarası ya da giriş alanı için hafif bir illüstrasyon gerekiyorsa.",
+          "install": "npx skills add lucasmarkes/hairline\nnpm i @lucasmarkes/hairline"
+        },
+        {
           "name": "Designer Skills",
           "repo": "Owl-Listener/designer-skills",
           "type": "collection",
@@ -1062,17 +1086,15 @@
           "install": "/plugin marketplace add Owl-Listener/designer-skills\n/plugin install ux-strategy@designer-skills"
         },
         {
-          "name": "Figwright",
-          "repo": "awdr74100/figwright",
-          "type": "MCP server + skills",
+          "name": "Nothing Design",
+          "repo": "dominikmartn/nothing-design-skill",
+          "type": "skill",
           "license": "MIT",
-          "description": "A two-way link between Claude and Figma: turns a selected design into code, and draws screens and components on the canvas.",
-          "description_tr": "Claude ile Figma arasında iki yönlü bağlantı: seçili tasarımı koda çevirir, tuvale ekran ve bileşen çizer.",
-          "use_when": "You want to work with Figma without a paid Dev Mode seat.",
-          "use_when_tr": "Ücretli Dev Mode koltuğu olmadan Figma ile çalışmak istiyorsan.",
-          "install": "# Add this MCP server to .mcp.json: npx -y @figwright/mcp@latest\n# Then import the Figma plugin from the latest GitHub release\nnpx skills add awdr74100/figwright/skills",
-          "note": "Not an official Figma product. It needs the Figma desktop app.",
-          "note_tr": "Resmi bir Figma ürünü değil. Figma masaüstü uygulaması gerekir."
+          "description": "Designs interfaces in a style inspired by Nothing devices: black and white, dot-matrix details and strong typography.",
+          "description_tr": "Nothing cihazlarından esinlenen tarzda arayüz tasarlar: siyah beyaz, nokta matris detaylar ve güçlü tipografi.",
+          "use_when": "You like a plain, industrial look.",
+          "use_when_tr": "Sade ve endüstriyel bir görünüm seviyorsan.",
+          "install": "git clone https://github.com/dominikmartn/nothing-design-skill.git\ncp -r nothing-design-skill/nothing-design ~/.claude/skills/"
         },
         {
           "name": "Line-Art Animation",
@@ -1086,6 +1108,19 @@
           "install": "git clone https://github.com/JDhruv14/line-art-animation.git\ncd line-art-animation\nclaude plugin marketplace add \"$PWD\"\nclaude plugin install line-art-animation@line-art-animation-kit",
           "note": "Needs Node 22.18 or newer.",
           "note_tr": "Node 22.18 ya da daha yenisi gerekir."
+        },
+        {
+          "name": "Figwright",
+          "repo": "awdr74100/figwright",
+          "type": "MCP server + skills",
+          "license": "MIT",
+          "description": "A two-way link between Claude and Figma: turns a selected design into code, and draws screens and components on the canvas.",
+          "description_tr": "Claude ile Figma arasında iki yönlü bağlantı: seçili tasarımı koda çevirir, tuvale ekran ve bileşen çizer.",
+          "use_when": "You want to work with Figma without a paid Dev Mode seat.",
+          "use_when_tr": "Ücretli Dev Mode koltuğu olmadan Figma ile çalışmak istiyorsan.",
+          "install": "# Add this MCP server to .mcp.json: npx -y @figwright/mcp@latest\n# Then import the Figma plugin from the latest GitHub release\nnpx skills add awdr74100/figwright/skills",
+          "note": "Not an official Figma product. It needs the Figma desktop app.",
+          "note_tr": "Resmi bir Figma ürünü değil. Figma masaüstü uygulaması gerekir."
         },
         {
           "name": "Material 3 Skill",
@@ -1121,6 +1156,19 @@
           "use_when": "One icon is missing and nothing online matches.",
           "use_when_tr": "Bir ikon eksik ve internettekiler uymuyorsa.",
           "install": "npx skills add Jaksenc/icon-design -g"
+        },
+        {
+          "name": "Unslop Dashboard",
+          "repo": "yasirnoori/unslop-dashboard",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Redesigns an AI-made dashboard layer by layer, from spacing to charts, while keeping every name and number.",
+          "description_tr": "Yapay zekanın yaptığı bir paneli boşluklardan grafiklere kadar katman katman yeniden tasarlar, isim ve sayıları korur.",
+          "use_when": "Your dashboard or admin panel looks generic.",
+          "use_when_tr": "Gösterge ya da yönetim panelin sıradan duruyorsa.",
+          "install": "git clone https://github.com/yasirnoori/unslop-dashboard.git\nmkdir -p ~/.claude/skills\ncp -r unslop-dashboard/unslop-dashboard ~/.claude/skills/",
+          "note": "For product screens, not marketing pages.",
+          "note_tr": "Ürün ekranları için, tanıtım sayfaları için değil."
         },
         {
           "name": "Deslop UI",
@@ -1432,6 +1480,19 @@
           "install": "claude mcp add excel --scope user -- uvx excel-mcp-server stdio --allow-dir /path/to/workbooks"
         },
         {
+          "name": "Stack Diagram",
+          "repo": "caru-ini/stack-diagram",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Turns one sentence about your tech stack into an architecture diagram with the official logos.",
+          "description_tr": "Teknoloji yığınını anlattığın tek cümleden resmi logolarla mimari diyagramı çizer.",
+          "use_when": "You need a clean architecture picture for a README or slide.",
+          "use_when_tr": "README ya da sunum için temiz bir mimari görseli gerekiyorsa.",
+          "install": "npx skills add caru-ini/stack-diagram",
+          "note": "Needs Python 3.9+ and internet access for the logos.",
+          "note_tr": "Python 3.9+ ve logolar için internet gerekir."
+        },
+        {
           "name": "Translate Book",
           "repo": "deusyu/translate-book",
           "type": "skill",
@@ -1456,6 +1517,30 @@
           "install": "claude mcp add excalidraw --scope user -- npx -y mcp-excalidraw-server",
           "note": "Needs Node.js 20+. The optional share command uploads an encrypted copy to excalidraw.com.",
           "note_tr": "Node.js 20+ gerekir. İsteğe bağlı paylaşım komutu şifreli bir kopyayı excalidraw.com'a yükler."
+        },
+        {
+          "name": "Hire Your MCK",
+          "repo": "brianlee0113/hire-your-mck",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Builds consulting-style PowerPoint decks with editable charts, and an Excel file listing the source of every number.",
+          "description_tr": "Düzenlenebilir grafikleri olan danışmanlık tarzı PowerPoint sunumu ve her sayının kaynağını gösteren bir Excel dosyası hazırlar.",
+          "use_when": "You need to present a decision to managers or a board.",
+          "use_when_tr": "Yöneticilere ya da yönetim kuruluna bir karar sunacaksan.",
+          "install": "claude plugin install hire-your-mck --marketplace brianlee0113/hire-your-mck",
+          "note": "Independent project by a former consultant. Check the sources before presenting.",
+          "note_tr": "Eski bir danışmanın bağımsız projesi. Sunmadan önce kaynakları kontrol et."
+        },
+        {
+          "name": "ELI5",
+          "repo": "DreambigOu/ELI5",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Explains any topic at the level of the listener, whether that is a child, a parent, a manager or an engineer.",
+          "description_tr": "Her konuyu dinleyene göre anlatır: çocuk, ebeveyn, yönetici ya da mühendis.",
+          "use_when": "You must explain something technical to someone who is not.",
+          "use_when_tr": "Teknik bir konuyu teknik olmayan birine anlatman gerekiyorsa.",
+          "install": "git clone https://github.com/DreambigOu/ELI5.git\ncp -r ELI5/skills/eli5 ~/.claude/skills/eli5"
         },
         {
           "name": "Pretty Mermaid",
@@ -1695,6 +1780,19 @@
           "note_tr": "Analytics API'leri açık bir Google Cloud projesi gerekir."
         },
         {
+          "name": "YouTube Research Skills",
+          "repo": "TubeLabHQ/youtube-research-skills",
+          "type": "collection",
+          "license": "MIT",
+          "description": "Finds YouTube niches and breakout videos, explains why they worked and suggests ideas and titles for your channel.",
+          "description_tr": "YouTube'da yükselen nişleri ve videoları bulur, neden tuttuğunu açıklar, kanalına fikir ve başlık önerir.",
+          "use_when": "You run a YouTube channel and plan what to film next.",
+          "use_when_tr": "YouTube kanalın var ve sıradaki videoyu planlıyorsan.",
+          "install": "claude plugin marketplace add TubeLabHQ/youtube-research-skills\nclaude plugin install youtube-research@tubelab",
+          "note": "Needs a TubeLab account; some skills work best on its paid plan.",
+          "note_tr": "TubeLab hesabı gerekir, bazı skill'ler ücretli planda iyi çalışır."
+        },
+        {
           "name": "Claude YouTube",
           "repo": "AgriciDaniel/claude-youtube",
           "type": "skill",
@@ -1801,6 +1899,19 @@
           "install": "npx skills add https://github.com/twostraws/swiftui-agent-skill --skill swiftui-pro"
         },
         {
+          "name": "Wet Pixels",
+          "repo": "DeadInternetStudios/wet-pixels",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Draws and animates 2D pixel art for games and, in Godot, lights it in real time with weather and time of day.",
+          "description_tr": "Oyunlar için 2D piksel çizimi ve animasyonu yapar; Godot'ta gerçek zamanlı ışık, hava durumu ve günün saatini ekler.",
+          "use_when": "You are making a pixel art game and want a consistent look.",
+          "use_when_tr": "Piksel oyun yapıyor ve tutarlı bir görünüm istiyorsan.",
+          "install": "git clone https://github.com/DeadInternetStudios/wet-pixels.git\ncd wet-pixels\npython tools/install_skill.py --project ../MyGame --agent claude",
+          "note": "Alpha version. Replace ../MyGame with your project. Needs Python 3.10+ and Pillow; live lighting needs Godot 4.8.",
+          "note_tr": "Alfa sürümü. ../MyGame yerine kendi projeni yaz. Python 3.10+ ve Pillow, canlı ışık için Godot 4.8 gerekir."
+        },
+        {
           "name": "Unity MCP (AI Game Developer)",
           "repo": "IvanMurzak/Unity-MCP",
           "type": "MCP server + skills",
@@ -1847,17 +1958,15 @@
           "install": "/plugin marketplace add AvdLee/SwiftUI-Agent-Skill\n/plugin install swiftui-expert@swiftui-expert-skill"
         },
         {
-          "name": "Wet Pixels",
-          "repo": "DeadInternetStudios/wet-pixels",
-          "type": "skill",
+          "name": "ShipSwift",
+          "repo": "signerlabs/ShipSwift",
+          "type": "collection",
           "license": "MIT",
-          "description": "Draws and animates 2D pixel art for games and, in Godot, lights it in real time with weather and time of day.",
-          "description_tr": "Oyunlar için 2D piksel çizimi ve animasyonu yapar; Godot'ta gerçek zamanlı ışık, hava durumu ve günün saatini ekler.",
-          "use_when": "You are making a pixel art game and want a consistent look.",
-          "use_when_tr": "Piksel oyun yapıyor ve tutarlı bir görünüm istiyorsan.",
-          "install": "git clone https://github.com/DeadInternetStudios/wet-pixels.git\ncd wet-pixels\npython tools/install_skill.py --project ../MyGame --agent claude",
-          "note": "Alpha version. Replace ../MyGame with your project. Needs Python 3.10+ and Pillow; live lighting needs Godot 4.8.",
-          "note_tr": "Alfa sürümü. ../MyGame yerine kendi projeni yaz. Python 3.10+ ve Pillow, canlı ışık için Godot 4.8 gerekir."
+          "description": "Ready SwiftUI components and skills, including animations and charts, that Claude can place into a real iOS app.",
+          "description_tr": "Claude'un gerçek bir iOS uygulamasına yerleştirebileceği, animasyon ve grafikler dahil hazır SwiftUI bileşenleri ve skill'ler.",
+          "use_when": "You want a polished iOS app without building each part.",
+          "use_when_tr": "Her parçayı sıfırdan yapmadan özenli bir iOS uygulaması istiyorsan.",
+          "install": "npx skills add signerlabs/ShipSwift"
         },
         {
           "name": "ASO Skills",
@@ -1919,6 +2028,19 @@
           "note_tr": "Lisans yalnızca Unity'ye bağlı projeleri kapsar."
         },
         {
+          "name": "App Store Preflight",
+          "repo": "truongduy2611/app-store-preflight-skills",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Scans an iOS or macOS project for common reasons Apple rejects apps, before you submit it.",
+          "description_tr": "iOS ya da macOS projeni göndermeden önce Apple'ın sık ret nedenleri açısından tarar.",
+          "use_when": "You are about to send an app to the App Store.",
+          "use_when_tr": "App Store'a uygulama göndermek üzeresin.",
+          "install": "npx skills add truongduy2611/app-store-preflight-skills",
+          "note": "Works with the asc command-line tool. Passing does not guarantee approval.",
+          "note_tr": "asc komut satırı aracıyla çalışır. Temiz çıkması onay garantisi değildir."
+        },
+        {
           "name": "iOS Simulator Skill",
           "repo": "conorluddy/ios-simulator-skill",
           "type": "plugin",
@@ -1930,6 +2052,19 @@
           "install": "/plugin marketplace add conorluddy/ios-simulator-skill\n/plugin install ios-simulator-skill@conorluddy",
           "note": "Needs a Mac with Xcode.",
           "note_tr": "Xcode kurulu bir Mac gerekir."
+        },
+        {
+          "name": "Axiom",
+          "repo": "CharlesWiltgen/Axiom",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "291 skills and 44 agents for Apple platforms, covering Swift 6, SwiftUI, memory leaks, data migrations and build errors.",
+          "description_tr": "Swift 6, SwiftUI, bellek sızıntısı, veri taşıma ve derleme hatalarını kapsayan, Apple platformları için 291 skill ve 44 ajan.",
+          "use_when": "You develop for iPhone, iPad, Mac or Apple Watch.",
+          "use_when_tr": "iPhone, iPad, Mac ya da Apple Watch için geliştiriyorsan.",
+          "install": "/plugin marketplace add CharlesWiltgen/Axiom",
+          "note": "Then search for axiom in the /plugin menu and install it.",
+          "note_tr": "Ardından /plugin menüsünde axiom aratıp kur."
         },
         {
           "name": "Xcode Build Optimization",
@@ -2523,6 +2658,19 @@
           "install": "npm install -g @playwright/cli@latest"
         },
         {
+          "name": "100x Engineer",
+          "repo": "DeadInternetStudios/100x-engineer-skill",
+          "type": "skill + CLI",
+          "license": "MIT",
+          "description": "Helps Claude finish a half-built app: it builds what is missing, runs the checks itself and keeps a report of what was and was not tested.",
+          "description_tr": "Yarım kalmış bir uygulamayı Claude'a tamamlatır: eksikleri yapar, kontrolleri kendisi çalıştırır, neyin denenip neyin denenmediğini raporlar.",
+          "use_when": "Your agent keeps saying it works and it does not.",
+          "use_when_tr": "Ajanın sürekli çalışıyor diyor ama çalışmıyorsa.",
+          "install": "git clone https://github.com/DeadInternetStudios/100x-engineer-skill.git\ncd 100x-engineer-skill\n./scripts/install.sh --also claude --dry-run\n./scripts/install.sh --also claude",
+          "note": "Needs Node 22+ and Git. Long runs use a lot of your plan, and it may publish a preview online if you are signed in to hosting; turn that off with 100x config set deploy.preview off --global.",
+          "note_tr": "Node 22+ ve Git gerekir. Uzun çalışmalar kotanı hızlı harcar; hosting hesabın açıksa önizlemeyi internete koyabilir, kapatmak için: 100x config set deploy.preview off --global."
+        },
+        {
           "name": "Fullstack Dev Skills",
           "repo": "Jeffallan/claude-skills",
           "type": "collection",
@@ -2722,6 +2870,17 @@
           "install": "npx skills add awesome-skills/code-review-skill"
         },
         {
+          "name": "Beautiful Rust",
+          "repo": "morganlinton/BeautifulRust",
+          "type": "plugin",
+          "license": "MIT",
+          "description": "Three skills for writing, reviewing and porting code to clean, idiomatic Rust, plus a ready lint configuration.",
+          "description_tr": "Temiz ve Rust'a uygun kod yazmak, incelemek ve başka dillerden taşımak için üç skill ve hazır lint ayarı.",
+          "use_when": "You write Rust or are moving a project to it.",
+          "use_when_tr": "Rust yazıyor ya da bir projeyi Rust'a taşıyorsan.",
+          "install": "/plugin marketplace add morganlinton/BeautifulRust\n/plugin install beautiful-rust@beautiful-rust"
+        },
+        {
           "name": "AI Evals Skills",
           "repo": "ai-evals-course/evals-skills",
           "type": "skill",
@@ -2731,6 +2890,19 @@
           "use_when": "You are building an AI feature and need to know whether it really works.",
           "use_when_tr": "Yapay zekâ özelliği geliştiriyor ve gerçekten çalışıp çalışmadığını bilmek istiyorsan.",
           "install": "npx skills add https://github.com/ai-evals-course/evals-skills"
+        },
+        {
+          "name": "Context Engineering Kit",
+          "repo": "NeoLabHQ/context-engineering-kit",
+          "type": "collection",
+          "license": "GPL-3.0",
+          "description": "A set of small plugins that improve Claude's results, such as making it reflect on its own work, while adding few tokens.",
+          "description_tr": "Claude'un kendi işini gözden geçirmesi gibi yöntemlerle sonucu iyileştiren, az token ekleyen küçük eklentiler.",
+          "use_when": "You want better answers without a heavy framework.",
+          "use_when_tr": "Ağır bir sistem kurmadan daha iyi sonuç istiyorsan.",
+          "install": "/plugin marketplace add NeoLabHQ/context-engineering-kit\n/plugin install reflexion@NeoLabHQ/context-engineering-kit",
+          "note": "Each plugin installs separately; reflexion is one of them.",
+          "note_tr": "Her eklenti ayrı kurulur, reflexion bunlardan biri."
         },
         {
           "name": "pg-aiguide",
@@ -3701,17 +3873,6 @@
           "note_tr": "Remotion bazı şirketler için ücretli lisans ister."
         },
         {
-          "name": "Earshot",
-          "repo": "Leonxlnx/earshot",
-          "type": "skill + CLI",
-          "license": "MIT",
-          "description": "Sound effects for agents that cannot hear. Ask in words and it renders a new take from a catalogue of 922 designs, or builds a new sound. It runs on your CPU with no audio model.",
-          "description_tr": "Duyamayan ajanlar için ses efektleri. Kelimelerle istersin; 922 tasarımlık katalogdan yeni bir kayıt üretir ya da sıfırdan ses kurar. Ses modeli olmadan işlemcinde çalışır.",
-          "use_when": "Your app, game or video needs sound effects.",
-          "use_when_tr": "Uygulaman, oyunun ya da videon ses efekti istiyorsa.",
-          "install": "npx skills add Leonxlnx/earshot\npip install \"earshot @ git+https://github.com/Leonxlnx/earshot\""
-        },
-        {
           "name": "Explainer Video",
           "repo": "doorlessai/explainer-video",
           "type": "skill",
@@ -3723,6 +3884,17 @@
           "install": "npx skills add doorlessai/explainer-video",
           "note": "Not affiliated with the channels that inspired the styles.",
           "note_tr": "Stillere ilham veren kanallarla bağlantılı değildir."
+        },
+        {
+          "name": "Earshot",
+          "repo": "Leonxlnx/earshot",
+          "type": "skill + CLI",
+          "license": "MIT",
+          "description": "Sound effects for agents that cannot hear. Ask in words and it renders a new take from a catalogue of 922 designs, or builds a new sound. It runs on your CPU with no audio model.",
+          "description_tr": "Duyamayan ajanlar için ses efektleri. Kelimelerle istersin; 922 tasarımlık katalogdan yeni bir kayıt üretir ya da sıfırdan ses kurar. Ses modeli olmadan işlemcinde çalışır.",
+          "use_when": "Your app, game or video needs sound effects.",
+          "use_when_tr": "Uygulaman, oyunun ya da videon ses efekti istiyorsa.",
+          "install": "npx skills add Leonxlnx/earshot\npip install \"earshot @ git+https://github.com/Leonxlnx/earshot\""
         },
         {
           "name": "Claude Animated Shorts",
@@ -3834,6 +4006,19 @@
           "install": "git clone https://github.com/JohnHeibel/ClaudeAnimationBase.git\ncd ClaudeAnimationBase\nnpm install",
           "note": "Needs Node.js, Chrome and FFmpeg. Rendering is slow without a GPU.",
           "note_tr": "Node.js, Chrome ve FFmpeg gerekir. Ekran kartı yoksa render yavaştır."
+        },
+        {
+          "name": "Vox Director",
+          "repo": "Alisa0808/vox-director",
+          "type": "skill",
+          "license": "MIT",
+          "description": "Turns a topic into a paper-collage explainer video with script, motion, voice-over, music and captions.",
+          "description_tr": "Bir konuyu metni, hareketi, seslendirmesi, müziği ve altyazısıyla kağıt kolaj tarzı anlatım videosuna çevirir.",
+          "use_when": "You want an editorial-style explainer from one sentence.",
+          "use_when_tr": "Tek cümleden dergi havasında bir anlatım videosu istiyorsan.",
+          "install": "git clone https://github.com/Alisa0808/vox-director.git ~/.claude/skills/vox-director",
+          "note": "Needs a paid Atlas Cloud API key, ffmpeg and Python. Not connected to Vox.",
+          "note_tr": "Ücretli Atlas Cloud API anahtarı, ffmpeg ve Python gerekir. Vox ile bağlantısı yok."
         },
         {
           "name": "motionmaxxing",
@@ -4057,6 +4242,19 @@
           "use_when": "You want scroll storytelling that also works on phones.",
           "use_when_tr": "Telefonda da çalışan kaydırmalı anlatım istiyorsan.",
           "install": "/plugin marketplace add nateherkai/scroll-craft\n/plugin install nateherk-design"
+        },
+        {
+          "name": "Claude Design Skills",
+          "repo": "freshtechbro/claudedesignskills",
+          "type": "collection",
+          "license": "MIT",
+          "description": "Knowledge of 3D and animation libraries for websites, including Three.js, GSAP, React Three Fiber and Babylon.js.",
+          "description_tr": "Three.js, GSAP, React Three Fiber ve Babylon.js gibi web 3D ve animasyon kütüphanelerinin bilgisi.",
+          "use_when": "You build sites with 3D or scroll animation.",
+          "use_when_tr": "3D ya da kaydırma animasyonlu site yapıyorsan.",
+          "install": "/plugin marketplace add freshtechbro/claudedesignskills\n/plugin install threejs-webgl",
+          "note": "27 plugins, install the ones you need. Last updated in November 2025.",
+          "note_tr": "27 eklenti var, ihtiyacın olanı kur. Son güncelleme Kasım 2025."
         },
         {
           "name": "Pagination Independence",

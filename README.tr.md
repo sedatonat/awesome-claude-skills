@@ -4,9 +4,9 @@
 
 [English](README.md) · **Türkçe**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-321-d97757) [![Stars](https://img.shields.io/github/stars/sedatonat/awesome-claude-skills?style=social)](https://github.com/sedatonat/awesome-claude-skills/stargazers)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-337-d97757) [![Stars](https://img.shields.io/github/stars/sedatonat/awesome-claude-skills?style=social)](https://github.com/sedatonat/awesome-claude-skills/stargazers)
 
-**16 kategoride 321 Claude skill'i, eklentisi ve aracı. Her birinin orijinal repo bağlantısı, sade açıklaması ve kurulum komutu burada.**
+**16 kategoride 337 Claude skill'i, eklentisi ve aracı. Her birinin orijinal repo bağlantısı, sade açıklaması ve kurulum komutu burada.**
 
 İyi Claude skill'leri GitHub'a ve sosyal medyaya dağılmış durumda, kopyaları da aslıyla karıştırmak kolay. Bu liste her zaman **orijinal kaynağa** bağlantı verir, skill'in ne yaptığını ve ne zaman işe yaradığını anlatır; lisans kısıtı, API anahtarı gibi sürprizleri kurmadan önce söyler.
 
@@ -16,22 +16,22 @@
 
 | Kategori | Skill'ler |
 |---|---|
-| 🧊 **[3D](#3d)** | [Blender MCP](#blender-mcp) · [Blender Skills](#blender-skills) · [Blender Agent Skills](#blender-agent-skills) · [Three.js Skills](#three-js-skills) · [KiCAD MCP Server](#kicad-mcp-server) · [Blender Anything](#blender-anything) · [Claymation](#claymation) · [CozyClay](#cozyclay) · [Shader Skills](#shader-skills) |
-| 💼 **[İş, Finans ve Kariyer](#business)** | [Career Ops](#career-ops) · [AI Job Search](#ai-job-search) · [Financial Services (Anthropic)](#financial-services-anthropic) · [PM Skills](#pm-skills) · [Trading Skills](#trading-skills) · [Claude for Legal (Anthropic)](#claude-for-legal-anthropic) · [Product Manager Skills](#product-manager-skills) · [Founder Skill](#founder-skill) · [Wondel.ai Skills](#wondel-ai-skills) · [Resume Skills](#resume-skills) · [AI Legal Claude](#ai-legal-claude) · [Paywall Expert](#paywall-expert) · [Power BI Agentic Development](#power-bi-agentic-development) · [Amazon Skills](#amazon-skills) |
+| 🧊 **[3D](#3d)** | [Blender MCP](#blender-mcp) · [Blender Skills](#blender-skills) · [Blender Agent Skills](#blender-agent-skills) · [Three.js Skills](#three-js-skills) · [KiCAD MCP Server](#kicad-mcp-server) · [Blender Anything](#blender-anything) · [Claymation](#claymation) · [3DViz Pro Max](#3dviz-pro-max) · [CozyClay](#cozyclay) · [Shader Skills](#shader-skills) |
+| 💼 **[İş, Finans ve Kariyer](#business)** | [Career Ops](#career-ops) · [AI Job Search](#ai-job-search) · [Financial Services (Anthropic)](#financial-services-anthropic) · [PM Skills](#pm-skills) · [Trading Skills](#trading-skills) · [Claude for Legal (Anthropic)](#claude-for-legal-anthropic) · [Product Manager Skills](#product-manager-skills) · [Founder Skill](#founder-skill) · [Wondel.ai Skills](#wondel-ai-skills) · [Resume Skills](#resume-skills) · [AI Legal Claude](#ai-legal-claude) · [Product Engineering](#product-engineering) · [Paywall Expert](#paywall-expert) · [Power BI Agentic Development](#power-bi-agentic-development) · [Amazon Skills](#amazon-skills) |
 | 🤖 **[Claude Verimlilik ve Ajanlar](#productivity)** | [Superpowers](#superpowers) · [ECC](#ecc) · [Skill Creator](#skill-creator) · [Agency Agents](#agency-agents) · [Graphify](#graphify) · [Agent Reach](#agent-reach) · [Caveman](#caveman) · [Claude Mem](#claude-mem) · [RTK](#rtk) · [Ruflo](#ruflo) · [Headroom](#headroom) · [I Have ADHD](#i-have-adhd) · [Context Mode](#context-mode) · [Knowledge Work Plugins](#knowledge-work-plugins) · [Google Workspace CLI](#google-workspace-cli) · [Beads](#beads) · [Claude HUD](#claude-hud) · [Planning with Files](#planning-with-files) · [Task Master](#task-master) · [n8n MCP](#n8n-mcp) · [ccusage](#ccusage) · [Agent Skills for Context Engineering](#agent-skills-for-context-engineering) · [Prompt Master](#prompt-master) · [ICM Architect](#icm-architect) · [ccstatusline](#ccstatusline) · [Desktop Commander](#desktop-commander) · [Claude Squad](#claude-squad) · [CCPM](#ccpm) · [Autoresearch](#autoresearch) · [n8n Skills](#n8n-skills) · [Ars Contexta](#ars-contexta) · [memsearch](#memsearch) · [Prompt Improver](#prompt-improver) · [Obsidian Claude PKM](#obsidian-claude-pkm) · [Claude Code Transcripts](#claude-code-transcripts) · [Shortcuts Playground](#shortcuts-playground) · [Knowledge Compiler](#knowledge-compiler) · [Clipy Screen Recorder](#clipy-screen-recorder) |
-| 🎨 **[Tasarım ve Arayüz](#design)** | [UI UX Pro Max](#ui-ux-pro-max) · [Awesome DESIGN.md](#awesome-design-md) · [Taste](#taste) · [Impeccable](#impeccable) · [Hallmark](#hallmark) · [Emil Kowalski Skills](#emil-kowalski-skills) · [Unslop](#unslop) · [Huashu Design](#huashu-design) · [Modern Web Guidance](#modern-web-guidance) · [Stitch Skills](#stitch-skills) · [Garden Skills](#garden-skills) · [MengTo Skills](#mengto-skills) · [Jakub Krehel Skills](#jakub-krehel-skills) · [Pixel FX](#pixel-fx) · [Apple Design](#apple-design) · [Transitions.dev](#transitions-dev) · [21st MCP (Magic MCP)](#21st-mcp-magic-mcp) · [Papercraft](#papercraft) · [Hairline](#hairline) · [Unslop Anything](#unslop-anything) · [Designer Skills](#designer-skills) · [Figwright](#figwright) · [Line-Art Animation](#line-art-animation) · [Material 3 Skill](#material-3-skill) · [Banana Claude](#banana-claude) · [Icon Design](#icon-design) · [Deslop UI](#deslop-ui) · [Hue](#hue) |
-| 📄 **[Doküman ve İçerik](#documents)** | [MarkItDown](#markitdown) · [Archify](#archify) · [PPT Master](#ppt-master) · [Humanizer](#humanizer) · [Diagram Design](#diagram-design) · [Obsidian Skills](#obsidian-skills) · [Craft Anything](#craft-anything) · [Astryx](#astryx) · [Frontend Slides](#frontend-slides) · [Anatomy](#anatomy) · [Guizang PPT](#guizang-ppt) · [Baoyu Skills](#baoyu-skills) · [Claude Obsidian](#claude-obsidian) · [Kami](#kami) · [Visual Explainer](#visual-explainer) · [HTML PPT Studio](#html-ppt-studio) · [Architecture Diagram Generator](#architecture-diagram-generator) · [Answer Me with HTML](#answer-me-with-html) · [Avoid AI Writing](#avoid-ai-writing) · [draw.io MCP](#draw-io-mcp) · [Teardown](#teardown) · [Excalidraw Diagram](#excalidraw-diagram) · [Excel MCP Server](#excel-mcp-server) · [Translate Book](#translate-book) · [Excalidraw MCP](#excalidraw-mcp) · [Pretty Mermaid](#pretty-mermaid) · [SlopMonster](#slopmonster) · [SeeCode](#seecode) · [slides-grab](#slides-grab) · [Video to Markdown](#video-to-markdown) · [Not Just X](#not-just-x) |
+| 🎨 **[Tasarım ve Arayüz](#design)** | [UI UX Pro Max](#ui-ux-pro-max) · [Awesome DESIGN.md](#awesome-design-md) · [Taste](#taste) · [Impeccable](#impeccable) · [Hallmark](#hallmark) · [Emil Kowalski Skills](#emil-kowalski-skills) · [Unslop](#unslop) · [Huashu Design](#huashu-design) · [Modern Web Guidance](#modern-web-guidance) · [Stitch Skills](#stitch-skills) · [Garden Skills](#garden-skills) · [MengTo Skills](#mengto-skills) · [Jakub Krehel Skills](#jakub-krehel-skills) · [Pixel FX](#pixel-fx) · [Apple Design](#apple-design) · [Transitions.dev](#transitions-dev) · [21st MCP (Magic MCP)](#21st-mcp-magic-mcp) · [Papercraft](#papercraft) · [Unslop Anything](#unslop-anything) · [Hairline](#hairline) · [Designer Skills](#designer-skills) · [Nothing Design](#nothing-design) · [Line-Art Animation](#line-art-animation) · [Figwright](#figwright) · [Material 3 Skill](#material-3-skill) · [Banana Claude](#banana-claude) · [Icon Design](#icon-design) · [Unslop Dashboard](#unslop-dashboard) · [Deslop UI](#deslop-ui) · [Hue](#hue) |
+| 📄 **[Doküman ve İçerik](#documents)** | [MarkItDown](#markitdown) · [Archify](#archify) · [PPT Master](#ppt-master) · [Humanizer](#humanizer) · [Diagram Design](#diagram-design) · [Obsidian Skills](#obsidian-skills) · [Craft Anything](#craft-anything) · [Astryx](#astryx) · [Frontend Slides](#frontend-slides) · [Anatomy](#anatomy) · [Guizang PPT](#guizang-ppt) · [Baoyu Skills](#baoyu-skills) · [Claude Obsidian](#claude-obsidian) · [Kami](#kami) · [Visual Explainer](#visual-explainer) · [HTML PPT Studio](#html-ppt-studio) · [Architecture Diagram Generator](#architecture-diagram-generator) · [Answer Me with HTML](#answer-me-with-html) · [Avoid AI Writing](#avoid-ai-writing) · [draw.io MCP](#draw-io-mcp) · [Teardown](#teardown) · [Excalidraw Diagram](#excalidraw-diagram) · [Excel MCP Server](#excel-mcp-server) · [Stack Diagram](#stack-diagram) · [Translate Book](#translate-book) · [Excalidraw MCP](#excalidraw-mcp) · [Hire Your MCK](#hire-your-mck) · [ELI5](#eli5) · [Pretty Mermaid](#pretty-mermaid) · [SlopMonster](#slopmonster) · [SeeCode](#seecode) · [slides-grab](#slides-grab) · [Video to Markdown](#video-to-markdown) · [Not Just X](#not-just-x) |
 | 🌐 **[Alan Adı ve Marka](#domains)** | [Domain Name Brainstormer](#domain-name-brainstormer) · [Logo Design](#logo-design) · [ChatDomain Researcher](#chatdomain-researcher) |
-| 📣 **[Pazarlama ve Sosyal Medya](#marketing)** | [Marketing Skills](#marketing-skills) · [Instagram Agent](#instagram-agent) · [YouTube Agent](#youtube-agent) · [Claude Ads](#claude-ads) · [Social Media Research Skills](#social-media-research-skills) · [LinkedIn Skills](#linkedin-skills) · [LinkedIn Agent](#linkedin-agent) · [Social Media Skills](#social-media-skills) · [Google Analytics MCP](#google-analytics-mcp) · [Claude YouTube](#claude-youtube) · [Instagram Skills](#instagram-skills) |
-| 📱 **[Mobil Uygulama ve Oyun](#mobile)** | [Claude Code Game Studios](#claude-code-game-studios) · [Gamedev Agent Skills](#gamedev-agent-skills) · [App Store Compliance](#app-store-compliance) · [Mobile MCP](#mobile-mcp) · [Godogen](#godogen) · [SwiftUI Pro (Paul Hudson)](#swiftui-pro-paul-hudson) · [Unity MCP (AI Game Developer)](#unity-mcp-ai-game-developer) · [Expo Skills](#expo-skills) · [Pixelcore](#pixelcore) · [SwiftUI Expert (Antoine van der Lee)](#swiftui-expert-antoine-van-der-lee) · [Wet Pixels](#wet-pixels) · [ASO Skills](#aso-skills) · [NB3 Pixel Craft](#nb3-pixel-craft) · [React Native Skills (Callstack)](#react-native-skills-callstack) · [Swift Concurrency](#swift-concurrency) · [Unity Skills](#unity-skills) · [iOS Simulator Skill](#ios-simulator-skill) · [Xcode Build Optimization](#xcode-build-optimization) · [Chris Banes Skills](#chris-banes-skills) · [Kotlin Agent Skills](#kotlin-agent-skills) · [Game Dev Agentic Skills](#game-dev-agentic-skills) |
+| 📣 **[Pazarlama ve Sosyal Medya](#marketing)** | [Marketing Skills](#marketing-skills) · [Instagram Agent](#instagram-agent) · [YouTube Agent](#youtube-agent) · [Claude Ads](#claude-ads) · [Social Media Research Skills](#social-media-research-skills) · [LinkedIn Skills](#linkedin-skills) · [LinkedIn Agent](#linkedin-agent) · [Social Media Skills](#social-media-skills) · [Google Analytics MCP](#google-analytics-mcp) · [YouTube Research Skills](#youtube-research-skills) · [Claude YouTube](#claude-youtube) · [Instagram Skills](#instagram-skills) |
+| 📱 **[Mobil Uygulama ve Oyun](#mobile)** | [Claude Code Game Studios](#claude-code-game-studios) · [Gamedev Agent Skills](#gamedev-agent-skills) · [App Store Compliance](#app-store-compliance) · [Mobile MCP](#mobile-mcp) · [Godogen](#godogen) · [SwiftUI Pro (Paul Hudson)](#swiftui-pro-paul-hudson) · [Wet Pixels](#wet-pixels) · [Unity MCP (AI Game Developer)](#unity-mcp-ai-game-developer) · [Expo Skills](#expo-skills) · [Pixelcore](#pixelcore) · [SwiftUI Expert (Antoine van der Lee)](#swiftui-expert-antoine-van-der-lee) · [ShipSwift](#shipswift) · [ASO Skills](#aso-skills) · [NB3 Pixel Craft](#nb3-pixel-craft) · [React Native Skills (Callstack)](#react-native-skills-callstack) · [Swift Concurrency](#swift-concurrency) · [Unity Skills](#unity-skills) · [App Store Preflight](#app-store-preflight) · [iOS Simulator Skill](#ios-simulator-skill) · [Axiom](#axiom) · [Xcode Build Optimization](#xcode-build-optimization) · [Chris Banes Skills](#chris-banes-skills) · [Kotlin Agent Skills](#kotlin-agent-skills) · [Game Dev Agentic Skills](#game-dev-agentic-skills) |
 | ☁️ **[Platformlar ve Bulut](#platforms)** | [Vercel Agent Skills](#vercel-agent-skills) · [Google Skills](#google-skills) · [Hugging Face Skills](#hugging-face-skills) · [Gemini Skills](#gemini-skills) · [NVIDIA Skills](#nvidia-skills) · [AWS Agent Toolkit](#aws-agent-toolkit) · [Cloudflare Skills](#cloudflare-skills) · [Browserbase Skills](#browserbase-skills) · [Microsoft Skills](#microsoft-skills) · [Supabase Agent Skills](#supabase-agent-skills) · [Apify Agent Skills](#apify-agent-skills) · [Stripe AI](#stripe-ai) · [Salesforce Skills](#salesforce-skills) · [Azure Skills](#azure-skills) · [Microsoft Fabric Skills](#microsoft-fabric-skills) · [LangChain Skills](#langchain-skills) |
-| 💻 **[Programlama ve Kod](#programming)** | [Rea](#rea) · [Matt Pocock Skills](#matt-pocock-skills) · [Karpathy Guidelines](#karpathy-guidelines) · [Ponytail](#ponytail) · [Spec Kit](#spec-kit) · [gstack](#gstack) · [Addy Osmani Agent Skills](#addy-osmani-agent-skills) · [Understand Anything](#understand-anything) · [CodeGraph](#codegraph) · [OpenSpec](#openspec) · [Claude Code Best Practice](#claude-code-best-practice) · [CLI-Anything](#cli-anything) · [Context7](#context7) · [Chrome DevTools MCP](#chrome-devtools-mcp) · [Open Code Review](#open-code-review) · [BMad Method](#bmad-method) · [Agent Browser](#agent-browser) · [oh-my-claudecode](#oh-my-claudecode) · [Codex Plugin for Claude Code](#codex-plugin-for-claude-code) · [Rattle](#rattle) · [Serena](#serena) · [Repomix](#repomix) · [Elephant Goldfish Model](#elephant-goldfish-model) · [Compound Engineering](#compound-engineering) · [SuperClaude](#superclaude) · [Rust Anything](#rust-anything) · [Playwright CLI](#playwright-cli) · [Fullstack Dev Skills](#fullstack-dev-skills) · [Claude Context](#claude-context) · [GSD Core](#gsd-core) · [shadcn Improve](#shadcn-improve) · [Ralph for Claude Code](#ralph-for-claude-code) · [Harness](#harness) · [Waza](#waza) · [Dev Browser](#dev-browser) · [.NET Skills](#net-skills) · [Anthony Fu Skills](#anthony-fu-skills) · [tstack](#tstack) · [Golang Skills](#golang-skills) · [cc-sdd](#cc-sdd) · [Playwright Skill](#playwright-skill) · [claudecode.nvim](#claudecode-nvim) · [Terraform Skill](#terraform-skill) · [Code Review Skill](#code-review-skill) · [AI Evals Skills](#ai-evals-skills) · [pg-aiguide](#pg-aiguide) · [Brooks Lint](#brooks-lint) · [Aaronontheweb .NET Skills](#aaronontheweb-net-skills) · [Sentry Skills](#sentry-skills) · [Atlas](#atlas) · [Super Board](#super-board) · [greeg](#greeg) |
+| 💻 **[Programlama ve Kod](#programming)** | [Rea](#rea) · [Matt Pocock Skills](#matt-pocock-skills) · [Karpathy Guidelines](#karpathy-guidelines) · [Ponytail](#ponytail) · [Spec Kit](#spec-kit) · [gstack](#gstack) · [Addy Osmani Agent Skills](#addy-osmani-agent-skills) · [Understand Anything](#understand-anything) · [CodeGraph](#codegraph) · [OpenSpec](#openspec) · [Claude Code Best Practice](#claude-code-best-practice) · [CLI-Anything](#cli-anything) · [Context7](#context7) · [Chrome DevTools MCP](#chrome-devtools-mcp) · [Open Code Review](#open-code-review) · [BMad Method](#bmad-method) · [Agent Browser](#agent-browser) · [oh-my-claudecode](#oh-my-claudecode) · [Codex Plugin for Claude Code](#codex-plugin-for-claude-code) · [Rattle](#rattle) · [Serena](#serena) · [Repomix](#repomix) · [Elephant Goldfish Model](#elephant-goldfish-model) · [Compound Engineering](#compound-engineering) · [SuperClaude](#superclaude) · [Rust Anything](#rust-anything) · [Playwright CLI](#playwright-cli) · [100x Engineer](#100x-engineer) · [Fullstack Dev Skills](#fullstack-dev-skills) · [Claude Context](#claude-context) · [GSD Core](#gsd-core) · [shadcn Improve](#shadcn-improve) · [Ralph for Claude Code](#ralph-for-claude-code) · [Harness](#harness) · [Waza](#waza) · [Dev Browser](#dev-browser) · [.NET Skills](#net-skills) · [Anthony Fu Skills](#anthony-fu-skills) · [tstack](#tstack) · [Golang Skills](#golang-skills) · [cc-sdd](#cc-sdd) · [Playwright Skill](#playwright-skill) · [claudecode.nvim](#claudecode-nvim) · [Terraform Skill](#terraform-skill) · [Code Review Skill](#code-review-skill) · [Beautiful Rust](#beautiful-rust) · [AI Evals Skills](#ai-evals-skills) · [Context Engineering Kit](#context-engineering-kit) · [pg-aiguide](#pg-aiguide) · [Brooks Lint](#brooks-lint) · [Aaronontheweb .NET Skills](#aaronontheweb-net-skills) · [Sentry Skills](#sentry-skills) · [Atlas](#atlas) · [Super Board](#super-board) · [greeg](#greeg) |
 | 🔬 **[Araştırma ve Bilim](#research)** | [Last 30 Days](#last-30-days) · [Scientific Agent Skills](#scientific-agent-skills) · [Academic Research Skills](#academic-research-skills) · [Socratic Tutor (Jane Street)](#socratic-tutor-jane-street) · [NotebookLM Py](#notebooklm-py) · [AI Research Skills](#ai-research-skills) · [Zotero MCP](#zotero-mcp) · [Codebase to Course](#codebase-to-course) · [Hyperresearch](#hyperresearch) · [Autoresearch Genealogy](#autoresearch-genealogy) · [paper2code](#paper2code) · [MATLAB Agentic Toolkit](#matlab-agentic-toolkit) · [Tutor Skills](#tutor-skills) · [Claude Deep Research](#claude-deep-research) |
 | 🔐 **[Güvenlik](#security)** | [Security Audit (Cloudflare)](#security-audit-cloudflare) · [Cybersecurity Skills](#cybersecurity-skills) · [SkillSpector](#skillspector) · [Trail of Bits Skills](#trail-of-bits-skills) · [Skill Scanner](#skill-scanner) · [VibeSec](#vibesec) · [Vibe Security](#vibe-security) · [GRC Skills](#grc-skills) |
 | 🔎 **[SEO](#seo)** | [Claude SEO](#claude-seo) · [OpenSEO](#openseo) · [GEO SEO Claude](#geo-seo-claude) · [Web Quality Skills](#web-quality-skills) · [Claude Blog](#claude-blog) · [Illyism SEO Skills](#illyism-seo-skills) · [SEOmator](#seomator) · [SEO Audit](#seo-audit) · [Technical SEO](#technical-seo) · [SEO AEO GEO Ultimate](#seo-aeo-geo-ultimate) · [Search Console](#search-console) |
 | 📚 **[Skill Koleksiyonları](#collections)** | [Anthropic Skills](#anthropic-skills) · [Awesome Claude Skills (Composio)](#awesome-claude-skills-composio) · [Awesome Claude Code](#awesome-claude-code) · [Agentic Awesome Skills](#agentic-awesome-skills) · [Claude Plugins Official](#claude-plugins-official) · [Find Skills (Vercel)](#find-skills-vercel) · [wshobson Agents](#wshobson-agents) · [Book to Skill](#book-to-skill) · [VoltAgent Agent Skills](#voltagent-agent-skills) · [Claude Code Templates](#claude-code-templates) · [Alireza Claude Skills](#alireza-claude-skills) · [Awesome Claude Code Subagents](#awesome-claude-code-subagents) · [Awesome Claude Skills (Travis)](#awesome-claude-skills-travis) · [Skill Seekers](#skill-seekers) · [MiniMax Skills](#minimax-skills) · [Awesome Claude Skills (BehiSecc)](#awesome-claude-skills-behisecc) · [Agent Skills Registry (Tech Leads Club)](#agent-skills-registry-tech-leads-club) · [Awesome Claude Video Skills](#awesome-claude-video-skills) · [Build with Claude](#build-with-claude) · [Softaworks Agent Toolkit](#softaworks-agent-toolkit) |
-| 🎬 **[Video, Ses ve Animasyon](#video)** | [HyperFrames](#hyperframes) · [OpenMontage](#openmontage) · [Open Generative AI](#open-generative-ai) · [Lemo Opuscar](#lemo-opuscar) · [Video Use](#video-use) · [Video Shotcraft](#video-shotcraft) · [Brag](#brag) · [Claude Video (Watch)](#claude-video-watch) · [Rea Video](#rea-video) · [OpenMotion](#openmotion) · [Wan 2.2](#wan-2-2) · [GSAP Skills](#gsap-skills) · [FFmpeg Skill](#ffmpeg-skill) · [Cinetic](#cinetic) · [Stickman Video Director](#stickman-video-director) · [Remotion Skills](#remotion-skills) · [Earshot](#earshot) · [Explainer Video](#explainer-video) · [Claude Animated Shorts](#claude-animated-shorts) · [OneTake](#onetake) · [Motion Design Skill](#motion-design-skill) · [Claude Animation Skills](#claude-animation-skills) · [Reanimate](#reanimate) · [Anything2Explainer](#anything2explainer) · [Bang Motion](#bang-motion) · [Motion Skills](#motion-skills) · [Claude Animation Base](#claude-animation-base) · [motionmaxxing](#motionmaxxing) · [Cinematic Skill](#cinematic-skill) · [Higgsfield Skills](#higgsfield-skills) · [Collage B-Roll](#collage-b-roll) · [Bart's Motion Graphics](#bart-s-motion-graphics) · [Ghost Editor](#ghost-editor) · [Claude Video Vision](#claude-video-vision) · [Motion Video Kit](#motion-video-kit) · [Manim Skill](#manim-skill) · [GenMedia Creative Studio](#genmedia-creative-studio) · [Motion Graphics Skills](#motion-graphics-skills) · [Video Explainer](#video-explainer) · [Sfxwright](#sfxwright) |
-| 🖥️ **[Web Sitesi ve Klonlama](#websites)** | [AI Website Cloner](#ai-website-cloner) · [Replica](#replica) · [Scroll World](#scroll-world) · [Scroll Craft](#scroll-craft) · [Pagination Independence](#pagination-independence) |
+| 🎬 **[Video, Ses ve Animasyon](#video)** | [HyperFrames](#hyperframes) · [OpenMontage](#openmontage) · [Open Generative AI](#open-generative-ai) · [Lemo Opuscar](#lemo-opuscar) · [Video Use](#video-use) · [Video Shotcraft](#video-shotcraft) · [Brag](#brag) · [Claude Video (Watch)](#claude-video-watch) · [Rea Video](#rea-video) · [OpenMotion](#openmotion) · [Wan 2.2](#wan-2-2) · [GSAP Skills](#gsap-skills) · [FFmpeg Skill](#ffmpeg-skill) · [Cinetic](#cinetic) · [Stickman Video Director](#stickman-video-director) · [Remotion Skills](#remotion-skills) · [Explainer Video](#explainer-video) · [Earshot](#earshot) · [Claude Animated Shorts](#claude-animated-shorts) · [OneTake](#onetake) · [Motion Design Skill](#motion-design-skill) · [Claude Animation Skills](#claude-animation-skills) · [Reanimate](#reanimate) · [Anything2Explainer](#anything2explainer) · [Bang Motion](#bang-motion) · [Motion Skills](#motion-skills) · [Claude Animation Base](#claude-animation-base) · [Vox Director](#vox-director) · [motionmaxxing](#motionmaxxing) · [Cinematic Skill](#cinematic-skill) · [Higgsfield Skills](#higgsfield-skills) · [Collage B-Roll](#collage-b-roll) · [Bart's Motion Graphics](#bart-s-motion-graphics) · [Ghost Editor](#ghost-editor) · [Claude Video Vision](#claude-video-vision) · [Motion Video Kit](#motion-video-kit) · [Manim Skill](#manim-skill) · [GenMedia Creative Studio](#genmedia-creative-studio) · [Motion Graphics Skills](#motion-graphics-skills) · [Video Explainer](#video-explainer) · [Sfxwright](#sfxwright) |
+| 🖥️ **[Web Sitesi ve Klonlama](#websites)** | [AI Website Cloner](#ai-website-cloner) · [Replica](#replica) · [Scroll World](#scroll-world) · [Scroll Craft](#scroll-craft) · [Claude Design Skills](#claude-design-skills) · [Pagination Independence](#pagination-independence) |
 
 ## En çok yıldız alanlar
 
@@ -206,6 +206,24 @@ Bir tarifi ya da çizimi three.js ile kodla yapılmış stop-motion kil sahnesin
 
 ```bash
 npx skills add fournarin/claymation
+```
+
+<a id="3dviz-pro-max"></a>
+
+### [3DViz Pro Max](https://github.com/viettranx/3dviz-pro-max)
+
+![Stars](https://img.shields.io/github/stars/viettranx/3dviz-pro-max?style=flat&label=%E2%98%85&color=d97757) **Tür:** plugin · **Lisans:** MIT
+
+Three.js ya da Blender ile etkileşimli 3D sahneler planlayıp kurar, sonra ekranda gerçekten ne göründüğünü denetler.
+
+- **Ne zaman kullanılır:** Bir fikirden gezilebilir 3D dünya ya da görsel istiyorsan.
+- **Kaynak:** [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max)
+
+**Kurulum**
+
+```bash
+/plugin marketplace add viettranx/3dviz-pro-max
+/plugin install 3dviz-pro-max@3dviz-pro-max
 ```
 
 <a id="cozyclay"></a>
@@ -457,6 +475,25 @@ Sözleşme inceleyen, riskli maddeleri işaretleyen, gizlilik sözleşmesi hazı
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/ai-legal-claude/main/install.sh | bash
+```
+
+<a id="product-engineering"></a>
+
+### [Product Engineering](https://github.com/phuryn/product-engineering)
+
+![Stars](https://img.shields.io/github/stars/phuryn/product-engineering?style=flat&label=%E2%98%85&color=d97757) **Tür:** collection · **Lisans:** MIT
+
+Ne yapılacağına karar vermekten gerçek kullanıcılarla yayında tutmaya kadar ürün geliştirme için 39 skill.
+
+- **Ne zaman kullanılır:** Claude ile ürün geliştiren bir kurucu ya da ürün yöneticisiysen.
+- **Bilmekte fayda var:** /product:start-here ile başla.
+- **Kaynak:** [phuryn/product-engineering](https://github.com/phuryn/product-engineering)
+
+**Kurulum**
+
+```bash
+claude plugin marketplace add phuryn/product-engineering
+claude plugin install product@product-engineering
 ```
 
 <a id="paywall-expert"></a>
@@ -1545,24 +1582,6 @@ Sayfadan katlanarak yükselen karton parçalarla, üç boyutlu kitap tarzında o
 npx skills add xikhar/papercraft
 ```
 
-<a id="hairline"></a>
-
-### [Hairline](https://github.com/lucasmarkes/hairline)
-
-![Stars](https://img.shields.io/github/stars/lucasmarkes/hairline?style=flat&label=%E2%98%85&color=d97757) **Tür:** library + skill · **Lisans:** MIT
-
-İmlece tepki veren otuz üç izometrik çizgi illüstrasyon. React ya da düz DOM ile çalışır, bağımlılığı yoktur ve bir ajan skill'iyle birlikte gelir.
-
-- **Ne zaman kullanılır:** Boş ekran, özellik ızgarası ya da giriş alanı için hafif bir illüstrasyon gerekiyorsa.
-- **Kaynak:** [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline)
-
-**Kurulum**
-
-```bash
-npx skills add lucasmarkes/hairline
-npm i @lucasmarkes/hairline
-```
-
 <a id="unslop-anything"></a>
 
 ### [Unslop Anything](https://github.com/erkamyaman/unslop-anything)
@@ -1580,6 +1599,24 @@ Bir mobil uygulamayı ya da siteyi yapay zeka üretimi gösteren noktaları bulu
 ```bash
 /plugin marketplace add erkamyaman/unslop-anything
 /plugin install unslop-anything@unslop-anything
+```
+
+<a id="hairline"></a>
+
+### [Hairline](https://github.com/lucasmarkes/hairline)
+
+![Stars](https://img.shields.io/github/stars/lucasmarkes/hairline?style=flat&label=%E2%98%85&color=d97757) **Tür:** library + skill · **Lisans:** MIT
+
+İmlece tepki veren otuz üç izometrik çizgi illüstrasyon. React ya da düz DOM ile çalışır, bağımlılığı yoktur ve bir ajan skill'iyle birlikte gelir.
+
+- **Ne zaman kullanılır:** Boş ekran, özellik ızgarası ya da giriş alanı için hafif bir illüstrasyon gerekiyorsa.
+- **Kaynak:** [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline)
+
+**Kurulum**
+
+```bash
+npx skills add lucasmarkes/hairline
+npm i @lucasmarkes/hairline
 ```
 
 <a id="designer-skills"></a>
@@ -1600,24 +1637,22 @@ Tasarımcının gerçek sürecini izleyen eklentiler: araştırma, UX stratejisi
 /plugin install ux-strategy@designer-skills
 ```
 
-<a id="figwright"></a>
+<a id="nothing-design"></a>
 
-### [Figwright](https://github.com/awdr74100/figwright)
+### [Nothing Design](https://github.com/dominikmartn/nothing-design-skill)
 
-![Stars](https://img.shields.io/github/stars/awdr74100/figwright?style=flat&label=%E2%98%85&color=d97757) **Tür:** MCP server + skills · **Lisans:** MIT
+![Stars](https://img.shields.io/github/stars/dominikmartn/nothing-design-skill?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill · **Lisans:** MIT
 
-Claude ile Figma arasında iki yönlü bağlantı: seçili tasarımı koda çevirir, tuvale ekran ve bileşen çizer.
+Nothing cihazlarından esinlenen tarzda arayüz tasarlar: siyah beyaz, nokta matris detaylar ve güçlü tipografi.
 
-- **Ne zaman kullanılır:** Ücretli Dev Mode koltuğu olmadan Figma ile çalışmak istiyorsan.
-- **Bilmekte fayda var:** Resmi bir Figma ürünü değil. Figma masaüstü uygulaması gerekir.
-- **Kaynak:** [awdr74100/figwright](https://github.com/awdr74100/figwright)
+- **Ne zaman kullanılır:** Sade ve endüstriyel bir görünüm seviyorsan.
+- **Kaynak:** [dominikmartn/nothing-design-skill](https://github.com/dominikmartn/nothing-design-skill)
 
 **Kurulum**
 
 ```bash
-# Add this MCP server to .mcp.json: npx -y @figwright/mcp@latest
-# Then import the Figma plugin from the latest GitHub release
-npx skills add awdr74100/figwright/skills
+git clone https://github.com/dominikmartn/nothing-design-skill.git
+cp -r nothing-design-skill/nothing-design ~/.claude/skills/
 ```
 
 <a id="line-art-animation"></a>
@@ -1639,6 +1674,26 @@ git clone https://github.com/JDhruv14/line-art-animation.git
 cd line-art-animation
 claude plugin marketplace add "$PWD"
 claude plugin install line-art-animation@line-art-animation-kit
+```
+
+<a id="figwright"></a>
+
+### [Figwright](https://github.com/awdr74100/figwright)
+
+![Stars](https://img.shields.io/github/stars/awdr74100/figwright?style=flat&label=%E2%98%85&color=d97757) **Tür:** MCP server + skills · **Lisans:** MIT
+
+Claude ile Figma arasında iki yönlü bağlantı: seçili tasarımı koda çevirir, tuvale ekran ve bileşen çizer.
+
+- **Ne zaman kullanılır:** Ücretli Dev Mode koltuğu olmadan Figma ile çalışmak istiyorsan.
+- **Bilmekte fayda var:** Resmi bir Figma ürünü değil. Figma masaüstü uygulaması gerekir.
+- **Kaynak:** [awdr74100/figwright](https://github.com/awdr74100/figwright)
+
+**Kurulum**
+
+```bash
+# Add this MCP server to .mcp.json: npx -y @figwright/mcp@latest
+# Then import the Figma plugin from the latest GitHub release
+npx skills add awdr74100/figwright/skills
 ```
 
 <a id="material-3-skill"></a>
@@ -1692,6 +1747,26 @@ Uygulamanda kullandığın sete uyan SVG ikonlar ya da sıfırdan yeni bir set �
 
 ```bash
 npx skills add Jaksenc/icon-design -g
+```
+
+<a id="unslop-dashboard"></a>
+
+### [Unslop Dashboard](https://github.com/yasirnoori/unslop-dashboard)
+
+![Stars](https://img.shields.io/github/stars/yasirnoori/unslop-dashboard?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill · **Lisans:** MIT
+
+Yapay zekanın yaptığı bir paneli boşluklardan grafiklere kadar katman katman yeniden tasarlar, isim ve sayıları korur.
+
+- **Ne zaman kullanılır:** Gösterge ya da yönetim panelin sıradan duruyorsa.
+- **Bilmekte fayda var:** Ürün ekranları için, tanıtım sayfaları için değil.
+- **Kaynak:** [yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard)
+
+**Kurulum**
+
+```bash
+git clone https://github.com/yasirnoori/unslop-dashboard.git
+mkdir -p ~/.claude/skills
+cp -r unslop-dashboard/unslop-dashboard ~/.claude/skills/
 ```
 
 <a id="deslop-ui"></a>
@@ -2152,6 +2227,24 @@ Claude'un formül, grafik ve PivotTable içeren Excel dosyaları oluşturup düz
 claude mcp add excel --scope user -- uvx excel-mcp-server stdio --allow-dir /path/to/workbooks
 ```
 
+<a id="stack-diagram"></a>
+
+### [Stack Diagram](https://github.com/caru-ini/stack-diagram)
+
+![Stars](https://img.shields.io/github/stars/caru-ini/stack-diagram?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill · **Lisans:** MIT
+
+Teknoloji yığınını anlattığın tek cümleden resmi logolarla mimari diyagramı çizer.
+
+- **Ne zaman kullanılır:** README ya da sunum için temiz bir mimari görseli gerekiyorsa.
+- **Bilmekte fayda var:** Python 3.9+ ve logolar için internet gerekir.
+- **Kaynak:** [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)
+
+**Kurulum**
+
+```bash
+npx skills add caru-ini/stack-diagram
+```
+
 <a id="translate-book"></a>
 
 ### [Translate Book](https://github.com/deusyu/translate-book)
@@ -2186,6 +2279,42 @@ Claude'a diyagram çizip bakabildiği ve düzeltebildiği canlı bir Excalidraw 
 
 ```bash
 claude mcp add excalidraw --scope user -- npx -y mcp-excalidraw-server
+```
+
+<a id="hire-your-mck"></a>
+
+### [Hire Your MCK](https://github.com/brianlee0113/hire-your-mck)
+
+![Stars](https://img.shields.io/github/stars/brianlee0113/hire-your-mck?style=flat&label=%E2%98%85&color=d97757) **Tür:** plugin · **Lisans:** MIT
+
+Düzenlenebilir grafikleri olan danışmanlık tarzı PowerPoint sunumu ve her sayının kaynağını gösteren bir Excel dosyası hazırlar.
+
+- **Ne zaman kullanılır:** Yöneticilere ya da yönetim kuruluna bir karar sunacaksan.
+- **Bilmekte fayda var:** Eski bir danışmanın bağımsız projesi. Sunmadan önce kaynakları kontrol et.
+- **Kaynak:** [brianlee0113/hire-your-mck](https://github.com/brianlee0113/hire-your-mck)
+
+**Kurulum**
+
+```bash
+claude plugin install hire-your-mck --marketplace brianlee0113/hire-your-mck
+```
+
+<a id="eli5"></a>
+
+### [ELI5](https://github.com/DreambigOu/ELI5)
+
+![Stars](https://img.shields.io/github/stars/DreambigOu/ELI5?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill · **Lisans:** MIT
+
+Her konuyu dinleyene göre anlatır: çocuk, ebeveyn, yönetici ya da mühendis.
+
+- **Ne zaman kullanılır:** Teknik bir konuyu teknik olmayan birine anlatman gerekiyorsa.
+- **Kaynak:** [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5)
+
+**Kurulum**
+
+```bash
+git clone https://github.com/DreambigOu/ELI5.git
+cp -r ELI5/skills/eli5 ~/.claude/skills/eli5
 ```
 
 <a id="pretty-mermaid"></a>
@@ -2531,6 +2660,25 @@ Google'ın resmi sunucusu. Google Analytics raporlarını ve anlık verileri Cla
 claude mcp add analytics-mcp --scope user -e "GOOGLE_APPLICATION_CREDENTIALS=<credentials.json>" -e "GOOGLE_CLOUD_PROJECT=<project-id>" -- pipx run analytics-mcp
 ```
 
+<a id="youtube-research-skills"></a>
+
+### [YouTube Research Skills](https://github.com/TubeLabHQ/youtube-research-skills)
+
+![Stars](https://img.shields.io/github/stars/TubeLabHQ/youtube-research-skills?style=flat&label=%E2%98%85&color=d97757) **Tür:** collection · **Lisans:** MIT
+
+YouTube'da yükselen nişleri ve videoları bulur, neden tuttuğunu açıklar, kanalına fikir ve başlık önerir.
+
+- **Ne zaman kullanılır:** YouTube kanalın var ve sıradaki videoyu planlıyorsan.
+- **Bilmekte fayda var:** TubeLab hesabı gerekir, bazı skill'ler ücretli planda iyi çalışır.
+- **Kaynak:** [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills)
+
+**Kurulum**
+
+```bash
+claude plugin marketplace add TubeLabHQ/youtube-research-skills
+claude plugin install youtube-research@tubelab
+```
+
 <a id="claude-youtube"></a>
 
 ### [Claude YouTube](https://github.com/AgriciDaniel/claude-youtube)
@@ -2682,6 +2830,26 @@ Paul Hudson'ın, yapay zeka ajanlarının SwiftUI'da en sık yaptığı hatalar�
 npx skills add https://github.com/twostraws/swiftui-agent-skill --skill swiftui-pro
 ```
 
+<a id="wet-pixels"></a>
+
+### [Wet Pixels](https://github.com/DeadInternetStudios/wet-pixels)
+
+![Stars](https://img.shields.io/github/stars/DeadInternetStudios/wet-pixels?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill · **Lisans:** MIT
+
+Oyunlar için 2D piksel çizimi ve animasyonu yapar; Godot'ta gerçek zamanlı ışık, hava durumu ve günün saatini ekler.
+
+- **Ne zaman kullanılır:** Piksel oyun yapıyor ve tutarlı bir görünüm istiyorsan.
+- **Bilmekte fayda var:** Alfa sürümü. ../MyGame yerine kendi projeni yaz. Python 3.10+ ve Pillow, canlı ışık için Godot 4.8 gerekir.
+- **Kaynak:** [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)
+
+**Kurulum**
+
+```bash
+git clone https://github.com/DeadInternetStudios/wet-pixels.git
+cd wet-pixels
+python tools/install_skill.py --project ../MyGame --agent claude
+```
+
 <a id="unity-mcp-ai-game-developer"></a>
 
 ### [Unity MCP (AI Game Developer)](https://github.com/IvanMurzak/Unity-MCP)
@@ -2755,24 +2923,21 @@ SwiftLee'nin yazarından durum yönetimi, performans, güncel API'ler ve görün
 /plugin install swiftui-expert@swiftui-expert-skill
 ```
 
-<a id="wet-pixels"></a>
+<a id="shipswift"></a>
 
-### [Wet Pixels](https://github.com/DeadInternetStudios/wet-pixels)
+### [ShipSwift](https://github.com/signerlabs/ShipSwift)
 
-![Stars](https://img.shields.io/github/stars/DeadInternetStudios/wet-pixels?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill · **Lisans:** MIT
+![Stars](https://img.shields.io/github/stars/signerlabs/ShipSwift?style=flat&label=%E2%98%85&color=d97757) **Tür:** collection · **Lisans:** MIT
 
-Oyunlar için 2D piksel çizimi ve animasyonu yapar; Godot'ta gerçek zamanlı ışık, hava durumu ve günün saatini ekler.
+Claude'un gerçek bir iOS uygulamasına yerleştirebileceği, animasyon ve grafikler dahil hazır SwiftUI bileşenleri ve skill'ler.
 
-- **Ne zaman kullanılır:** Piksel oyun yapıyor ve tutarlı bir görünüm istiyorsan.
-- **Bilmekte fayda var:** Alfa sürümü. ../MyGame yerine kendi projeni yaz. Python 3.10+ ve Pillow, canlı ışık için Godot 4.8 gerekir.
-- **Kaynak:** [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)
+- **Ne zaman kullanılır:** Her parçayı sıfırdan yapmadan özenli bir iOS uygulaması istiyorsan.
+- **Kaynak:** [signerlabs/ShipSwift](https://github.com/signerlabs/ShipSwift)
 
 **Kurulum**
 
 ```bash
-git clone https://github.com/DeadInternetStudios/wet-pixels.git
-cd wet-pixels
-python tools/install_skill.py --project ../MyGame --agent claude
+npx skills add signerlabs/ShipSwift
 ```
 
 <a id="aso-skills"></a>
@@ -2864,6 +3029,24 @@ Unity'nin, Unity projelerinde çalışan kodlama ajanları için resmi skill kol
 npx skills add Unity-Technologies/skills
 ```
 
+<a id="app-store-preflight"></a>
+
+### [App Store Preflight](https://github.com/truongduy2611/app-store-preflight-skills)
+
+![Stars](https://img.shields.io/github/stars/truongduy2611/app-store-preflight-skills?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill · **Lisans:** MIT
+
+iOS ya da macOS projeni göndermeden önce Apple'ın sık ret nedenleri açısından tarar.
+
+- **Ne zaman kullanılır:** App Store'a uygulama göndermek üzeresin.
+- **Bilmekte fayda var:** asc komut satırı aracıyla çalışır. Temiz çıkması onay garantisi değildir.
+- **Kaynak:** [truongduy2611/app-store-preflight-skills](https://github.com/truongduy2611/app-store-preflight-skills)
+
+**Kurulum**
+
+```bash
+npx skills add truongduy2611/app-store-preflight-skills
+```
+
 <a id="ios-simulator-skill"></a>
 
 ### [iOS Simulator Skill](https://github.com/conorluddy/ios-simulator-skill)
@@ -2881,6 +3064,24 @@ npx skills add Unity-Technologies/skills
 ```bash
 /plugin marketplace add conorluddy/ios-simulator-skill
 /plugin install ios-simulator-skill@conorluddy
+```
+
+<a id="axiom"></a>
+
+### [Axiom](https://github.com/CharlesWiltgen/Axiom)
+
+![Stars](https://img.shields.io/github/stars/CharlesWiltgen/Axiom?style=flat&label=%E2%98%85&color=d97757) **Tür:** plugin · **Lisans:** MIT
+
+Swift 6, SwiftUI, bellek sızıntısı, veri taşıma ve derleme hatalarını kapsayan, Apple platformları için 291 skill ve 44 ajan.
+
+- **Ne zaman kullanılır:** iPhone, iPad, Mac ya da Apple Watch için geliştiriyorsan.
+- **Bilmekte fayda var:** Ardından /plugin menüsünde axiom aratıp kur.
+- **Kaynak:** [CharlesWiltgen/Axiom](https://github.com/CharlesWiltgen/Axiom)
+
+**Kurulum**
+
+```bash
+/plugin marketplace add CharlesWiltgen/Axiom
 ```
 
 <a id="xcode-build-optimization"></a>
@@ -3751,6 +3952,27 @@ Microsoft'un kod ajanlarına uygun Playwright komut satırı: sayfa açar, tıkl
 npm install -g @playwright/cli@latest
 ```
 
+<a id="100x-engineer"></a>
+
+### [100x Engineer](https://github.com/DeadInternetStudios/100x-engineer-skill)
+
+![Stars](https://img.shields.io/github/stars/DeadInternetStudios/100x-engineer-skill?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill + CLI · **Lisans:** MIT
+
+Yarım kalmış bir uygulamayı Claude'a tamamlatır: eksikleri yapar, kontrolleri kendisi çalıştırır, neyin denenip neyin denenmediğini raporlar.
+
+- **Ne zaman kullanılır:** Ajanın sürekli çalışıyor diyor ama çalışmıyorsa.
+- **Bilmekte fayda var:** Node 22+ ve Git gerekir. Uzun çalışmalar kotanı hızlı harcar; hosting hesabın açıksa önizlemeyi internete koyabilir, kapatmak için: 100x config set deploy.preview off --global.
+- **Kaynak:** [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)
+
+**Kurulum**
+
+```bash
+git clone https://github.com/DeadInternetStudios/100x-engineer-skill.git
+cd 100x-engineer-skill
+./scripts/install.sh --also claude --dry-run
+./scripts/install.sh --also claude
+```
+
 <a id="fullstack-dev-skills"></a>
 
 ### [Fullstack Dev Skills](https://github.com/Jeffallan/claude-skills)
@@ -4055,6 +4277,24 @@ npx skills add https://github.com/antonbabenko/terraform-skill
 npx skills add awesome-skills/code-review-skill
 ```
 
+<a id="beautiful-rust"></a>
+
+### [Beautiful Rust](https://github.com/morganlinton/BeautifulRust)
+
+![Stars](https://img.shields.io/github/stars/morganlinton/BeautifulRust?style=flat&label=%E2%98%85&color=d97757) **Tür:** plugin · **Lisans:** MIT
+
+Temiz ve Rust'a uygun kod yazmak, incelemek ve başka dillerden taşımak için üç skill ve hazır lint ayarı.
+
+- **Ne zaman kullanılır:** Rust yazıyor ya da bir projeyi Rust'a taşıyorsan.
+- **Kaynak:** [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust)
+
+**Kurulum**
+
+```bash
+/plugin marketplace add morganlinton/BeautifulRust
+/plugin install beautiful-rust@beautiful-rust
+```
+
 <a id="ai-evals-skills"></a>
 
 ### [AI Evals Skills](https://github.com/ai-evals-course/evals-skills)
@@ -4070,6 +4310,25 @@ Yapay zekâ ürünlerini test etmek için skill'ler: mevcut değerlendirme düze
 
 ```bash
 npx skills add https://github.com/ai-evals-course/evals-skills
+```
+
+<a id="context-engineering-kit"></a>
+
+### [Context Engineering Kit](https://github.com/NeoLabHQ/context-engineering-kit)
+
+![Stars](https://img.shields.io/github/stars/NeoLabHQ/context-engineering-kit?style=flat&label=%E2%98%85&color=d97757) **Tür:** collection · **Lisans:** GPL-3.0
+
+Claude'un kendi işini gözden geçirmesi gibi yöntemlerle sonucu iyileştiren, az token ekleyen küçük eklentiler.
+
+- **Ne zaman kullanılır:** Ağır bir sistem kurmadan daha iyi sonuç istiyorsan.
+- **Bilmekte fayda var:** Her eklenti ayrı kurulur, reflexion bunlardan biri.
+- **Kaynak:** [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit)
+
+**Kurulum**
+
+```bash
+/plugin marketplace add NeoLabHQ/context-engineering-kit
+/plugin install reflexion@NeoLabHQ/context-engineering-kit
 ```
 
 <a id="pg-aiguide"></a>
@@ -5490,24 +5749,6 @@ React ile video yapan Remotion'ın resmi skill'leri: animasyon, altyazı, ses ve
 npx skills add remotion-dev/skills
 ```
 
-<a id="earshot"></a>
-
-### [Earshot](https://github.com/Leonxlnx/earshot)
-
-![Stars](https://img.shields.io/github/stars/Leonxlnx/earshot?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill + CLI · **Lisans:** MIT
-
-Duyamayan ajanlar için ses efektleri. Kelimelerle istersin; 922 tasarımlık katalogdan yeni bir kayıt üretir ya da sıfırdan ses kurar. Ses modeli olmadan işlemcinde çalışır.
-
-- **Ne zaman kullanılır:** Uygulaman, oyunun ya da videon ses efekti istiyorsa.
-- **Kaynak:** [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)
-
-**Kurulum**
-
-```bash
-npx skills add Leonxlnx/earshot
-pip install "earshot @ git+https://github.com/Leonxlnx/earshot"
-```
-
 <a id="explainer-video"></a>
 
 ### [Explainer Video](https://github.com/doorlessai/explainer-video)
@@ -5524,6 +5765,24 @@ Tanınmış kanallardan esinlenen 100'den fazla animasyonlu şablonla seslendirm
 
 ```bash
 npx skills add doorlessai/explainer-video
+```
+
+<a id="earshot"></a>
+
+### [Earshot](https://github.com/Leonxlnx/earshot)
+
+![Stars](https://img.shields.io/github/stars/Leonxlnx/earshot?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill + CLI · **Lisans:** MIT
+
+Duyamayan ajanlar için ses efektleri. Kelimelerle istersin; 922 tasarımlık katalogdan yeni bir kayıt üretir ya da sıfırdan ses kurar. Ses modeli olmadan işlemcinde çalışır.
+
+- **Ne zaman kullanılır:** Uygulaman, oyunun ya da videon ses efekti istiyorsa.
+- **Kaynak:** [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)
+
+**Kurulum**
+
+```bash
+npx skills add Leonxlnx/earshot
+pip install "earshot @ git+https://github.com/Leonxlnx/earshot"
 ```
 
 <a id="claude-animated-shorts"></a>
@@ -5688,6 +5947,24 @@ p5.js ve p5.brush ile elle boyanmış görünümlü çizgi film başlangıç kit
 git clone https://github.com/JohnHeibel/ClaudeAnimationBase.git
 cd ClaudeAnimationBase
 npm install
+```
+
+<a id="vox-director"></a>
+
+### [Vox Director](https://github.com/Alisa0808/vox-director)
+
+![Stars](https://img.shields.io/github/stars/Alisa0808/vox-director?style=flat&label=%E2%98%85&color=d97757) **Tür:** skill · **Lisans:** MIT
+
+Bir konuyu metni, hareketi, seslendirmesi, müziği ve altyazısıyla kağıt kolaj tarzı anlatım videosuna çevirir.
+
+- **Ne zaman kullanılır:** Tek cümleden dergi havasında bir anlatım videosu istiyorsan.
+- **Bilmekte fayda var:** Ücretli Atlas Cloud API anahtarı, ffmpeg ve Python gerekir. Vox ile bağlantısı yok.
+- **Kaynak:** [Alisa0808/vox-director](https://github.com/Alisa0808/vox-director)
+
+**Kurulum**
+
+```bash
+git clone https://github.com/Alisa0808/vox-director.git ~/.claude/skills/vox-director
 ```
 
 <a id="motionmaxxing"></a>
@@ -6012,6 +6289,25 @@ Derinliği planlanmış, telefonu ayrıca tasarlanmış, kareleri kontrol edilmi
 ```bash
 /plugin marketplace add nateherkai/scroll-craft
 /plugin install nateherk-design
+```
+
+<a id="claude-design-skills"></a>
+
+### [Claude Design Skills](https://github.com/freshtechbro/claudedesignskills)
+
+![Stars](https://img.shields.io/github/stars/freshtechbro/claudedesignskills?style=flat&label=%E2%98%85&color=d97757) **Tür:** collection · **Lisans:** MIT
+
+Three.js, GSAP, React Three Fiber ve Babylon.js gibi web 3D ve animasyon kütüphanelerinin bilgisi.
+
+- **Ne zaman kullanılır:** 3D ya da kaydırma animasyonlu site yapıyorsan.
+- **Bilmekte fayda var:** 27 eklenti var, ihtiyacın olanı kur. Son güncelleme Kasım 2025.
+- **Kaynak:** [freshtechbro/claudedesignskills](https://github.com/freshtechbro/claudedesignskills)
+
+**Kurulum**
+
+```bash
+/plugin marketplace add freshtechbro/claudedesignskills
+/plugin install threejs-webgl
 ```
 
 <a id="pagination-independence"></a>
